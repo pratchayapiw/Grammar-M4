@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 40 Conjunctions &amp; Connectives – บทเรียนสำเร็จรูป ม.4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Mitr:wght@300;400;500;600&family=Noto+Color+Emoji&display=swap" rel="stylesheet">
+<style>
+:root{
+  --in:#4f8ef7; --in-l:#e3efff;
+  --on:#2fbf7f; --on-l:#dcf7ea;
+  --at:#ff7a50; --at-l:#ffe8de;
+  --to:#a26bf5; --to-l:#efe4ff;
+  --ink:#1e2a4a; --muted:#6b7a99; --bg:#f2f8ff; --card:#fff; --line:#e2ecf8;
+  --ok:#2fbf7f; --bad:#ff5d7a; --brand:#2f80ed; --brand2:#1e3a8a; --sun:#ffd166;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:'Baloo 2','Mitr',sans-serif;color:var(--ink);font-size:18px;
+  background:
+   radial-gradient(circle at 8% 12%,#dff0ff 0 120px,transparent 121px),
+   radial-gradient(circle at 92% 30%,#e3efff 0 160px,transparent 161px),
+   radial-gradient(circle at 15% 85%,#dcf7ea 0 140px,transparent 141px),
+   radial-gradient(#cfe3f7 1.2px,transparent 1.3px) 0 0/22px 22px,
+   var(--bg);background-attachment:fixed}
+.th{font-family:'Mitr',sans-serif;font-weight:300}
+.th b,.th strong{font-weight:500}
+h1,h2,h3{font-family:'Baloo 2','Mitr',sans-serif;font-weight:800;margin:.2em 0}
+button{font-family:inherit;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+button:hover{transform:translateY(-2px)}
+button:active{transform:translateY(1px) scale(.97)}
+.deco{position:fixed;font-size:34px;opacity:.55;pointer-events:none;z-index:0;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px) rotate(8deg)}}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.85);backdrop-filter:blur(10px);display:flex;align-items:center;gap:12px;padding:10px 18px;flex-wrap:wrap;border-bottom:3px dashed #b9dcff}
+header .logo{font-weight:800;font-size:22px;display:flex;align-items:center;gap:8px}
+header .logo .mascot{font-size:34px;animation:wiggle 2.5s ease-in-out infinite;display:inline-block}
+@keyframes wiggle{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+header .logo span.u{background:linear-gradient(90deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}
+nav button{background:#fff;color:var(--ink);border:2.5px solid #d6e9ff;border-radius:999px;padding:7px 16px;font-size:16px;font-weight:700;font-family:'Mitr',sans-serif}
+nav button.active{background:linear-gradient(135deg,#56b4ff,#2f80ed);color:#fff;border-color:#2f80ed;box-shadow:0 5px 0 #1c5fc4}
+main{max-width:1180px;margin:0 auto;padding:20px 18px 90px;position:relative;z-index:1}
+.view{display:none}.view.active{display:block;animation:pop .35s}
+@keyframes pop{from{opacity:0;transform:scale(.98)}to{opacity:1;transform:none}}
+.card{background:var(--card);border:3px solid var(--line);border-radius:28px;padding:22px;margin-bottom:18px;box-shadow:0 8px 0 #dbe9f8}
+.tag{display:inline-block;padding:3px 12px;border-radius:999px;font-weight:800;font-size:14px}
+.t-in{background:var(--in-l);color:var(--in)}.t-on{background:var(--on-l);color:var(--on)}.t-at{background:var(--at-l);color:var(--at)}.t-to{background:var(--to-l);color:var(--to)}
+b.in{color:var(--in)}b.on{color:var(--on)}b.at{color:var(--at)}b.to{color:var(--to)}
+b.in,b.on,b.at,b.to{font-weight:800}
+
+/* slides */
+#slideStage{position:relative;background:#fff;border-radius:34px;border:4px solid #cfe6ff;aspect-ratio:16/9;overflow:hidden;box-shadow:0 12px 0 #cfe6ff,0 20px 40px rgba(47,128,237,.15)}
+#slideStage::before{content:"";position:absolute;inset:0;background:radial-gradient(#e3effc 1.2px,transparent 1.3px) 0 0/24px 24px;opacity:.7;pointer-events:none}
+.slide{position:absolute;inset:0;padding:3.2% 4.5%;display:none;flex-direction:column;font-size:clamp(14px,1.75vw,26px)}
+.slide.active{display:flex;animation:slideIn .45s cubic-bezier(.2,1.4,.4,1)}
+@keyframes slideIn{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+.slide h2{font-size:2em;line-height:1.15;color:#1e2f5c}
+.slide h3{font-size:1.2em}
+.slide .sub{color:var(--muted);font-size:.85em}
+.slide .num{position:absolute;right:2%;bottom:2.5%;color:#fff;background:#9cc3f0;border-radius:999px;padding:0 .6em;font-size:.65em;font-weight:800}
+.slide .alb{position:absolute;left:4.5%;bottom:2.5%;font-size:.6em;font-weight:800;color:#fff;background:linear-gradient(90deg,#1e3a8a,#2f80ed);padding:3px 12px;border-radius:999px}
+.slide .stage{position:absolute;right:2%;top:2.5%;font-size:.55em;font-weight:800;background:#fff4d6;color:#a66b00;border:2px solid #ffe08a;border-radius:999px;padding:.05em .7em;font-family:'Mitr'}
+.slide-mascot{position:absolute;right:3%;top:3%;font-size:2.3em;animation:float 4s ease-in-out infinite}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:3%;flex:1;min-height:0;position:relative}
+.tbl{width:100%;border-collapse:separate;border-spacing:0 .25em;font-size:.82em}
+.tbl td{padding:.3em .55em;background:#f4f9ff;vertical-align:top}
+.tbl td:first-child{font-weight:700;white-space:nowrap;width:38%;border-radius:12px 0 0 12px;color:#1e3a8a}
+.tbl td:last-child{border-radius:0 12px 12px 0}
+.hint{background:#fff6d6;border:2.5px dashed #ffd166;border-radius:18px;padding:.45em .8em;margin-top:.5em;font-size:.8em}
+.hint::before{content:"💡 "}
+.watch{background:#ffe8ee;border-radius:16px;padding:.45em .7em;margin-top:.5em;font-size:.8em}
+.box{border-radius:24px;padding:.6em .9em;border:3px solid rgba(255,255,255,.8);box-shadow:0 5px 0 rgba(0,0,0,.04);position:relative}
+.title-slide{background:linear-gradient(135deg,#dff0ff 0%,#fff6cc 55%,#e6f0ff 100%)!important;color:#1e2f5c}
+.title-slide h1{font-size:3.1em;line-height:1.05;color:#1e2f5c}
+.title-slide .pill{display:inline-block;background:#fff;color:#2f80ed;font-weight:800;border-radius:999px;padding:.2em .9em;margin-bottom:.5em;border:3px solid #b9dcff;font-family:'Mitr'}
+.title-slide .hl1{color:#2f80ed}.title-slide .hl2{color:#4f8ef7}
+.title-slide .big-mascot{position:absolute;right:6%;bottom:10%;font-size:7em;animation:float 4s ease-in-out infinite}
+.title-slide .bubble{position:absolute;right:16%;top:16%;background:#fff;border-radius:24px;padding:.4em .8em;font-weight:800;font-size:.95em;box-shadow:0 6px 0 #cfe3f7}
+.title-slide .bubble::after{content:"";position:absolute;bottom:-14px;right:30px;border:10px solid transparent;border-top-color:#fff}
+.chips{display:flex;gap:.4em;margin:.4em 0}
+.chips span{border-radius:999px;padding:.15em .8em;font-weight:800;color:#fff}
+.pyr{display:flex;flex-direction:column;align-items:center;gap:.4em;flex:1;justify-content:center}
+.pyr div{color:#fff;font-weight:700;text-align:center;border-radius:22px;padding:.45em;display:flex;align-items:center;justify-content:center;gap:.6em;box-shadow:0 6px 0 rgba(0,0,0,.12)}
+.big{font-size:1.6em;font-weight:800}
+.cue{display:flex;flex-wrap:wrap;gap:.4em;margin-top:.4em}
+.cue span{background:#fff;border:2px solid #d6e6f6;border-radius:999px;padding:.15em .7em;font-weight:700;font-size:.85em}
+.flip{background:linear-gradient(135deg,#3b5fc4,#1e3a8a);color:#fff;border:none;border-radius:999px;padding:.35em 1em;font-weight:700;font-size:.85em;box-shadow:0 4px 0 #142a66;font-family:'Mitr'}
+.reveal{visibility:hidden}.reveal.show{visibility:visible;animation:pop .3s}
+.al-box{background:#eefbff;border:3px dashed #8fd3f4;border-radius:24px;padding:.6em .9em;font-size:.85em}
+.al-box ol{margin:.3em 0 .3em 1.2em;padding:0}
+.bigcard{font-size:2.4em;font-weight:800;text-align:center;padding:.4em;border-radius:26px;background:#fff;border:4px solid #e1edfa;margin:.3em 0;box-shadow:0 6px 0 #d6e6f8}
+#slideCtrl{display:flex;align-items:center;gap:10px;margin:18px 0 14px;flex-wrap:wrap}
+#slideCtrl button{border:2.5px solid #d6e6f6;border-radius:999px;padding:9px 18px;font-weight:700;font-size:16px;background:#fff;color:var(--ink);font-family:'Mitr'}
+#slideCtrl .primary{background:linear-gradient(135deg,#56b4ff,#2f80ed);border-color:#2f80ed;color:#fff;box-shadow:0 5px 0 #1c5fc4}
+#dots{display:flex;gap:6px;flex-wrap:wrap;flex:1;justify-content:center}
+#dots i{width:14px;height:14px;border-radius:50%;background:#d6e9ff;cursor:pointer;transition:all .2s}
+#dots i.on{background:#2f80ed;width:30px;border-radius:999px}
+#notes{background:#fffbea;border:3px dashed #ffe08a;border-radius:22px;padding:12px 18px;font-size:16px;line-height:1.7}
+#notes.hide{display:none}
+#slideStage:fullscreen{border-radius:0;width:100vw;height:100vh;aspect-ratio:auto;border:none}
+#slideStage:fullscreen .slide{font-size:2.1vw}
+
+/* practice */
+.ex-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ex-letter{width:54px;height:54px;border-radius:18px;background:linear-gradient(135deg,#56b4ff,#1e3a8a);color:#fff;font-weight:800;font-size:28px;display:grid;place-items:center;box-shadow:0 5px 0 #9cc3f0;transform:rotate(-6deg)}
+.ex-head .score{margin-left:auto;font-weight:800;color:#fff;background:var(--ok);border-radius:999px;padding:2px 16px}
+.ex-head .score:empty{display:none}
+.q{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px;margin:8px 0;border-radius:20px;background:#f6faff;font-size:19px}
+.q .n{font-weight:800;color:#fff;background:#9cc3f0;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:16px}
+.opts{display:inline-flex;gap:6px;flex-wrap:wrap}
+.opt{border:2.5px solid #d9e7f7;background:#fff;border-radius:999px;padding:4px 16px;font-weight:700;font-size:17px;color:var(--ink);box-shadow:0 3px 0 #d9e7f7}
+.opt.sel{border-color:#1e3a8a;background:#1e3a8a;color:#fff;box-shadow:0 3px 0 #142a66}
+.opt.right{border-color:var(--ok);background:var(--ok);color:#fff;box-shadow:0 3px 0 #1f9a63;animation:bounce .4s}
+.opt.wrong{border-color:var(--bad);background:#ffe3e9;color:var(--bad);animation:shake .35s}
+@keyframes bounce{40%{transform:scale(1.15)}}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.gap{display:inline-block;min-width:70px;border-bottom:3px dotted #9cc3f0;text-align:center;font-weight:800;padding:0 6px;color:#1e3a8a}
+.gap.right{color:var(--ok);border-color:var(--ok)}.gap.wrong{color:var(--bad);border-color:var(--bad)}
+.fb{font-size:15px;color:var(--muted);width:100%;padding-left:42px;font-family:'Mitr';font-weight:300}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--bad)}
+.actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.btn{border:2.5px solid #d9e7f7;border-radius:999px;padding:9px 20px;font-weight:700;font-size:16px;background:#fff;color:var(--ink);font-family:'Mitr';box-shadow:0 4px 0 #d9e7f7}
+.btn.go{background:linear-gradient(135deg,#4fd69c,#2fbf7f);color:#fff;border-color:#2fbf7f;box-shadow:0 4px 0 #1f9a63}
+.btn.warn{background:#ffe3e9;color:#e0405f;border-color:#ffc2cf;box-shadow:0 4px 0 #ffc2cf}
+.pics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pic{border:3px solid #e2ecf8;border-radius:24px;padding:12px;text-align:center;background:#fff;box-shadow:0 5px 0 #dce9f7}
+.pic:nth-child(4n+1) .scene{background:#e3f2ff}.pic:nth-child(4n+2) .scene{background:#e3efff}.pic:nth-child(4n+3) .scene{background:#dcf7ea}.pic:nth-child(4n) .scene{background:#fff4d6}
+.pic .scene{font-size:46px;height:100px;display:flex;align-items:center;justify-content:center;border-radius:18px;position:relative;overflow:hidden}
+.pic p{margin:8px 0 6px;font-size:17px}
+.cloze{line-height:2.5;font-size:19px;background:#fffdf5;border-radius:22px;padding:14px 20px;border:3px dashed #ffe08a}
+.cloze select{font-family:inherit;font-size:17px;font-weight:800;border:2.5px solid #9cc3f0;border-radius:999px;padding:1px 8px;background:#fff;color:#1e3a8a}
+.cloze select.right{border-color:var(--ok);color:var(--ok)}.cloze select.wrong{border-color:var(--bad);color:var(--bad)}
+.subnav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.subnav button{border:2.5px solid #d9e7f7;background:#fff;border-radius:999px;padding:7px 16px;font-weight:700;color:var(--ink);box-shadow:0 4px 0 #d9e7f7}
+.subnav button.active{border-color:#1e3a8a;background:#e8f1ff;color:#142a66;box-shadow:0 4px 0 #9cc3f0}
+.intro{display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,#eef7ff,#eef6ff)!important}
+.intro .m{font-size:52px;animation:float 4s ease-in-out infinite}
+
+/* quiz */
+.form-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}
+.form-grid label{font-weight:400;font-size:15px;color:var(--muted)}
+.form-grid input,.form-grid select{width:100%;padding:10px 14px;border:3px solid #d9e7f7;border-radius:18px;font-family:'Mitr';font-size:17px;outline:none}
+.form-grid input:focus,.form-grid select:focus{border-color:#56b4ff}
+.qz{padding:14px;margin:10px 0;border-radius:22px;background:#f6faff}
+.qz .stem{font-size:19px;margin-bottom:8px}
+.qz .choices{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.qz .choices button{border:2.5px solid #d9e7f7;background:#fff;border-radius:18px;padding:10px 14px;font-weight:700;font-size:17px;text-align:left;color:var(--ink);box-shadow:0 4px 0 #d9e7f7}
+.qz .choices button.sel{border-color:#1e3a8a;background:#1e3a8a;color:#fff;box-shadow:0 4px 0 #142a66}
+.qz .choices button.right{border-color:var(--ok);background:var(--ok);color:#fff;box-shadow:0 4px 0 #1f9a63}
+.qz .choices button.wrong{border-color:var(--bad);background:#ffe3e9;color:var(--bad)}
+.result{text-align:center;padding:26px;border-radius:26px;background:linear-gradient(135deg,#eef7ff,#eef6ff,#effbf5)}
+.result .big{font-size:64px;font-weight:800;background:linear-gradient(90deg,#2f80ed,#1e3a8a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.result .stars{font-size:40px;letter-spacing:6px}
+table.sum{width:100%;border-collapse:collapse;font-size:16px}
+table.sum th,table.sum td{border:2px solid #e2ecf8;padding:6px 8px;text-align:center}
+table.sum th{background:#eaf3ff;color:#1e3a8a}
+.progress{height:14px;background:#e2ecf8;border-radius:99px;overflow:hidden;margin:10px 0}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,#56b4ff,#1e3a8a);width:0;transition:width .3s;border-radius:99px}
+
+/* guide */
+.plan td,.plan th{border:2px solid #e2ecf8;padding:8px 10px;vertical-align:top;font-size:16px;line-height:1.6}
+.plan{border-collapse:collapse;width:100%;border-radius:18px;overflow:hidden}
+.plan th{background:linear-gradient(90deg,#56b4ff,#3b5fc4);color:#fff;font-weight:500}
+.plan td:first-child{font-weight:500;white-space:nowrap;color:#1e3a8a}
+.key{columns:2;font-size:16px;line-height:1.7}
+
+/* teams */
+#teamBtn{position:fixed;right:18px;bottom:18px;z-index:30;border:none;border-radius:999px;background:linear-gradient(135deg,#ffe08a,#ffc93c);font-weight:700;padding:12px 20px;box-shadow:0 6px 0 #e0a800,0 10px 20px rgba(0,0,0,.12);font-size:16px;color:#5a4300;font-family:'Mitr'}
+#teams{position:fixed;right:18px;bottom:82px;z-index:30;background:#fff;color:var(--ink);border-radius:26px;padding:14px;display:none;width:310px;box-shadow:0 12px 30px rgba(124,108,242,.25);border:3px solid #d9e7f7}
+#teams.show{display:block;animation:pop .25s}
+.team{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:16px;margin:4px 0;background:#f6faff}
+.team .sw{width:16px;height:16px;border-radius:50%}
+.team .nm{flex:1;font-weight:800}
+.team .pt{font-size:28px;font-weight:800;width:44px;text-align:center}
+.team button{border:none;border-radius:50%;width:36px;height:36px;font-weight:800;font-size:18px;background:#e6f0ff;color:#142a66}
+#toast{position:fixed;left:50%;top:84px;transform:translateX(-50%);background:#fff;color:var(--ink);padding:10px 22px;border-radius:999px;font-weight:700;opacity:0;transition:opacity .25s;z-index:40;pointer-events:none;border:3px solid #b9dcff;box-shadow:0 6px 0 #cfe6ff;font-family:'Mitr'}
+#toast.show{opacity:1}
+#modal{position:fixed;inset:0;background:rgba(30,47,92,.35);display:none;align-items:center;justify-content:center;z-index:50}
+#modal.show{display:flex}
+#modal .card{max-width:420px;text-align:center}
+.confetti{position:fixed;top:-40px;z-index:60;pointer-events:none;font-size:26px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+
+@media (max-width:820px){
+  .cols{grid-template-columns:1fr}
+  .pics{grid-template-columns:repeat(2,1fr)}
+  .qz .choices{grid-template-columns:1fr 1fr}
+  .form-grid{grid-template-columns:1fr}
+  .key{columns:1}
+  .title-slide .big-mascot,.title-slide .bubble{display:none}
+}
+
+
+/* ===== Theme 5 · Creative Teacher Studio (sky · navy · yellow) ===== */
+body{background:
+  radial-gradient(circle at 6% 14%,#d8ecff 0 130px,transparent 131px),
+  radial-gradient(circle at 94% 28%,#fff1b8 0 150px,transparent 151px),
+  radial-gradient(circle at 12% 88%,#e1efff 0 150px,transparent 151px),
+  radial-gradient(circle at 88% 92%,#fff6cc 0 120px,transparent 121px),
+  radial-gradient(#cfe0f5 1.2px,transparent 1.3px) 0 0/22px 22px,#f2f8ff;background-attachment:fixed}
+header{background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(236,246,255,.92));border-bottom:3px dashed #9cc9f5}
+header .logo span.u{background:linear-gradient(90deg,#2f80ed,#1e3a8a);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav button{background:#fff;border:2px solid #d6e6f6;border-radius:18px;box-shadow:0 4px 0 #d6e6f6,0 8px 16px rgba(30,58,138,.08);color:#1e2f5c}
+nav button.active{background:linear-gradient(180deg,#ffe066,#ffc21a);border-color:#f2b300;color:#1e2f5c;box-shadow:0 5px 0 #d99a00,0 10px 18px rgba(255,193,26,.35)}
+.card{border:2px solid #e2ecf8;border-radius:26px;box-shadow:0 6px 0 #dbe9f8,0 14px 28px rgba(30,58,138,.07)}
+#slideStage{border:4px solid #b9dcff;box-shadow:0 10px 0 #b9dcff,0 22px 40px rgba(47,128,237,.15)}
+.slide h2{color:#1e2f5c}
+.slide .num{background:#2f80ed}
+.slide .alb{background:linear-gradient(90deg,#1e3a8a,#2f80ed)}
+.slide .stage{background:#fff4c2;border-color:#ffd84d;color:#8a5a00}
+#dots i.on{background:#ffc21a}
+.ex-letter{background:linear-gradient(135deg,#56b4ff,#1e3a8a);box-shadow:0 5px 0 #9cc3f0}
+.q .n{background:#2f80ed}
+.ex-head .score{background:#ffc21a;color:#1e2f5c}
+.opt.sel,.qz .choices button.sel{background:#1e3a8a;border-color:#1e3a8a;box-shadow:0 3px 0 #142a66}
+.gap{border-bottom-color:#56b4ff;color:#1e3a8a}
+.subnav button{border-radius:16px}
+.subnav button.active{background:#fff4c2;border-color:#ffc21a;color:#1e2f5c;box-shadow:0 4px 0 #e6b400}
+.flip{background:linear-gradient(180deg,#56b4ff,#2f80ed);box-shadow:0 4px 0 #1c5fc4}
+.title-slide{background:linear-gradient(135deg,#dff0ff 0%,#fff6cc 55%,#e6f0ff 100%)!important}
+.title-slide .hl1{color:#2f80ed}.title-slide .hl2{color:#f2a900}
+.title-slide .pill{color:#1e3a8a;border-color:#ffd84d;background:#fff}
+.hint{background:#fff8d6;border-color:#ffd84d}
+.al-box{background:#eef7ff;border-color:#7cc4ff}
+.progress i{background:linear-gradient(90deg,#56b4ff,#1e3a8a)}
+.result{background:linear-gradient(135deg,#eef7ff,#fff8d6,#eef7ff)}
+.result .big{background:linear-gradient(90deg,#2f80ed,#1e3a8a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.plan th{background:linear-gradient(90deg,#1e3a8a,#2f80ed)}
+#teamBtn{background:linear-gradient(180deg,#ffe066,#ffc21a);color:#1e2f5c}
+.role-card{border-color:#b9dcff;box-shadow:0 12px 0 #b9dcff,0 30px 60px rgba(47,128,237,.18)}
+.role-btns button{border-radius:26px;box-shadow:0 6px 0 #d9e7f7,0 12px 22px rgba(30,58,138,.08)}
+#asStudent:hover{border-color:#56b4ff;background:#eef7ff}
+#asTeacher:hover{border-color:#ffc21a;background:#fff8d6}
+#pinBox button{background:linear-gradient(180deg,#56b4ff,#2f80ed);box-shadow:0 5px 0 #1c5fc4}
+#slideCtrl .primary{background:linear-gradient(180deg,#56b4ff,#2f80ed);border-color:#2f80ed;box-shadow:0 5px 0 #1c5fc4}
+#tools button{border-color:#b9dcff;color:#1e3a8a}
+#tools button.on{background:#ffc21a;border-color:#f2b300;color:#1e2f5c}
+.trb{border-color:#b9dcff;color:#1e3a8a}.tr-on .trb{background:#ffc21a;border-color:#f2b300;color:#1e2f5c}
+.tr-line{background:#eef6ff;color:#1e4fa3;border-left-color:#56b4ff}
+.show-tr :is(#exWrap,#qList) .w[data-tr]::after,.tr-on .w[data-tr]::after{color:#1c5fc4}
+.show-tr .slide .w[data-tr]:hover::after{background:#1e3a8a;box-shadow:0 3px 0 #142a66}
+.intro{background:linear-gradient(135deg,#eef7ff,#fff8d6)!important}
+.pic:nth-child(4n+1) .scene{background:#e3f2ff}.pic:nth-child(4n+3) .scene{background:#fff4c2}
+.title-slide .pill,.title-slide .chips{align-self:flex-start}
+.slide h2 .tag{font-size:.8em;padding:.05em .55em;vertical-align:middle;border-radius:14px}
+.slide .tbl .tag{font-size:1em}
+
+/* slide layout fixes */
+.pyr{gap:.5em}
+.pyr div{justify-content:flex-start;text-align:left;padding:.45em .8em;gap:.7em;font-size:.82em;line-height:1.25}
+.pyr .big{font-size:1.7em;min-width:1.9em;text-align:center}
+.pyr .pt{display:block;font-weight:800}
+.pyr .pt small{display:block;font-weight:600;font-size:.82em;opacity:.95}
+.box.warm p{margin:.3em 0}
+.slide .num{right:auto;left:50%;transform:translateX(-50%)}
+.slide .stage{font-size:.62em}
+#teamBtn{width:58px;height:58px;padding:0;font-size:0;display:grid;place-items:center}
+#teamBtn::before{content:"🏆";font-size:28px}
+/* click-2 translation bubble */
+.w.pop{position:relative;background:#dff0ff;box-shadow:0 0 0 2px #9cc9f5}
+.w.pop::before{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);background:#1e3a8a;color:#fff;font-family:'Mitr',sans-serif;font-weight:400;font-size:15px;line-height:1.3;padding:4px 12px;border-radius:12px;white-space:nowrap;z-index:15;box-shadow:0 4px 0 #142a66;pointer-events:none;animation:pop .2s}
+.w.pop::after{}
+.slide .w.pop::before{font-size:max(15px,.75em)}
+.w.thw:hover{background:#fff59d}
+/* ===== roles ===== */
+.student .t-only{display:none!important}
+.student .reveal{display:none!important}
+#ansCounter{background:#e8f1ff;color:#142a66;font-weight:800;border-radius:999px;padding:6px 14px;font-family:'Mitr'}
+#role{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:16px;
+ background:radial-gradient(circle at 20% 20%,#cfe8ff,transparent 40%),radial-gradient(circle at 80% 70%,#fff1b8,transparent 45%),radial-gradient(circle at 60% 10%,#dbe7ff,transparent 40%),#f2f8ff}
+#role.show{display:flex}
+.role-card{background:#fff;border-radius:36px;padding:30px 34px;text-align:center;max-width:560px;width:100%;border:4px solid #cfe6ff;box-shadow:0 12px 0 #cfe6ff,0 30px 60px rgba(47,128,237,.18);animation:pop .4s}
+.role-owl{font-size:84px;animation:float 3.5s ease-in-out infinite}
+.role-btns{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0 8px}
+.role-btns button{border:3px solid #d9e7f7;background:#fff;border-radius:28px;padding:18px 10px;font-family:'Mitr';font-size:22px;font-weight:500;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:2px;box-shadow:0 6px 0 #d9e7f7}
+.role-btns button span{font-size:54px}
+.role-btns button small{font-family:'Baloo 2';color:var(--muted);font-size:15px}
+#asStudent:hover{border-color:#4fd69c;background:#effbf5}
+#asTeacher:hover{border-color:#56b4ff;background:#eef7ff}
+#pinBox{gap:10px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+#pinBox input{border:3px solid #b9dcff;border-radius:999px;padding:10px 18px;font-size:20px;font-family:'Mitr';width:200px;text-align:center;outline:none;letter-spacing:4px}
+#pinBox button{border:none;border-radius:999px;padding:10px 20px;font-family:'Mitr';font-size:17px;color:#fff;background:linear-gradient(135deg,#56b4ff,#2f80ed);box-shadow:0 5px 0 #1c5fc4}
+#pinErr{width:100%;color:var(--bad);margin:4px 0 0;min-height:1.2em}
+.shake{animation:shake .35s}
+/* ===== reading tools ===== */
+.hz{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.w{border-radius:6px;transition:background .12s;cursor:pointer;padding:0 1px}
+.w:hover{background:#fff59d;box-shadow:0 0 0 2px #fff59d}
+.w.tmp{background:#ffe866}
+.w.mk{background:#ffe600;box-shadow:0 0 0 2px #ffe600;border-radius:3px}
+.w.mk:hover{background:#ffd600}
+.w.speaking{animation:spk .6s}
+@keyframes spk{50%{background:#c8f7dc;box-shadow:0 0 0 3px #c8f7dc}}
+.show-tr :is(#exWrap,#qList) .w[data-tr],
+.tr-on .w[data-tr]{display:inline-flex;flex-direction:column;align-items:center;vertical-align:top;line-height:1.15}
+.show-tr :is(#exWrap,#qList) .w[data-tr]::after,
+.tr-on .w[data-tr]::after{content:attr(data-tr);font-family:'Mitr',sans-serif;font-weight:300;font-size:.62em;color:#1c5fc4;white-space:nowrap;line-height:1.2}
+.show-tr .slide .w[data-tr]{position:relative;text-decoration:underline dotted #7cc4ff;text-underline-offset:4px}
+.show-tr .slide .w[data-tr]:hover::after{content:attr(data-tr);position:absolute;left:50%;bottom:105%;transform:translateX(-50%);background:#2f80ed;color:#fff;font-family:'Mitr';font-weight:400;font-size:.7em;padding:.1em .6em;border-radius:999px;white-space:nowrap;z-index:5;box-shadow:0 3px 0 #1c5fc4}
+.tr-line{display:none;width:100%;margin-top:6px;padding:6px 12px;border-radius:14px;background:#eef6ff;color:#1e4fa3;font-size:16px;border-left:5px solid #7cc4ff}
+.show-tr .tr-line,.tr-on .tr-line{display:block}
+.trb{border:2px solid #b9dcff;background:#fff;border-radius:999px;font-size:13px;padding:1px 9px;color:#1c5fc4;font-family:'Mitr'}
+.tr-on .trb{background:#2f80ed;color:#fff;border-color:#2f80ed}
+#tools{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+#tools button{border:2.5px solid #b9dcff;background:#fff;border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px;color:#1c5fc4;font-family:'Mitr'}
+#tools button.on{background:#2f80ed;color:#fff}
+#tools .tip{font-family:'Mitr';font-size:13px;color:var(--muted);font-weight:300}
+
+/* ===== BIG SLIDES (readable at 5 m) ===== */
+#slideStage{container-type:size}
+.slide{font-size:calc(min(3.3cqw,5.85cqh) * var(--fit,1));font-weight:600;color:#14234a;padding:3.2% 5% 5.5%;gap:.35em;justify-content:flex-start;line-height:1.3}
+.slide h2{font-size:1.55em;margin:0 0 .25em;font-weight:800;color:#14234a}
+.slide .th{font-weight:400}
+.slide b.in,.slide b.on,.slide b.at,.slide b.to{font-weight:800}
+.slide .num{font-size:.5em}.slide .alb{font-size:.48em}.slide .stage{font-size:.45em}
+.hdr{display:flex;align-items:center;gap:.5em;margin-bottom:.3em}
+.ptag{display:inline-grid;place-items:center;color:#fff;font-weight:800;border-radius:.35em;padding:.05em .45em;font-size:1.6em;line-height:1.1;box-shadow:0 .12em 0 rgba(0,0,0,.15)}
+.ptag.in{background:var(--in)}.ptag.on{background:var(--on)}.ptag.at{background:var(--at)}.ptag.to{background:var(--to)}
+.hdr-t{font-size:1.6em;font-weight:800}
+.sl-row{display:flex;align-items:baseline;gap:.6em;background:#f4f9ff;border-radius:.45em;padding:.22em .6em;margin:.08em 0;border:2px solid #e2ecf8}
+.sl-row .lab{min-width:7.2em;color:#1e5fc4;font-weight:800;font-size:.8em}
+.sl-row .ex{font-weight:600}
+.slide .hint{font-size:.85em;margin-top:.35em;padding:.3em .7em}
+.goals p{font-size:1.1em;margin:.35em 0;background:#f4f9ff;border-radius:.5em;padding:.25em .6em;border:2px solid #e2ecf8}
+.num3{display:inline-grid;place-items:center;width:1.5em;height:1.5em;border-radius:50%;background:#ffc21a;color:#14234a;font-weight:800;margin-right:.3em}
+.wu{display:grid;grid-template-columns:2.1fr 1fr;gap:4%;flex:1;align-items:center}
+.wu .q1{margin:.35em 0;font-size:1em;background:#f4f9ff;border-radius:.5em;padding:.2em .6em;border:2px solid #e2ecf8}
+.wu .reveal{display:block;font-size:.95em;color:#1e5fc4}
+.timer{text-align:center}.timer .flip{margin:.2em;font-size:.75em}
+.slide .bigcard{font-size:1.9em}
+.pyr div{font-size:.95em;padding:.35em .5em;border-radius:.5em}.pyr .big{font-size:1.5em}
+.cc{font-size:1em;margin-top:.4em;background:#fff8d6;border-radius:.5em;padding:.25em .7em}
+.cc .reveal{color:#1e5fc4;font-weight:800}
+.sumc{display:flex;align-items:center;gap:.7em;border:3px solid;border-radius:.6em;padding:.25em .6em;margin:.18em 0;background:#fff;font-size:.95em}
+.sumc .ptag{font-size:1.4em;min-width:2.1em}
+.wo p{font-size:1.15em;margin:.25em 0}
+.lead{font-size:1.1em;margin:.2em 0}
+.slide .cue span{font-size:.85em;padding:.15em .6em}
+.slide .small{font-size:.75em;color:#4a5a80;margin:.4em 0 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4%;flex:1;align-items:stretch}
+.two .box p{margin:.25em 0}.emo{font-size:1.6em;text-align:center;margin:0!important}
+.steps p{margin:.3em 0;font-size:.95em}
+.corners{display:grid;grid-template-columns:1fr 1.15fr;gap:4%;flex:1;align-items:center}
+.cbox{text-align:center}.cbox .bigcard{margin:.2em 0;font-size:1.7em}
+#cornerAns{color:#fff}
+.modes{display:flex;gap:.3em;flex-wrap:wrap;justify-content:center}.modes .flip{font-size:.7em}
+.mist{display:grid;grid-template-columns:1.35fr 1fr;gap:.18em .8em;font-size:.95em}
+.mist p{margin:0;padding:.15em .5em;border-radius:.4em;background:#fff2f4}
+.mist p.reveal{background:#eafaf2;color:#14234a}
+.cards8{display:grid;grid-template-columns:1fr 1fr;gap:.3em .8em;font-size:.95em}
+.cards8 p{margin:0;background:#f4f9ff;border:2px solid #e2ecf8;border-radius:.5em;padding:.3em .55em}
+.cards8 .reveal{color:#1f9a63;font-weight:800}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:.45em;font-size:.8em}
+.flow div{border-radius:.6em;padding:.45em .5em;text-align:center}.flow b{display:block;font-size:1.15em}
+.akslot{font-size:.7em}.akslot p{margin:.25em 0}
+.title-slide{position:absolute;inset:0;padding:5% 6%;display:flex;flex-direction:column;justify-content:center}
+.title-slide h1{font-size:2.6em;line-height:1.05;margin:.1em 0}
+.title-slide .chips span{font-size:1em;padding:.1em .9em}
+.title-slide .tsub{font-size:1.05em;margin:.2em 0}.title-slide .src{font-size:.55em;opacity:.65;margin:0}
+.title-slide .big-mascot{font-size:6em;right:7%;bottom:12%}
+.title-slide .bubble{font-size:.85em}
+.reveal.ans.show{animation:pop .35s}
+#slideStage:fullscreen .slide{font-size:calc(min(3.3cqw,5.85cqh) * var(--fit,1))}
+body:has(#v-slides.active) main{max-width:1500px}
+
+.w.thw:hover{background:#fff59d}
+#popTr{position:fixed;z-index:9999;transform:translate(-50%,-100%) scale(.8);opacity:0;pointer-events:none;background:#14234a;color:#fff;border-radius:18px;padding:.35em .9em;
+  text-align:center;box-shadow:0 6px 0 #0b1530,0 12px 30px rgba(20,35,74,.35);font-size:clamp(20px,2.4vw,46px);transition:opacity .18s,transform .18s;max-width:80vw}
+#popTr.show{opacity:1;transform:translate(-50%,-100%) scale(1)}
+#popTr::after{content:"";position:absolute;left:50%;bottom:-14px;transform:translateX(-50%);border:8px solid transparent;border-top-color:#14234a}
+#popTr .pe{display:block;font-family:'Baloo 2';font-weight:800;color:#ffd84d;font-size:.8em;line-height:1.1}
+#popTr .pt{display:block;font-family:'Mitr';font-weight:400;line-height:1.3}
+.w.pop{background:#fff59d;box-shadow:none}.w.pop::before{display:none!important}
+
+/* ===== Unit 40 extras ===== */
+:root{--add:#2fbf7f;--con:#ff7a50;--res:#2f80ed;--rea:#a26bf5;--tim:#c98500;--cnd:#0ea5a4;--pur:#e0559a}
+b.add{color:var(--add)}b.con{color:var(--con)}b.res{color:var(--res)}b.rea{color:var(--rea)}b.tim{color:var(--tim)}b.cnd{color:var(--cnd)}b.pur{color:var(--pur)}
+.slide b.add,.slide b.con,.slide b.res,.slide b.rea,.slide b.tim,.slide b.cnd,.slide b.pur{font-weight:800}
+.emo{font-family:'Noto Color Emoji','Apple Color Emoji','Segoe UI Emoji',sans-serif;font-weight:400}
+.slide .star{font-size:.6em;vertical-align:middle;font-family:'Noto Color Emoji','Apple Color Emoji',sans-serif}
+.scn{background:#e3f2ff;border-radius:.7em;padding:.3em .6em;text-align:center;display:flex;flex-direction:column;align-items:center;gap:.1em;border:3px solid #fff;box-shadow:0 .15em 0 rgba(30,58,138,.12)}
+.scn .emo{font-size:2.4em;line-height:1.1;filter:drop-shadow(0 .08em .08em rgba(20,35,74,.25))}
+.types{display:grid;grid-template-columns:1fr 1fr;gap:.45em}
+.types div{border-radius:.7em;padding:.35em .6em;display:grid;grid-template-columns:auto 1fr;column-gap:.5em;align-items:center;border:3px solid #fff;box-shadow:0 .15em 0 rgba(30,58,138,.1)}
+.types .emo{grid-row:span 2;font-size:2.1em}.types b{font-size:1em}.types small{font-size:.75em;font-weight:600;color:#3b4b72}
+.fan{display:grid;grid-template-columns:repeat(7,1fr);gap:.3em}
+.fan div{background:#f4f9ff;border:3px solid #e2ecf8;border-radius:.6em;text-align:center;padding:.25em .1em;font-size:.95em;font-weight:800}
+.fan div b{display:block;font-size:1.9em;color:#1e3a8a;line-height:1}.fan small{display:block;font-size:.65em;font-family:'Mitr';font-weight:400;color:#4a5a80}
+.fan div.hot{background:#fff4c2;border-color:#ffd84d}
+.trap{display:grid;grid-template-columns:1fr 1fr;gap:.2em .6em;font-size:.95em}
+.trap div{background:#f4f9ff;border-radius:.45em;padding:.18em .6em;border:2px solid #e2ecf8}
+.trap .h{background:#14234a;color:#fff;text-align:center;font-weight:800;font-size:.85em}
+.bx-h{font-weight:800;font-size:1.05em;margin:0 0 .2em!important}
+.box small{font-size:.65em;color:#4a5a80}
+.punc p{margin:.18em 0;background:#f4f9ff;border:2px solid #e2ecf8;border-radius:.45em;padding:.15em .6em;font-size:.95em}
+.punc .mk1{color:#e0405f;font-size:1.3em;line-height:.8}
+.punc small{font-size:.65em;color:#4a5a80}
+.tier{display:flex;gap:.6em;align-items:center;border-radius:.6em;padding:.3em .6em;margin:.25em 0;font-size:.9em;border:3px solid}
+.tier .tg{font-family:'Noto Color Emoji','Apple Color Emoji',sans-serif;min-width:4.2em;font-size:.9em}
+.tier.t3{background:#fff4c2;border-color:#ffc21a}.tier.t2{background:#e3f2ff;border-color:#7cc4ff}.tier.t1{background:#f4f9ff;border-color:#e2ecf8}
+.sb{display:grid;grid-template-columns:1fr auto 1fr;gap:.5em;align-items:center;margin:.3em 0}
+.sb-a{background:#e3f2ff;border:3px solid #fff;border-radius:.7em;padding:.5em;text-align:center;font-size:1.05em;box-shadow:0 .15em 0 rgba(30,58,138,.12);min-height:2.6em;display:block;line-height:1.3}
+.sb-c{background:#14234a;color:#ffd84d;border-radius:999px;padding:.3em .8em;font-weight:800;white-space:nowrap}
+#cornerAns.show{display:block}
+.cue2{font-size:.8em;background:#fff8d6;border-radius:.5em;padding:.25em .6em;margin:.1em 0 .3em;font-weight:700}
+.sort{display:grid;grid-template-columns:repeat(5,1fr);gap:.35em;flex:1}
+.sort div{border-radius:.6em;padding:.3em .4em;text-align:center;border:3px solid #fff;box-shadow:0 .15em 0 rgba(30,58,138,.1);display:flex;flex-direction:column;gap:.2em}
+.sort b{font-size:.85em}.sort .reveal{font-size:.78em;color:#14234a}
+.title-slide .chips span{font-size:.9em}
+.bridge{position:absolute;right:3%;bottom:8%;width:34%;filter:drop-shadow(0 .3em .4em rgba(20,35,74,.18));animation:float 5s ease-in-out infinite}
+.title-slide h1{font-size:2.3em;max-width:62%}
+.title-slide .tsub{max-width:62%}
+/* ===== slide illustrations (stickers) ===== */
+.slide h2.h-ill{padding-right:2.6em}
+.sticker{float:right;margin:-.12em 0 0 .4em;font-family:'Noto Color Emoji','Apple Color Emoji','Segoe UI Emoji',sans-serif;font-weight:400;font-size:1.05em;line-height:1;white-space:nowrap;padding:.28em .5em;border-radius:999px;
+ background:radial-gradient(circle at 30% 25%,#ffffff 0,#e3f2ff 45%,#b9dcff 100%);border:.08em solid #fff;
+ box-shadow:0 .14em 0 #9cc9f5,0 .35em .7em rgba(30,58,138,.18),inset 0 -.12em .2em rgba(30,58,138,.12);animation:stk 4s ease-in-out infinite;position:relative}
+.sticker::after{content:"";position:absolute;left:18%;top:10%;width:40%;height:28%;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.85),rgba(255,255,255,0));pointer-events:none}
+.sticker.y{background:radial-gradient(circle at 30% 25%,#fff 0,#fff4c2 45%,#ffd84d 100%);box-shadow:0 .14em 0 #e6b400,0 .35em .7em rgba(160,110,0,.2),inset 0 -.12em .2em rgba(160,110,0,.15)}
+.sticker.p{background:radial-gradient(circle at 30% 25%,#fff 0,#ffe8de 45%,#ffb59a 100%);box-shadow:0 .14em 0 #f08a68,0 .35em .7em rgba(200,80,40,.18),inset 0 -.12em .2em rgba(200,80,40,.12)}
+.sticker.g{background:radial-gradient(circle at 30% 25%,#fff 0,#dcf7ea 45%,#8fe0b8 100%);box-shadow:0 .14em 0 #4fc48c,0 .35em .7em rgba(30,140,90,.18),inset 0 -.12em .2em rgba(30,140,90,.12)}
+@keyframes stk{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-.12em) rotate(3deg)}}
+#slideStage .slide{background:radial-gradient(circle at 0% 100%,#fff4c2 0,rgba(255,244,194,0) 22%),radial-gradient(circle at 100% 0%,#dff0ff 0,rgba(223,240,255,0) 20%)}
+/* ===== UPGRADE: topic bar · instructions · responsive ===== */
+.topicbar{max-width:1500px;margin:10px auto 0;padding:0 18px;position:relative;z-index:2}
+.topicbar>div{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:linear-gradient(90deg,#1e3a8a,#2f80ed);color:#fff;border-radius:16px;padding:8px 16px;font-family:'Baloo 2','Mitr',sans-serif;font-weight:700;font-size:clamp(15px,1.5vw,20px);box-shadow:0 4px 0 #14408a}
+.topicbar .tb-u{background:#ffc21a;color:#14234a;border-radius:10px;padding:1px 10px;font-weight:800;white-space:nowrap}
+.ins{display:flex;flex-wrap:wrap;align-items:center;gap:.25em .5em;background:#eef6ff;border-left:.28em solid #2f80ed;border-radius:.45em;padding:.28em .65em;margin:.15em 0 .4em;font-size:.8em;line-height:1.3}
+.ins-en{font-weight:700;color:#14234a;flex:1 1 60%}
+.trb2{font-size:.72em;border:2px solid #b9dcff;background:#fff;color:#1e3a8a;border-radius:999px;padding:.12em .75em;font-family:'Mitr',sans-serif;cursor:pointer;white-space:nowrap}
+.ins-th{display:none;flex-basis:100%;color:#1e4fa3;font-family:'Mitr',sans-serif;font-weight:400;font-size:.95em}
+.tr-open .ins-th,.ins.open .ins-th,.show-tr .ins-th{display:block}
+.tr-open .trb2,.ins.open .trb2{background:#ffc21a;border-color:#f2b300;color:#14234a}
+.card .ins{font-size:17px;margin:8px 0}
+#slideStage .slide .num{max-width:58%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:760px){
+ body{font-size:16px}
+ header{padding:8px 10px;gap:6px;position:relative!important}header .logo{font-size:16px}header .logo .mascot{font-size:24px}
+ nav button{font-size:13px;padding:6px 10px}#tools .tip{display:none}#tools button{font-size:13px;padding:5px 10px}
+ main{padding:12px 10px 90px}
+ #slideStage{aspect-ratio:auto!important;container-type:normal!important;border-radius:22px}
+ #slideStage .slide{position:relative!important;inset:auto!important;font-size:clamp(16px,4.4vw,21px)!important;padding:18px 14px 46px!important}
+ #slideStage .slide:not(.active){display:none!important}
+ #slideStage .title-slide{position:relative!important;inset:auto!important;padding:8px 0!important}
+ #slideStage .title-slide h1{font-size:2.1em!important;max-width:100%!important}
+ #slideStage .title-slide .chips,#slideStage .title-slide .tsub{max-width:100%!important}
+ #slideStage .big-mascot,#slideStage .bubble,#slideStage .bridge,#slideStage .alb,#slideStage .stage{display:none!important}
+ .slide h2{font-size:1.35em!important}
+ .sl-row{flex-wrap:wrap}.sl-row .lab{min-width:0!important;width:100%}
+ .mist,.cards8,.qs-opts,.wu,.split,.two,.corners,.cols,.fam,.onet{grid-template-columns:1fr!important}
+ .flow{grid-template-columns:1fr 1fr!important}
+ #slideStage .slide .num{max-width:92%;font-size:.6em}
+ .pics{grid-template-columns:1fr 1fr}.q{font-size:17px}
+ #slideCtrl button{padding:8px 12px;font-size:14px}
+}
+</style>
+</head>
+<body>
+<span class="deco" style="left:3%;top:22%">⭐</span><span class="deco" style="right:4%;top:60%;animation-delay:1s">☁️</span><span class="deco" style="left:5%;bottom:12%;animation-delay:2s">🌈</span><span class="deco" style="right:8%;top:16%;animation-delay:3s">✨</span>
+<header>
+  <div class="logo"><span class="mascot">🦉</span><span class="u">Unit 40</span> Conjunctions &amp; Connectives</div>
+  <nav>
+    <button data-view="slides" class="active">📽️ สไลด์สอน</button>
+    <button data-view="practice">✏️ แบบฝึก</button>
+    <button data-view="quiz">📝 แบบทดสอบย่อย</button>
+    <button data-view="guide" class="t-only">📘 คู่มือครู</button>
+  </nav>
+</header>
+
+<main>
+<!-- ================= SLIDES ================= -->
+<section id="v-slides" class="view active">
+  <div id="slideStage"></div>
+  <div id="slideCtrl">
+    <button id="prev">◀ ก่อนหน้า</button>
+    <div id="dots"></div>
+    <button id="next" class="primary">ถัดไป ▶</button>
+    <button id="fs">⛶ เต็มจอ</button>
+    <span id="ansCounter" class="t-only"></span><button id="revealAll" class="t-only">👁 เฉลยทั้งหมด</button><button id="hideAll" class="t-only">🙈 ซ่อนเฉลย</button><button id="noteBtn" class="t-only">📝 Notes</button>
+  </div>
+  <div id="notes" class="th"></div>
+</section>
+
+<!-- ================= PRACTICE ================= -->
+<section id="v-practice" class="view">
+  <div class="card th intro"><span class="m">🦉</span><div>
+    <b>แบบฝึกหัด Conjunctions &amp; Connectives (A–F) · A–B ตามหนังสือ Destination B1 Unit 40</b> — ครูฉายบนจอให้ทั้งห้องตอบเป็นทีม หรือให้นักเรียนทำบนแท็บเล็ต/มือถือ แตะตัวเลือกแล้วกด <b>ตรวจคำตอบ</b> &nbsp;|&nbsp; ปุ่ม 🏆 มุมขวาล่างใช้เก็บคะแนนทีม
+  </div></div>
+  <div class="subnav" id="exNav"></div>
+  <div id="exWrap"></div>
+</section>
+
+<!-- ================= QUIZ ================= -->
+<section id="v-quiz" class="view">
+  <div class="card" id="quizStart">
+    <h2>📝 Mini Quiz: Conjunctions (แนว O-NET) <span style="font-size:.8em">🦉✏️</span></h2>
+    <p class="th">แบบทดสอบย่อย 10 ข้อ (10 คะแนน) · สุ่มจากคลัง 15 ข้อทุกครั้ง · เวลาแนะนำ 6–7 นาที</p>
+    <div class="form-grid th">
+      <div><label>ชื่อ–นามสกุล</label><input id="stName" placeholder="เช่น ด.ญ. ..."></div>
+      <div><label>เลขที่</label><input id="stNo" type="number" min="1" max="60"></div>
+      <div><label>ห้อง</label><select id="stRoom"></select></div>
+    </div>
+    <div class="actions"><button class="btn go" id="startQuiz">เริ่มทำแบบทดสอบ ▶</button></div>
+    <p id="startErr" class="th" style="color:var(--bad);font-weight:700"></p>
+  </div>
+  <div class="card" id="quizBody" style="display:none">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+      <b id="quizWho"></b><span class="th">ตอบแล้ว <b id="ansCount">0</b>/<span id="qTotal">10</span></span>
+    </div>
+    <div class="progress"><i id="qProg"></i></div>
+    <div id="qList"></div>
+    <div class="actions"><button class="btn go" id="submitQuiz">ส่งคำตอบ ✔</button></div>
+  </div>
+  <div class="card" id="quizResult" style="display:none"></div>
+  <div class="card t-only">
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+      <h3 style="margin:0">📊 สรุปผลสำหรับครู (เครื่องนี้)</h3>
+      <button class="btn" id="copyRes">คัดลอกตาราง</button>
+      <button class="btn warn" id="clearRes">ล้างผลทั้งหมด</button>
+    </div>
+    <p class="th" style="color:var(--muted);font-size:15px">ผลจะบันทึกไว้ในเบราว์เซอร์ของเครื่องที่ทำแบบทดสอบเท่านั้น เหมาะกับการให้นักเรียนผลัดกันทำบนเครื่องเดียว หรือครูกดคัดลอกตารางไปวางใน Excel/Google Sheets</p>
+    <div id="sumTable"></div>
+  </div>
+</section>
+
+<!-- ================= GUIDE ================= -->
+<section id="v-guide" class="view th">
+  <div class="card">
+    <h2>📘 คู่มือครู: Unit 40 Conjunctions &amp; Connectives</h2>
+    <p><b>รายวิชา</b> อ31208 ไวยากรณ์น่ารู้ 2 &nbsp; <b>ชั้น</b> ม.4 ภาคเรียนที่ 2/2569 &nbsp; <b>เวลา</b> 2 คาบ (คาบละ 50 นาที)<br>
+    <b>แหล่งเนื้อหา</b> Destination B1 Grammar &amp; Vocabulary (Macmillan) Unit 40 Connectives หน้า 166–168 (time words + present, although, in spite of / despite, however, unless) และขยายให้ครบ 4 กลุ่มคำเชื่อม</p>
+    <p><b>ผลการเรียนรู้ที่เกี่ยวข้อง:</b> ใช้โครงสร้างประโยคผสมเพื่อบรรยายเหตุการณ์ในอดีตและแผนการในอนาคตได้อย่างถูกต้องตามบริบท</p>
+    <h3>จุดประสงค์การเรียนรู้</h3>
+    <ol>
+      <li>จำแนกคำเชื่อม 4 ประเภทและบอกความหมาย (เพิ่มเติม ขัดแย้ง เหตุ ผล เงื่อนไข จุดประสงค์ เวลา) ได้ <b>(K)</b></li>
+      <li>เลือกใช้คำเชื่อมและเครื่องหมายวรรคตอนเชื่อมประโยคได้ถูกต้องอย่างน้อยร้อยละ 70 <b>(P)</b></li>
+      <li>แยกการใช้ although / despite, because / because of, while / during และหลักกริยาหลังคำบอกเวลาได้ <b>(P)</b></li>
+      <li>ทำงานคู่และกลุ่มอย่างกระตือรือร้น รับผิดชอบงานที่ได้รับมอบหมาย <b>(A)</b></li>
+    </ol>
+  </div>
+  <div class="card">
+    <h3>ลำดับกิจกรรม 2 คาบ (Active Learning)</h3>
+    <table class="plan">
+      <tr><th>ขั้น/เวลา</th><th>กิจกรรม</th><th>เทคนิค AL</th><th>สื่อในเว็บ</th></tr>
+      <tr><td colspan="4" style="background:#eef7ff">คาบที่ 1</td></tr>
+      <tr><td>นำเข้า 0–8'</td><td>เป้าหมาย · Join them! คู่เชื่อมประโยค "It rained / We played football" ให้ได้หลายแบบที่สุด</td><td>Think–Pair–Share</td><td>สไลด์ Goals, Warm-up</td></tr>
+      <tr><td>สอน 8–30'</td><td>4 ประเภทคำเชื่อม · FANBOYS + กฎ comma · คำเชื่อมแบบคู่และการผันกริยาตามประธานตัวใกล้</td><td>Guided discovery, CCQs</td><td>สไลด์ 4 Types → Pairs</td></tr>
+      <tr><td>สอน 30–42'</td><td>Time words + present simple (หนังสือ) · Reason/Result (so…that, such…that) · Contrast (although, whereas)</td><td>Concept check</td><td>สไลด์ Time words → Contrast</td></tr>
+      <tr><td>ฝึก 42–50'</td><td>แบบฝึก A, B แข่งทีม 4 ทีม</td><td>Team competition</td><td>แบบฝึก A, B + 🏆</td></tr>
+      <tr><td colspan="4" style="background:#eef7ff">คาบที่ 2</td></tr>
+      <tr><td>สอน 0–15'</td><td>Condition & Purpose (unless, so that, in order to) · ⭐ Exam Trap: clause vs noun</td><td>Guided discovery</td><td>สไลด์ Condition, Exam Trap</td></tr>
+      <tr><td>สอน 15–30'</td><td>Connectives (however, therefore, moreover …) · เครื่องหมายวรรคตอน</td><td>Choral drill</td><td>สไลด์ Connectives 1–2, Punctuation</td></tr>
+      <tr><td>ฝึก 30–42'</td><td>Sentence Builder (คู่) · Connector Sort (กลุ่ม 4 คน)</td><td>Pair work, Card sort</td><td>สไลด์ Sentence Builder, Sort</td></tr>
+      <tr><td>ประเมิน 42–50'</td><td>O-NET Must-know + O-NET style · Common mistakes · Mini quiz 10 ข้อ · Exit 3-2-1</td><td>Formative assessment</td><td>สไลด์ O-NET, แท็บแบบทดสอบ</td></tr>
+      <tr><td>การบ้าน</td><td>แบบฝึก C–F ในเว็บ + Destination B1 Unit 40 หน้า 167–168</td><td>Self-study</td><td>แท็บแบบฝึก</td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <h3>การวัดและประเมินผล</h3>
+    <table class="plan">
+      <tr><th>สิ่งที่ประเมิน</th><th>วิธีการ</th><th>เครื่องมือ</th><th>เกณฑ์</th></tr>
+      <tr><td>ความรู้ (K)</td><td>ทดสอบย่อย</td><td>แบบทดสอบย่อย 10 ข้อ (แนว O-NET)</td><td>ร้อยละ 70 ขึ้นไป (7/10)</td></tr>
+      <tr><td>ทักษะ (P)</td><td>ตรวจแบบฝึก / Sentence Builder</td><td>แบบฝึก A–F</td><td>ถูกต้องร้อยละ 70 ขึ้นไป</td></tr>
+      <tr><td>คุณลักษณะ (A)</td><td>สังเกตพฤติกรรม</td><td>แบบสังเกตการทำงานกลุ่ม</td><td>ระดับดีขึ้นไป</td></tr>
+    </table>
+    <p style="color:var(--muted);font-size:15px">หมายเหตุ: ดาว ⭐ "เจอบ่อยในแนวข้อสอบ O-NET" จัดจากรูปแบบข้อสอบและแหล่งเตรียมสอบที่เผยแพร่ ไม่ใช่สถิติทางการของ สทศ.</p>
+  </div>
+  <div class="card">
+    <h3>🔑 เฉลยแบบฝึก</h3>
+    <div class="key" id="answerKey"></div>
+  </div>
+</section>
+</main>
+
+<button id="teamBtn" class="t-only">🏆 คะแนนทีม</button>
+<div id="teams"></div>
+<div id="toast"></div>
+<div id="role" class="show"><div class="role-card">
+  <div class="role-owl">🦉</div>
+  <h2>Unit 40 · Conjunctions &amp; Connectives</h2>
+  <p class="th" style="color:var(--muted);margin-top:0">เลือกผู้ใช้เพื่อเริ่มบทเรียน</p>
+  <div class="role-btns"><button id="asStudent"><span>🧑‍🎓</span>นักเรียน<small>Student</small></button><button id="asTeacher"><span>👩‍🏫</span>ครู<small>Teacher</small></button></div>
+  <div id="pinBox" style="display:none"><input id="pin" type="password" inputmode="numeric" maxlength="8" placeholder="ใส่รหัสครู"><button id="pinGo">เข้าสู่ระบบ ▶</button><p id="pinErr" class="th"></p></div>
+</div></div>
+<div id="modal"><div class="card"><p id="modalMsg" class="th" style="font-size:18px"></p><div class="actions" style="justify-content:center"><button class="btn" id="mNo">ยกเลิก</button><button class="btn warn" id="mYes">ยืนยัน</button></div></div></div>
+
+<script>
+/* ===== SESSION: login once per tab (until logout / close page) · carries name + role between pages ===== */
+(function(){
+ var K='wnm-role',N='wnm-name',TK='tch-wr8k3m',ss=null,ls=null;
+ try{ss=window.sessionStorage}catch(e){} try{ls=window.localStorage}catch(e){}
+ try{ls&&ls.removeItem(K)}catch(e){}
+ var h=location.hash||'',m=h.match(/~n=([^~#]*)/);
+ if(m){try{ss&&ss.setItem(N,decodeURIComponent(m[1]))}catch(e){}}
+ var c=h.replace(/~n=[^~#]*/,'');
+ if(/^#(?:u\d+-)?out$/.test(c)){try{ss&&ss.removeItem(K);ss&&ss.removeItem(N)}catch(e){}c=c.replace(/-?out$/,'');if(c==='#')c=''}
+ if(c!==h){try{history.replaceState(null,'',location.pathname+location.search+c)}catch(e){}}
+ try{var P=Storage.prototype,g=P.getItem,s=P.setItem,r=P.removeItem;
+  P.getItem=function(k){return(k===K&&this===ls)?(ss?g.call(ss,k):null):g.apply(this,arguments)};
+  P.setItem=function(k,v){if(k===K&&this===ls){if(ss)s.call(ss,k,v);return}return s.apply(this,arguments)};
+  P.removeItem=function(k){if(k===K&&this===ls){if(ss)r.call(ss,k);return}return r.apply(this,arguments)};
+ }catch(e){}
+ function role(){try{return ss&&ss.getItem(K)}catch(e){return null}}
+ function name(){try{return (ss&&ss.getItem(N))||''}catch(e){return ''}}
+ window.WNM={role:role,name:name,setName:function(v){try{v?ss.setItem(N,v):ss.removeItem(N)}catch(e){}},
+  logout:function(){try{ss.removeItem(K);ss.removeItem(N)}catch(e){}}};
+ /* every link to another lesson page carries the current login */
+ function fix(a){var u=a.getAttribute('href')||'';if(!/^(?:https:\/\/claude\.ai\/artifact\/|(?:\.\/)?(?:index|allunits|unit8|unit40)\.html)/.test(u))return;
+  var i=u.indexOf('#'),base=i<0?u:u.slice(0,i),hs=i<0?'':u.slice(i+1);
+  hs=hs.replace(/~n=[^~#]*/,'');var um=hs.match(/^u\d+/),r=role(),
+  tok=r==='teacher'?TK:(r==='student'?'stu':'out'),out=(um?um[0]+'-':'')+tok;
+  if(r&&name())out+='~n='+encodeURIComponent(name());a.setAttribute('href',base+'#'+out)}
+ ['click','mousedown','touchstart','auxclick'].forEach(function(ev){document.addEventListener(ev,function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(a){fix(a);setTimeout(function(){fix(a)},0)}},{capture:true,passive:true})});
+ /* profile chip + logout (lesson pages) */
+ document.addEventListener('DOMContentLoaded',function(){setTimeout(function(){
+  var tools=document.getElementById('tools'),sw=document.getElementById('switchRole');if(!tools||!sw)return;
+  var st=document.createElement('style');
+  st.textContent='#who{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid #b9dcff;border-radius:999px;padding:4px 6px 4px 12px;font-family:Mitr,sans-serif;font-size:15px;color:#14234a;box-shadow:0 3px 0 #cfe6ff;white-space:nowrap}#who b{font-weight:500;max-width:14em;overflow:hidden;text-overflow:ellipsis}#who small{color:#2f80ed;font-size:13px}#logoutBtn{border:none;border-radius:999px;padding:5px 12px;font-family:Mitr,sans-serif;font-size:14px;cursor:pointer;color:#14234a;background:linear-gradient(180deg,#ffe066,#ffc21a);box-shadow:0 3px 0 #d99a00}#logoutBtn:hover{transform:translateY(-1px)}';
+  document.head.appendChild(st);
+  var w=document.createElement('span');w.id='who';
+  w.innerHTML='<span class="emo">👤</span><b></b><small></small><button id="logoutBtn" type="button">🚪 ออกจากระบบ</button>';
+  tools.insertBefore(w,tools.firstChild);sw.style.display='none';
+  function upd(){var r=role();w.style.display=r?'':'none';w.querySelector('b').textContent=r==='teacher'?'โหมดครู':(name()||'นักเรียน');
+   w.querySelector('small').textContent=r==='teacher'?'· Teacher':'· Student'}
+  upd();setInterval(upd,800);
+  w.querySelector('#logoutBtn').onclick=function(){window.WNM.logout();sw.click();upd()};
+ },0)});
+})();
+</script>
+<script>
+/* ============ helpers ============ */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let actx=null;
+function beep(ok){
+  try{
+    actx=actx||new (window.AudioContext||window.webkitAudioContext)();
+    const notes=ok?[660,880]:[300,200];
+    notes.forEach((f,i)=>{const o=actx.createOscillator(),g=actx.createGain();o.type=ok?'triangle':'sawtooth';o.frequency.value=f;
+      g.gain.setValueAtTime(.0001,actx.currentTime+i*.12);g.gain.exponentialRampToValueAtTime(.18,actx.currentTime+i*.12+.02);
+      g.gain.exponentialRampToValueAtTime(.0001,actx.currentTime+i*.12+.18);o.connect(g).connect(actx.destination);o.start(actx.currentTime+i*.12);o.stop(actx.currentTime+i*.12+.2);});
+  }catch(e){}
+}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),1600)}
+function ask(msg){return new Promise(r=>{$('#modalMsg').textContent=msg;$('#modal').classList.add('show');
+  $('#mYes').onclick=()=>{$('#modal').classList.remove('show');r(true)};$('#mNo').onclick=()=>{$('#modal').classList.remove('show');r(false)};})}
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* ============ nav ============ */
+$$('nav button').forEach(b=>b.onclick=()=>{
+  $$('nav button').forEach(x=>x.classList.toggle('active',x===b));
+  $$('.view').forEach(v=>v.classList.toggle('active',v.id==='v-'+b.dataset.view));
+  if(location.hash!=='#'+b.dataset.view) history.replaceState(null,'','#'+b.dataset.view);
+  window.scrollTo(0,0);
+});
+function routeHash(){const h=location.hash.slice(1);if(h==='guide'&&ROLE!=='teacher')return;const b=$(`nav button[data-view="${h}"]`);if(b)b.click()}
+window.addEventListener('hashchange',routeHash);
+
+/* ============ SLIDES ============ */
+const P=(c,t)=>`<b class="${c}">${t}</b>`;
+const PR=(c,t)=>`<b class="${c}">${t}</b>`;
+const row=(lab,ex)=>`<div class="sl-row"><span class="lab">${lab}</span><span class="ex">${ex}</span></div>`;
+const star=n=>`<span class="star">${'⭐'.repeat(n)}</span>`;
+const allSlides=[
+{stage:'คาบ 1 · 0′',html:`<div class="title-slide">
+  <span class="pill">✨ Unit 40 · Connectives · อ31208 ม.4</span>
+  <h1>Conjunctions<br>&amp; <span class="hl1">Connectives</span></h1>
+  <div class="chips"><span style="background:var(--add)">and</span><span style="background:var(--con)">but</span><span style="background:var(--res)">so</span><span style="background:var(--rea)">because</span></div>
+  <p class="th tsub">คำเชื่อมครบในที่เดียว + ⭐ คำที่เจอบ่อยในแนวข้อสอบ O-NET</p>
+  <p class="src">Destination B1 · Unit 40 · pp. 166–168</p>
+  <svg class="bridge" viewBox="0 0 420 220" xmlns="http://www.w3.org/2000/svg">
+   <defs><linearGradient id="br" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffd84d"/><stop offset="1" stop-color="#f2a900"/></linearGradient>
+   <linearGradient id="bk1" x1="0" x2="1"><stop offset="0" stop-color="#56b4ff"/><stop offset="1" stop-color="#2f80ed"/></linearGradient>
+   <linearGradient id="bk2" x1="0" x2="1"><stop offset="0" stop-color="#4fd69c"/><stop offset="1" stop-color="#2fbf7f"/></linearGradient>
+   <linearGradient id="wat" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#bfe3ff"/><stop offset="1" stop-color="#7cc4ff"/></linearGradient></defs>
+   <rect x="0" y="170" width="420" height="50" rx="10" fill="url(#wat)"/>
+   <path d="M20 190 q20 -10 40 0 t40 0 M180 200 q20 -10 40 0 t40 0 M320 192 q20 -10 40 0" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>
+   <rect x="0" y="92" width="130" height="80" rx="16" fill="url(#bk1)"/><text x="65" y="138" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="22" fill="#fff">It rained.</text>
+   <rect x="290" y="92" width="130" height="80" rx="16" fill="url(#bk2)"/><text x="355" y="128" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="20" fill="#fff">We played</text><text x="355" y="152" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="20" fill="#fff">football.</text>
+   <path d="M120 112 Q210 30 300 112" stroke="url(#br)" stroke-width="16" fill="none" stroke-linecap="round"/>
+   <path d="M150 88 v26 M180 70 v44 M210 64 v50 M240 70 v44 M270 88 v26" stroke="#f2a900" stroke-width="5"/>
+   <rect x="118" y="108" width="184" height="14" rx="7" fill="#d99a00"/>
+   <rect x="148" y="18" width="124" height="38" rx="19" fill="#14234a"/><text x="210" y="44" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="22" fill="#ffd84d">although</text>
+  </svg><div class="big-mascot" style="font-size:3em;right:5%;top:8%;bottom:auto">🦉</div></div>`,
+ notes:'แนะนำว่าคำเชื่อมเปรียบเหมือน "สะพาน" เชื่อมคำหรือประโยค 2 ส่วนเข้าด้วยกัน เนื้อหาหลักตามหนังสือ Unit 40 (หน้า 166–167) และเพิ่มคำเชื่อมกลุ่มอื่นให้ครบ'},
+
+{teacher:true,alb:'TEACHER ONLY',html:`<h2>🧑‍🏫 Lesson Flow · 2 คาบ (100 นาที)</h2>
+ <div class="flow th">
+ <div style="background:#e3f2ff"><b>คาบ 1 · 0–8′</b>Goals + Warm-up</div>
+ <div style="background:#dff0ff"><b>8–30′</b>4 types + FANBOYS + pairs</div>
+ <div style="background:#dcf7ea"><b>30–42′</b>Time / reason / contrast</div>
+ <div style="background:#fff4c2"><b>42–50′</b>Practice A, B</div>
+ <div style="background:#e8f1ff"><b>คาบ 2 · 0–15′</b>Condition · ⭐ Exam trap</div>
+ <div style="background:#ffe8de"><b>15–30′</b>Connectives + Punctuation</div>
+ <div style="background:#e0f7f7"><b>30–42′</b>Sentence Builder + Sort</div>
+ <div style="background:#f4f9ff"><b>42–50′</b>O-NET Top + Quiz + Exit</div></div>
+ <p class="th small">▶ = เปิดเฉลยทีละข้อ · 📝 Notes = ขั้นตอนการสอนและเฉลย · ป้ายมุมขวาบน = ช่วงเวลา</p>`,
+ notes:'หน้านี้แสดงเฉพาะโหมดครู เนื้อหาครบทุกกลุ่มจึงจัดเป็น 2 คาบ ถ้ามีเวลาเพียง 1 คาบ ให้ใช้สไลด์ Time words, Although/Despite, However, Unless (ตามหนังสือ) + O-NET Top list + Quiz'},
+
+{stage:'คาบ 1 · 0–2′',html:`<h2>🎯 Today's Goals</h2>
+ <div class="goals">
+  <p>✅ I can name the 4 types of conjunctions 🔗</p>
+  <p>✅ I can join two sentences with the right word 🌉</p>
+  <p>✅ I can tell <b>although</b> from <b>despite</b> ⚖️</p>
+  <p>✅ I can use <b>however · therefore · unless</b> ⭐</p></div>`,
+ notes:'อ่านเป้าหมายร่วมกัน ให้นักเรียนชูนิ้วบอกความมั่นใจ 1–5 (ถามซ้ำตอนจบ)'},
+
+{stage:'คาบ 1 · 2–8′ Warm-up',alb:'ACTIVE LEARNING · Think–Pair–Share',html:`<h2>🔥 Warm-up: Join them!</h2>
+ <div class="two"><div class="scn"><span class="emo">🌧️☔</span><b>It rained.</b></div><div class="scn" style="background:#dcf7ea"><span class="emo">⚽🏃</span><b>We played football.</b></div></div>
+ <div class="goals" style="margin-top:.3em">
+  <p class="reveal ans"><span class="num3">1</span> It rained, ${PR('con','but')} we played football.</p>
+  <p class="reveal ans"><span class="num3">2</span> ${PR('con','Although')} it rained, we played football.</p>
+  <p class="reveal ans"><span class="num3">3</span> ${PR('con','Despite')} the rain, we played football.</p></div>`,
+ notes:'ให้คู่ช่วยกันเชื่อม 2 ประโยคให้ได้มากที่สุดใน 1 นาที แล้วกด ▶ เปิดตัวอย่างทีละแบบ ชี้ให้เห็นว่า but / although / despite ความหมายคล้ายกันแต่โครงสร้างต่างกัน'},
+
+{stage:'คาบ 1 · 8–30′ Teach',html:`<h2>🌉 4 Types of Conjunctions</h2>
+ <div class="types">
+  <div style="background:#e3f2ff"><span class="emo">🔗</span><b>Coordinating</b><small>FANBOYS: and · but · so</small></div>
+  <div style="background:#fff4c2"><span class="emo">👯</span><b>Correlative (pairs)</b><small>both … and · either … or</small></div>
+  <div style="background:#dcf7ea"><span class="emo">🧲</span><b>Subordinating</b><small>because · although · when · unless</small></div>
+  <div style="background:#ffe8de"><span class="emo">🪜</span><b>Connectives</b><small>however · therefore · moreover</small></div></div>`,
+ notes:'ภาพรวม 4 กลุ่ม: 1) เชื่อมสิ่งที่เท่ากัน 2) มาเป็นคู่ 3) นำหน้าอนุประโยค (ประโยคย่อย) 4) คำเชื่อมระหว่างประโยค มักตามด้วย comma'},
+
+{stage:'คาบ 1 · 8–30′ Teach',html:`<h2>🔗 FANBOYS</h2>
+ <div class="fan">
+  <div><b>F</b>for<small>เพราะ</small></div><div class="hot"><b>A</b>and<small>และ</small></div><div><b>N</b>nor<small>และไม่</small></div>
+  <div class="hot"><b>B</b>but<small>แต่</small></div><div class="hot"><b>O</b>or<small>หรือ</small></div><div><b>Y</b>yet<small>แต่ทว่า</small></div><div class="hot"><b>S</b>so<small>ดังนั้น</small></div></div>
+ <div class="hint">⭐ = เจอบ่อย: and · but · or · so &nbsp;|&nbsp; 2 sentences → <b>comma + FANBOYS</b></div>`,
+ notes:'ท่อง FANBOYS พร้อมกัน ช่องสีเหลือง = ใช้บ่อย เน้นกฎ: ถ้าเชื่อม 2 ประโยคสมบูรณ์ ใส่ comma หน้าคำเชื่อม เช่น I was tired, so I slept.'},
+
+{stage:'คาบ 1 · 8–30′ Teach',html:`<h2>🔗 FANBOYS in sentences</h2>
+ ${row(`${PR('add','and')} ➕`,`I like tea ${PR('add','and')} coffee.`)}
+ ${row(`${PR('con','but')} ↔️`,`It's small, ${PR('con','but')} it's fast.`)}
+ ${row(`${PR('res','so')} ➡️`,`I was tired, ${PR('res','so')} I slept.`)}
+ ${row(`${PR('tim','or')} 🔀`,`Tea ${PR('tim','or')} coffee?`)}
+ ${row(`${PR('con','yet')} ↔️`,`He's rich, ${PR('con','yet')} unhappy.`)}
+ <p class="cc">🤔 Hurry up, ___ you'll be late. <span class="reveal ans">→ ${PR('tim','or')}</span></p>`,
+ notes:'or ยังแปลว่า "มิฉะนั้น" ได้ (Hurry up, or you\'ll be late.) ให้นักเรียนแต่งประโยคด้วย so และ but คนละประโยค'},
+
+{stage:'คาบ 1 · 8–30′ Teach',html:`<h2>👯 Pairs (Correlative) ${star(2)}</h2>
+ ${row('both … and','<b>Both</b> Tom <b>and</b> Ann are here.')}
+ ${row('either … or','<b>Either</b> tea <b>or</b> coffee.')}
+ ${row('neither … nor','<b>Neither</b> Tom <b>nor</b> Ann is here.')}
+ ${row('not only … but also','She is <b>not only</b> smart <b>but also</b> kind.')}
+ <div class="hint">⭐ Verb follows the <u>nearer</u> subject: Neither the boys nor <b>the teacher is</b> …</div>`,
+ notes:'กับดักข้อสอบ: either…or / neither…nor ให้กริยาผันตามประธานตัวใกล้ (Neither my parents nor my brother eats meat.) ส่วน both…and ใช้กริยาพหูพจน์เสมอ'},
+
+{stage:'คาบ 1 · 30–42′ Teach',html:`<h2>⏰ Time words (Book p.166)</h2>
+ ${row('after','I\'ll call you <b>after</b> I <u>finish</u>.')}
+ ${row('as soon as ⭐','Call me <b>as soon as</b> you <u>arrive</u>.')}
+ ${row('before','Lock the door <b>before</b> you <u>leave</u>.')}
+ ${row('until / till','Wait <b>until</b> I <u>come</u> back.')}
+ ${row('when · while','I\'ll text you <b>when</b> I <u>get</u> home.')}
+ <div class="watch">❌ when I <s>will get</s> home → ✅ when I <b>get</b> home (present for future)</div>`,
+ notes:'ประเด็นหลักของหนังสือ: หลังคำบอกเวลา (after, as soon as, before, until, when, while) ใช้ present simple พูดถึงอนาคต ห้ามใช้ will / be going to และย้ายคำบอกเวลาไปต้นประโยคได้ โดยใส่ comma: As soon as we solve the problem, I\'ll call you.'},
+
+{stage:'คาบ 1 · 30–42′ Teach',html:`<h2>❓ Reason ➡️ Result</h2>
+ ${row(`${PR('rea','because')} ${star(3)}`,`I stayed home ${PR('rea','because')} I was sick.`)}
+ ${row(`${PR('rea','since / as')}`,`${PR('rea','Since')} it's late, let's go.`)}
+ ${row(`${PR('res','so … that')} ${star(2)}`,`It was ${PR('res','so')} hot ${PR('res','that')} we swam.`)}
+ ${row(`${PR('res','such … that')} ${star(2)}`,`It was ${PR('res','such')} a hot day ${PR('res','that')} we swam.`)}
+ <div class="hint">so + <b>adj/adv</b> · such + <b>(a) adj + noun</b></div>`,
+ notes:'so…that ตามด้วยคุณศัพท์/กริยาวิเศษณ์ ส่วน such…that ตามด้วย (a/an) + คุณศัพท์ + คำนาม ข้อสอบชอบให้เลือก so หรือ such'},
+
+{stage:'คาบ 1 · 30–42′ Teach',html:`<h2>↔️ Contrast: although (Book p.166) ${star(3)}</h2>
+ ${row(`${PR('con','although')}`,`${PR('con','Although')} it was hard, I finished it.`)}
+ ${row(`${PR('con','even though')}`,`I went out ${PR('con','even though')} I was tired.`)}
+ ${row(`${PR('con','whereas / while')}`,`I like cats, ${PR('con','whereas')} Ann likes dogs.`)}
+ <div class="watch">❌ <s>Although</s> it rained, <s>but</s> we played. → use only <b>one</b>!</div>`,
+ notes:'although / though / even though + ประโยค (S+V) วางต้นหรือกลางประโยคได้ (I finished my homework, although it was difficult.) ห้ามใช้ although คู่กับ but whereas/while ใช้เปรียบเทียบความต่างของ 2 สิ่ง'},
+
+{stage:'คาบ 2 · 0–8′ Teach',html:`<h2>🎯 Condition &amp; Purpose</h2>
+ ${row(`${PR('cnd','if')}`,`${PR('cnd','If')} it rains, we'll stay in.`)}
+ ${row(`${PR('cnd','unless')} ${star(3)}`,`${PR('cnd','Unless')} you hurry, you'll be late.`)}
+ ${row(`${PR('cnd','as long as')}`,`You can go ${PR('cnd','as long as')} you're back by 6.`)}
+ ${row(`${PR('pur','so that')} ${star(2)}`,`I study hard ${PR('pur','so that')} I can pass.`)}
+ ${row(`${PR('pur','in order to')} ${star(2)}`,`I study hard ${PR('pur','in order to')} pass.`)}
+ <div class="hint">unless = if … not &nbsp;|&nbsp; ❌ Unless you <s>don't</s> hurry</div>`,
+ notes:'unless มีความหมายปฏิเสธในตัวแล้ว = if…not ห้ามใส่ not ซ้ำ (หนังสือหน้า 166) so that + ประโยค ส่วน in order to + V1'},
+
+{stage:'คาบ 2 · 8–15′ ⭐ Trap',html:`<h2>⚖️ ⭐ Exam Trap: Clause or Noun?</h2>
+ <div class="trap"><div class="h">+ S + V (clause)</div><div class="h">+ noun / V-ing</div>
+  <div>${PR('con','although / even though')}</div><div>${PR('con','despite / in spite of')}</div>
+  <div>${PR('rea','because')}</div><div>${PR('rea','because of / due to')}</div>
+  <div>${PR('tim','while')}</div><div>${PR('tim','during')}</div></div>
+ <p class="cc">🤔 ___ the rain, we played. <span class="reveal ans">→ ${PR('con','Despite')} (+ noun)</span></p>
+ <p class="cc">🤔 ___ revising for hours, I failed. <span class="reveal ans">→ ${PR('con','In spite of')} (+ V-ing)</span></p>`,
+ notes:'ข้อสอบ O-NET ชอบออกจุดนี้มาก: ดูคำหลังช่องว่าง ถ้าเป็นประโยค (มีประธาน + กริยา) ใช้ although/because/while ถ้าเป็นคำนามหรือ V-ing ใช้ despite/in spite of/because of/due to/during (หนังสือหน้า 166)'},
+
+{stage:'คาบ 2 · 15–30′ Teach',html:`<h2>🪜 Connectives 1: Add &amp; Contrast</h2>
+ <div class="two"><div class="box" style="background:#dcf7ea"><p class="bx-h">➕ Addition</p><p>${PR('add','Moreover')} ${star(2)}</p><p>${PR('add','Furthermore')} ${star(1)}</p><p>${PR('add','In addition')} ${star(2)}</p><p>${PR('add','Besides')}</p></div>
+ <div class="box" style="background:#ffe8de"><p class="bx-h">↔️ Contrast</p><p>${PR('con','However')} ${star(3)}</p><p>${PR('con','Nevertheless')}</p><p>${PR('con','On the other hand')} ${star(2)}</p><p>${PR('con','In contrast')}</p></div></div>`,
+ notes:'คำเชื่อมกลุ่มนี้อยู่ระหว่าง 2 ประโยค ตามด้วย comma ตัวอย่าง: The hotel was cheap. However, the room was dirty. / The phone is fast. Moreover, it has a great camera.'},
+
+{stage:'คาบ 2 · 15–30′ Teach',html:`<h2>🪜 Connectives 2: Result · Example · Order</h2>
+ <div class="two"><div class="box" style="background:#e3f2ff"><p class="bx-h">➡️ Result</p><p>${PR('res','Therefore')} ${star(3)}</p><p>${PR('res','As a result')} ${star(2)}</p><p>${PR('res','Consequently / Thus')}</p><p>${PR('cnd','Otherwise')} ${star(2)} <small>(= if not)</small></p></div>
+ <div class="box" style="background:#fff4c2"><p class="bx-h">💡 Example · Order</p><p>${PR('tim','For example')} ${star(2)}</p><p>${PR('tim','such as')} + noun</p><p>${PR('tim','First → Then → Finally')}</p><p>${PR('tim','In conclusion')}</p></div></div>`,
+ notes:'กับดัก: such as + คำนาม (fruits such as oranges) ส่วน For example, + ประโยค otherwise = มิฉะนั้น: Wear a helmet; otherwise, you could get hurt.'},
+
+{stage:'คาบ 2 · 15–30′ Teach',html:`<h2>✏️ Punctuation (Book p.166)</h2>
+ <div class="punc">
+  <p>It rained<b class="mk1">,</b> ${PR('con','but')} we played.</p>
+  <p>${PR('con','Although')} it rained<b class="mk1">,</b> we played.</p>
+  <p>We played ${PR('con','although')} it rained.</p>
+  <p>It rained<b class="mk1">.</b> ${PR('con','However')}<b class="mk1">,</b> we played.</p>
+  <p>It rained<b class="mk1">;</b> ${PR('con','however')}<b class="mk1">,</b> we played.</p>
+  <p>It rained. We played<b class="mk1">,</b> ${PR('con','however')}<b class="mk1">.</b> <small>(at the end)</small></p></div>`,
+ notes:'however ไม่ใช่คำเชื่อมแบบ but จึงเชื่อม 2 ประโยคด้วย comma อย่างเดียวไม่ได้ ต้องใช้จุด (.) หรือ semicolon (;) และวาง however ท้ายประโยคหลังได้ (หนังสือหน้า 166)'},
+
+{stage:'คาบ 2 · 30–36′ Practice',alb:'ACTIVE LEARNING · Pair work',html:`<h2>🧱 Sentence Builder</h2>
+ <div class="sb"><div class="sb-a" id="sbA">🎲 Press Next</div><div class="sb-c" id="sbC">+ ?</div><div class="sb-a" id="sbB">…</div></div>
+ <div class="bigcard reveal" id="cornerAns" style="font-size:1em;background:#eafaf2;color:#14234a">—</div>
+ <p class="modes"><button class="flip" onclick="nextSB()">🎲 Next</button><button class="flip t-only" onclick="showSB()">✅ Model</button></p>`,
+ notes:'กด Next จะสุ่ม 2 ประโยค + คำเชื่อม ให้คู่เขียนเชื่อมเป็นประโยคเดียวบนไวท์บอร์ดภายใน 30 วินาที คู่ที่ถูก (รวม comma/จุด) ได้คะแนนทีม กด Model เพื่อเฉลย'},
+
+{stage:'คาบ 2 · 36–42′ Practice',alb:'ACTIVE LEARNING · Card Sort',html:`<h2>🗂️ Connector Sort (Group)</h2>
+ <p class="cue2">moreover · however · therefore · because · so that · in addition · although · as a result · since · in order to · whereas · due to</p>
+ <div class="sort">
+  <div style="background:#dcf7ea"><b>➕ Add</b><span class="reveal ans">moreover, in addition</span></div>
+  <div style="background:#ffe8de"><b>↔️ Contrast</b><span class="reveal ans">however, although, whereas</span></div>
+  <div style="background:#e3f2ff"><b>➡️ Result</b><span class="reveal ans">therefore, as a result</span></div>
+  <div style="background:#efe4ff"><b>❓ Reason</b><span class="reveal ans">because, since, due to</span></div>
+  <div style="background:#fff4c2"><b>🎯 Purpose</b><span class="reveal ans">so that, in order to</span></div></div>`,
+ notes:'แจกบัตรคำ 12 ใบให้กลุ่มละชุด แยกลงกล่อง 5 กลุ่มภายใน 3 นาที แล้วกด ▶ เฉลยทีละกล่อง กลุ่มที่ถูกมากสุดได้คะแนนทีม'},
+
+{stage:'คาบ 2 · 42–45′ O-NET',html:`<h2>🏆 O-NET Must-know <span class="small th">(จากแนวข้อสอบที่เผยแพร่)</span></h2>
+ <div class="tier t3"><span class="tg">⭐⭐⭐</span><span>although / despite · because / because of · however · therefore · unless</span></div>
+ <div class="tier t2"><span class="tg">⭐⭐</span><span>moreover · on the other hand · whereas · so/such…that · both/either/neither · so that / in order to · otherwise</span></div>
+ <div class="tier t1"><span class="tg">⭐</span><span>as a result · for example / such as · as soon as · in addition (to) · even though</span></div>
+ <p class="th small">* จัดลำดับจากแนวข้อสอบและหนังสือเตรียมสอบ ไม่ใช่สถิติทางการของ สทศ.</p>`,
+ notes:'แหล่งเตรียมสอบระบุว่าคำเชื่อมกลุ่มบอกผล เพิ่มเติม ขัดแย้ง ยกตัวอย่าง ลำดับ สรุป พบบ่อยในข้อสอบ GAT/O-NET ส่วนการให้ดาวเป็นการจัดลำดับความสำคัญจากรูปแบบข้อสอบที่พบบ่อย ไม่ใช่สถิติทางการ'},
+
+{stage:'คาบ 2 · 42–45′ O-NET',html:`<h2>📝 O-NET Style Practice</h2>
+ <div class="cards8">
+  <p>1. ___ the heavy rain, the match continued. <span class="reveal ans">→ Despite</span></p>
+  <p>2. She studied hard; ___, she failed. <span class="reveal ans">→ however</span></p>
+  <p>3. You can't enter ___ you have a ticket. <span class="reveal ans">→ unless</span></p>
+  <p>4. Neither my parents nor my brother ___ meat. <span class="reveal ans">→ eats</span></p>
+  <p>5. It was ___ a good film that I saw it twice. <span class="reveal ans">→ such</span></p>
+  <p>6. I'll call you as soon as I ___ home. <span class="reveal ans">→ get</span></p></div>`,
+ notes:'ให้นักเรียนตอบด้วยการชูนิ้ว/ไวท์บอร์ดเล็ก แล้วกด ▶ เฉลยทีละข้อ ถามเหตุผลทุกข้อ (ดูคำหลังช่องว่าง, ดูเครื่องหมายวรรคตอน, ดูประธานตัวใกล้)'},
+
+{stage:'คาบ 2 · 45–48′',html:`<h2>🇹🇭 Common Mistakes</h2>
+ <div class="mist">
+  <p>❌ <s>Although</s> it rained, <s>but</s> we played.</p><p class="reveal ans">✔ drop one</p>
+  <p>❌ Despite <s>it rained</s>, we played.</p><p class="reveal ans">✔ Despite the rain</p>
+  <p>❌ Because of <s>it was late</s>, …</p><p class="reveal ans">✔ Because it was late</p>
+  <p>❌ Unless you <s>don't</s> study, …</p><p class="reveal ans">✔ Unless you study</p>
+  <p>❌ <s>Even</s> I was tired, …</p><p class="reveal ans">✔ Even though I was</p>
+  <p>❌ When I <s>will</s> arrive, …</p><p class="reveal ans">✔ When I arrive</p></div>`,
+ notes:'ให้คู่แก้ประโยคก่อน แล้วกด ▶ เฉลยทีละข้อ ข้อผิดพลาดเหล่านี้คือตัวลวงที่พบบ่อยในข้อสอบ Error recognition'},
+
+{stage:'คาบ 2 · 48–50′ Exit',alb:'EXIT TICKET',html:`<h2>🎟️ Exit Ticket 3-2-1</h2>
+ <div class="goals">
+  <p><span class="num3">3</span> sentences: ${PR('con','although')} · ${PR('res','therefore')} · ${PR('cnd','unless')}</p>
+  <p><span class="num3">2</span> pairs: ${PR('con','despite')} vs ${PR('con','although')}, ${PR('rea','because of')} vs ${PR('rea','because')}</p>
+  <p><span class="num3">1</span> question you still have</p></div>
+ <p class="th small">🏠 การบ้าน: แบบฝึก C–F ในเว็บ + Destination B1 Unit 40 หน้า 167–168</p>`,
+ notes:'เก็บ Exit ticket ไว้ตรวจ ให้ชูนิ้วบอกความมั่นใจ 1–5 อีกครั้ง'},
+
+{teacher:true,alb:'TEACHER ONLY',html:`<h2>🔑 Answer Key · Practice A–F</h2><div class="akslot"></div>`,
+ notes:'กด ▶ เพื่อเปิดเฉลยทีละแบบฝึก'}
+];
+let slides=allSlides;
+
+
+let cur=0, notesOn=false, cornerMode='mix';
+function renderSlides(){
+  $('#slideStage').innerHTML=slides.map((s,i)=>`<div class="slide${i===cur?' active':''}">${s.html}${s.alb?`<span class="alb">${s.alb}</span>`:''}${s.stage?`<span class="stage t-only">${s.stage}</span>`:''}<span class="num">${i+1}/${slides.length}</span></div>`).join('');
+  $('#dots').innerHTML=slides.map((_,i)=>`<i data-i="${i}" class="${i===cur?'on':''}"></i>`).join('');
+  $$('#dots i').forEach(d=>d.onclick=()=>go(+d.dataset.i));
+  const slot=$('.akslot');if(slot&&typeof KEY!=='undefined')slot.innerHTML=EX.map(e=>`<p style="margin:.3em 0"><b>${e.id}. ${e.title}</b> <span class="reveal ans" style="color:#142a66">${KEY[e.id].map((k,i)=>`${i+1}) ${k==='ok'?'✔':k}`).join(' · ')}</span></p>`).join('');
+  if(typeof hz==='function')hz($('#slideStage'));
+  showNotes();fitSlide();
+}
+function fitSlide(){const s=$$('.slide')[cur];if(!s)return;let f=1;s.style.setProperty('--fit',1);
+  for(let k=0;k<12&&(s.scrollHeight>s.clientHeight+2||s.scrollWidth>s.clientWidth+2);k++){f-=.05;s.style.setProperty('--fit',f)}}
+window.addEventListener('resize',()=>fitSlide());document.addEventListener('fullscreenchange',()=>setTimeout(fitSlide,120));
+const ansEls=()=>{const s=$$('.slide')[cur];return s?[...s.querySelectorAll('.reveal.ans')]:[]};
+function updCounter(){const a=ansEls(),c=$('#ansCounter');if(!c)return;if(!a.length||ROLE!=='teacher'){c.style.display='none';return}
+  c.style.display='';c.textContent=`เฉลย ${a.filter(x=>x.classList.contains('show')).length}/${a.length}`}
+function stepNext(){if(ROLE==='teacher'){const h=ansEls().find(x=>!x.classList.contains('show'));if(h){h.classList.add('show');beep(true);updCounter();showNotes();return}}go(cur+1)}
+function go(i){cur=Math.max(0,Math.min(slides.length-1,i));$$('.slide').forEach((s,k)=>s.classList.toggle('active',k===cur));$$('#dots i').forEach((d,k)=>d.classList.toggle('on',k===cur));showNotes();updCounter();fitSlide()}
+function showNotes(){const s=$$('.slide')[cur];let qs='';
+  if(s){const a=[...s.querySelectorAll('.reveal.ans')];if(a.length)qs='<div style="margin-top:8px"><b>🔑 เฉลยในหน้านี้:</b><ol style="margin:4px 0 0 1.2em;padding:0">'+a.map(x=>{const p=x.closest('p,tr');const q=p?p.textContent.replace(x.textContent,'').trim():'';return `<li>${q?q+' ':''}<b style="color:var(--ok)">${x.textContent.trim()}</b> ${x.classList.contains('show')?'✅':''}</li>`}).join('')+'</ol></div>'}
+  $('#notes').innerHTML='📝 <b>ขั้นตอนการสอน (สไลด์ '+(cur+1)+'):</b> '+slides[cur].notes+qs;$('#notes').classList.toggle('hide',!notesOn||ROLE!=='teacher')}
+$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>stepNext();
+$('#noteBtn').onclick=()=>{notesOn=!notesOn;showNotes();$('#noteBtn').classList.toggle('primary',notesOn)};
+$('#revealAll').onclick=()=>{ansEls().forEach(x=>x.classList.add('show'));updCounter();showNotes()};
+$('#hideAll').onclick=()=>{ansEls().forEach(x=>x.classList.remove('show'));updCounter();showNotes()};
+$('#fs').onclick=()=>{const el=$('#slideStage');try{if(document.fullscreenElement)document.exitFullscreen();else el.requestFullscreen().catch(()=>toast('เบราว์เซอร์ไม่อนุญาตโหมดเต็มจอ'))}catch(e){toast('เบราว์เซอร์ไม่อนุญาตโหมดเต็มจอ')}};
+document.addEventListener('keydown',e=>{if(!$('#v-slides').classList.contains('active'))return;if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName))return;
+  if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown'){e.preventDefault();stepNext()}if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(cur-1)}});
+let swX=null;$('#slideStage').addEventListener('touchstart',e=>swX=e.touches[0].clientX,{passive:true});
+$('#slideStage').addEventListener('touchend',e=>{if(swX===null)return;const dx=e.changedTouches[0].clientX-swX;if(Math.abs(dx)>60){dx<0?stepNext():go(cur-1)};swX=null});
+let tpsT=null;function runTimer(s){clearInterval(tpsT);let t=s;const el=$('#tps');const f=()=>{el.textContent=Math.floor(t/60)+':'+String(t%60).padStart(2,'0');if(t<=0){clearInterval(tpsT);beep(true)}t--};f();tpsT=setInterval(f,1000)}
+const cornerBank={time:[['7:30','at'],['Monday','on'],['July','in'],['2026','in'],['summer','in'],['night','at'],['my birthday','on'],['the afternoon','in'],['Songkran','at'],['15th August','on'],['the moment','at'],['Friday evening','on'],['the future','in'],['noon','at'],['a minute','in'],['New Year\'s Day','on']],
+ place:[['Thailand','in'],['the wall','on'],['the bus stop','at'],['the kitchen','in'],['page 20','on'],['Koh Chang','on'],['a party','at'],['my bag','in'],['the beach','on'],['99 Ngamwongwan Road','at'],['Asia','in'],['the left','on'],['the door','at'],['the desert','in'],['the top','at'],['the table','on']]};
+let lastCorner=null;
+function nextCorner(){const bank=cornerMode==='mix'?[...cornerBank.time,...cornerBank.place]:cornerBank[cornerMode];let it;do{it=bank[Math.floor(Math.random()*bank.length)]}while(bank.length>1&&it===lastCorner);lastCorner=it;
+  const w=$('#cornerWord'),a=$('#cornerAns');if(!w)return;w.textContent='___ '+it[0];a.textContent=it[1].toUpperCase()+' '+it[0];a.style.background=`var(--${it[1]})`;a.classList.remove('show')}
+function showCorner(){const a=$('#cornerAns');if(lastCorner){a.classList.add('show');beep(true)}}
+const SBANK=[
+ ['It was raining.','We went to the beach.','although','Although it was raining, we went to the beach.'],
+ ['I was hungry.','I ate two sandwiches.','so','I was hungry, so I ate two sandwiches.'],
+ ['She studied hard.','She passed the exam.','therefore','She studied hard; therefore, she passed the exam.'],
+ ['The bus was late.','The traffic was bad.','because','The bus was late because the traffic was bad.'],
+ ['You must hurry.','You will miss the train.','otherwise','You must hurry; otherwise, you will miss the train.'],
+ ['He is rich.','He is not happy.','however','He is rich. However, he is not happy.'],
+ ['the heavy rain','The game continued.','despite','Despite the heavy rain, the game continued.'],
+ ['You don\'t study.','You will fail.','unless','You will fail unless you study.'],
+ ['I like cats.','My sister likes dogs.','whereas','I like cats, whereas my sister likes dogs.'],
+ ['She is smart.','She is kind.','not only … but also','She is not only smart but also kind.'],
+ ['I will call you.','I arrive home.','as soon as','I will call you as soon as I arrive home.'],
+ ['The phone is cheap.','It has a great camera.','moreover','The phone is cheap. Moreover, it has a great camera.']];
+let sbLast=null;
+function nextSB(){let it;do{it=SBANK[Math.floor(Math.random()*SBANK.length)]}while(it===sbLast);sbLast=it;
+ const a=$('#sbA'),b=$('#sbB'),c=$('#sbC'),m=$('#cornerAns');if(!a)return;a.textContent=it[0];b.textContent=it[1];c.textContent='🔗 '+it[2];m.textContent=it[3];m.classList.remove('show');
+ if(typeof hz==='function'){hz(a.parentNode)}}
+function showSB(){const m=$('#cornerAns');if(sbLast){m.classList.add('show');beep(true)}}
+
+/* ============ PRACTICE DATA (original items following book exercise types A–F) ============ */
+const EX=[
+ {id:'A',title:'Time words + present (Book p.166)',th:'หลังคำบอกเวลา ใช้ present simple พูดถึงอนาคต',type:'choose',items:[
+  ['I\'ll text you when I ___ home.',['get','will get'],'get'],
+  ['We won\'t start until the teacher ___.',['arrives','will arrive'],'arrives'],
+  ['She\'ll call you as soon as the meeting ___.',['finishes','will finish'],'finishes'],
+  ['After you ___ this test, you can go home.',['finish','are going to finish'],'finish'],
+  ['Turn off the lights before you ___.',['leave','will leave'],'leave'],
+  ['Will you visit the Eiffel Tower while you ___ in Paris?',['are','will be'],'are'],
+  ['I ___ you as soon as I hear any news.',['will tell','tell'],'will tell'],
+  ['Wait here until I ___ back.',['come','will come'],'come']]},
+ {id:'B',title:'Although · Despite · However',th:'เลือกคำที่ถูก: ดูว่าหลังช่องว่างเป็นประโยคหรือคำนาม',type:'choose',items:[
+  ['___ the water was cold, we went swimming.',['Although','Despite'],'Although'],
+  ['___ the cold water, we went swimming.',['Although','Despite'],'Despite'],
+  ['___ taking a map, we got lost.',['In spite of','Although'],'In spite of'],
+  ['The phone was cheap. ___, it worked well.',['However','Although'],'However'],
+  ['We enjoyed the trip ___ the bad weather.',['although','despite'],'despite'],
+  ['I don\'t like sweets, ___ I love chocolate.',['although','despite'],'although'],
+  ['The flight was delayed ___ the storm.',['because','because of'],'because of'],
+  ['Nobody talked ___ the exam.',['while','during'],'during']]},
+ {id:'C',title:'Look at the pictures',th:'ดูภาพแล้วเลือกคำเชื่อม',type:'pic',choices:['and','but','so','because','if'],items:[
+  ['🌧️⚽','It was raining, ___ we still played football.','but'],['🤒🛏️','She stayed in bed ___ she was sick.','because'],
+  ['😴📚','He was tired, ___ he went to bed early.','so'],['🌞🏖️','___ it\'s sunny tomorrow, we\'ll go to the beach.','if'],
+  ['🍕🍔','I\'d like a pizza ___ a burger, please.','and'],['💰🏠','He is rich, ___ he lives in a small house.','but'],
+  ['🌧️🏡','___ it rains, we\'ll stay at home.','if'],['⏰🚌','I woke up late, ___ I missed the bus.','so']]},
+ {id:'D',title:'Pairs + verb agreement',th:'คำเชื่อมแบบคู่ และกริยาตามประธานตัวใกล้',type:'choose',items:[
+  ['___ Tom and Ann are in my class.',['Both','Either'],'Both'],
+  ['You can ___ stay here or come with us.',['either','neither'],'either'],
+  ['___ my father nor my mother drinks coffee.',['Neither','Either'],'Neither'],
+  ['She is not only smart ___ kind.',['but also','and also'],'but also'],
+  ['Neither the students nor the teacher ___ ready.',['is','are'],'is'],
+  ['Either my sister or my parents ___ going to pick me up.',['is','are'],'are'],
+  ['Both the bus and the train ___ crowded today.',['is','are'],'are'],
+  ['I don\'t know ___ he will come or not.',['whether','either'],'whether']]},
+ {id:'E',title:'Connectives & unless',th:'เลือกคำเชื่อมให้เหมาะกับความหมาย',type:'choose',items:[
+  ['The hotel was cheap. ___, the room was dirty.',['However','Therefore'],'However'],
+  ['It rained all day. ___, the match was cancelled.',['Moreover','Therefore'],'Therefore'],
+  ['This phone is fast. ___, it has a great camera.',['Moreover','However'],'Moreover'],
+  ['Wear a helmet. ___, you could get hurt.',['Otherwise','Besides'],'Otherwise'],
+  ['Many fruits are rich in vitamin C, ___ oranges and kiwis.',['for example','such as'],'such as'],
+  ['City life is exciting. ___, it can be stressful.',['On the other hand','As a result'],'On the other hand'],
+  ['He didn\'t study. ___, he failed the test.',['As a result','In addition'],'As a result'],
+  ['You can\'t go in ___ you have a ticket.',['unless','if'],'unless']]},
+ {id:'F',title:'Text: My First Part-time Job',th:'อ่านข้อความแล้วเลือกคำเชื่อมในแต่ละช่อง',type:'cloze',choices:['—','although','because','but','so','however','moreover','therefore','while','unless','despite','as soon as'],
+  text:'Last summer I got a part-time job at a café {because} I wanted to save money for a new laptop. {Although} the work was hard, I enjoyed it. I worked from 8 a.m. to 2 p.m., {so} I had to wake up very early. {While} I was making drinks, my friend served the customers. The manager was strict; {however}, she was always fair. She often said, "You can\'t go home {unless} the tables are clean." The job taught me to be responsible. {Moreover}, I learned how to talk to customers politely. I saved enough money in two months; {therefore}, I bought my laptop {as soon as} the job ended. I was tired, {but} I was really proud of myself.'}
+];
+const KEY={};EX.forEach(e=>{KEY[e.id]=e.type==='cloze'?[...e.text.matchAll(/\{([^}]+)\}/g)].map(m=>m[1].toLowerCase()):e.items.map(it=>it[it.length-1])});
+
+const state={};let exCur='A';
+function renderExNav(){$('#exNav').innerHTML=EX.map(e=>`<button data-id="${e.id}" class="${e.id===exCur?'active':''}">${e.id} · ${e.title}</button>`).join('');
+  $$('#exNav button').forEach(b=>b.onclick=()=>{exCur=b.dataset.id;renderExNav();renderEx()})}
+function bold(s){return s.replace(/\*\*(.+?)\*\*/g,'<b style="text-decoration:underline">$1</b>')}
+function renderEx(){
+  const e=EX.find(x=>x.id===exCur);state[e.id]=state[e.id]||{ans:{},checked:false};const st=state[e.id];
+  let h=`<div class="card"><div class="ex-head"><div class="ex-letter">${e.id}</div><div><h3 style="margin:0">${e.title}</h3><div class="th" style="color:var(--muted)">${e.th}</div></div><div class="score" id="exScore"></div></div>`;
+  if(e.type==='tick'){
+    e.items.forEach((it,i)=>{h+=`<div class="q"><span class="n">${i+1}</span><span style="flex:1;min-width:240px">${bold(it[0])}</span><span class="opts" data-q="${i}">${['ok','in','on','at'].map(o=>`<button class="opt" data-v="${o}">${o==='ok'?'✔ correct':o}</button>`).join('')}</span><div class="fb" id="fb${i}"></div></div>`});
+  }else if(e.type==='pick'||e.type==='choose'){
+    e.items.forEach((it,i)=>{const ch=e.type==='choose'?it[1]:e.choices;const parts=it[0].split('___');
+      h+=`<div class="q"><span class="n">${i+1}</span><span style="flex:1;min-width:240px">${parts[0]}<span class="gap" id="g${i}">&nbsp;</span>${parts[1]}</span><span class="opts" data-q="${i}">${ch.map(o=>`<button class="opt" data-v="${o}">${o}</button>`).join('')}</span><div class="fb" id="fb${i}"></div></div>`});
+  }else if(e.type==='pic'){
+    h+='<div class="pics">'+e.items.map((it,i)=>{const parts=it[1].split('___');return `<div class="pic"><div class="scene">${it[0]}</div><p><b>${i+1}.</b> ${parts[0]}<span class="gap" id="g${i}">&nbsp;</span>${parts[1]}</p><span class="opts" data-q="${i}">${e.choices.map(o=>`<button class="opt" data-v="${o}">${o}</button>`).join('')}</span></div>`}).join('')+'</div>';
+  }else if(e.type==='cloze'){
+    let n=0;h+='<div class="cloze">'+e.text.replace(/\{([^}]+)\}/g,(m,w)=>{const i=n++;const cap=w[0]===w[0].toUpperCase();
+      return `<b>(${i+1})</b> <select data-q="${i}">${e.choices.map(o=>`<option value="${o}">${cap&&o!=='—'?o[0].toUpperCase()+o.slice(1):o}</option>`).join('')}</select>`})+'</div>';
+  }
+  h+=`<div class="actions"><button class="btn go" id="chk">✔ ตรวจคำตอบ</button><button class="btn t-only" id="showKey">👁 แสดงเฉลย</button><button class="btn" id="reset">↺ เริ่มใหม่</button></div></div>`;
+  $('#exWrap').innerHTML=h;
+  // restore & bind
+  $$('#exWrap .opts').forEach(g=>{const q=+g.dataset.q;g.querySelectorAll('.opt').forEach(b=>{if(st.ans[q]===b.dataset.v)b.classList.add('sel');
+    b.onclick=()=>{st.ans[q]=b.dataset.v;st.checked=false;g.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel','right','wrong'));b.classList.add('sel');
+      const gp=$('#g'+q);if(gp){gp.textContent=b.dataset.v;gp.className='gap'}const fb=$('#fb'+q);if(fb){fb.textContent='';fb.className='fb'}}});
+    const gp=$('#g'+q);if(gp&&st.ans[q])gp.textContent=st.ans[q];});
+  $$('#exWrap select').forEach(s=>{const q=+s.dataset.q;if(st.ans[q])s.value=st.ans[q];s.onchange=()=>{st.ans[q]=s.value;s.className=''}});
+  $('#chk').onclick=()=>checkEx(e,false);$('#showKey').onclick=()=>checkEx(e,true);
+  $('#reset').onclick=()=>{state[e.id]={ans:{},checked:false};renderEx()};
+}
+function checkEx(e,reveal){
+  const st=state[e.id],key=KEY[e.id];let score=0;
+  key.forEach((k,i)=>{
+    if(reveal&&!st.ans[i]) st.ans[i]=null;
+    const a=st.ans[i];const ok=a===k;if(ok)score++;
+    if(e.type==='cloze'){const s=$(`#exWrap select[data-q="${i}"]`);if(reveal){s.value=k}s.className=(reveal||ok)?'right':(a&&a!=='—'?'wrong':'wrong');return}
+    const g=$(`#exWrap .opts[data-q="${i}"]`);g.querySelectorAll('.opt').forEach(b=>{b.classList.remove('sel','right','wrong');
+      if(b.dataset.v===k&&(ok||reveal))b.classList.add('right');if(b.dataset.v===a&&!ok)b.classList.add('wrong')});
+    const gp=$('#g'+i);if(gp){gp.textContent=reveal?k:(a||' ');gp.className='gap '+((ok||reveal)?'right':'wrong')}
+    const fb=$('#fb'+i);if(fb&&e.type==='tick'){fb.textContent=ok?'✔ Correct!':(!reveal&&ROLE!=='teacher'&&a)?'✘ ยังไม่ถูก ลองใหม่อีกครั้ง':(reveal||a?'→ '+(k==='ok'?'ประโยคนี้ถูกแล้ว':'ต้องใช้ "'+k+'"'):'ยังไม่ได้ตอบ');fb.className='fb '+(ok?'ok':'no')}
+  });
+  if(!reveal){$('#exScore').textContent=`คะแนน ${score}/${key.length}`;beep(score>=key.length*.7);toast(score===key.length?'🎉 Perfect!':'ได้ '+score+'/'+key.length)}
+  else $('#exScore').textContent='แสดงเฉลยแล้ว';
+}
+renderExNav();renderEx();
+
+/* ============ QUIZ ============ */
+const QUIZ=[
+ ['___ he was very tired, he continued working.',['Despite','Although','Because of','However'],1],
+ ['___ the traffic jam, we arrived on time.',['Although','Even though','In spite of','Unless'],2],
+ ['The match was cancelled ___ the heavy rain.',['because','because of','although','so'],1],
+ ['She practised every day; ___, she won the competition.',['however','therefore','otherwise','although'],1],
+ ['You won\'t pass the exam ___ you study harder.',['if','unless','so','because'],1],
+ ['Neither Tom nor his friends ___ interested in the trip.',['is','are','was','has'],1,'กริยาตามประธานตัวใกล้ (his friends)'],
+ ['My brother loves sports, ___ I prefer reading.',['whereas','because','so','unless'],0],
+ ['It was ___ a good film that we watched it twice.',['so','such','very','too'],1,'such + a + adj + noun'],
+ ['He saved money ___ he could buy a new bike.',['so that','such that','because','although'],0],
+ ['Take a map with you; ___, you might get lost.',['moreover','therefore','otherwise','however'],2],
+ ['Which sentence is correct?',['Although it was late, but we went out.','Although it was late, we went out.','Despite it was late, we went out.','Because of it was late, we went out.'],1,'although ใช้คู่กับ but ไม่ได้ / despite, because of + คำนาม'],
+ ['The new phone is light. ___, its battery lasts two days.',['Moreover','However','Otherwise','Instead'],0],
+ ['I will call you as soon as I ___ in Bangkok.',['arrive','will arrive','arrived','am going to arrive'],0,'หลัง as soon as ใช้ present simple พูดถึงอนาคต'],
+ ['She is not only clever ___ very friendly.',['and','but also','or','so'],1],
+ ['___ studying abroad is expensive, many students want to do it.',['Despite','Even though','Because of','Therefore'],1]
+];
+const rooms=[];for(let i=1;i<=12;i++)rooms.push('ม.4/'+i);$('#stRoom').innerHTML=rooms.map(r=>`<option>${r}</option>`).join('');
+let quizOrder=[],quizAns={};
+$('#startQuiz').onclick=()=>{
+  const nm=$('#stName').value.trim(),no=$('#stNo').value.trim();
+  if(!nm||!no){$('#startErr').textContent='กรุณากรอกชื่อและเลขที่ให้ครบ';return}
+  $('#startErr').textContent='';quizOrder=shuffle(QUIZ.map((_,i)=>i)).slice(0,10);quizAns={};
+  $('#quizWho').textContent=`${nm} · เลขที่ ${no} · ${$('#stRoom').value}`;
+  $('#qList').innerHTML=quizOrder.map((qi,n)=>{const q=QUIZ[qi];return `<div class="qz" id="qz${n}"><div class="stem"><b>${n+1}.</b> ${q[0]}</div><div class="choices">${q[1].map((c,ci)=>`<button data-n="${n}" data-c="${ci}">${String.fromCharCode(97+ci)}. ${c}</button>`).join('')}</div><div class="fb" style="padding:6px 0 0"></div></div>`}).join('');
+  $$('#qList .choices button').forEach(b=>b.onclick=()=>{const n=+b.dataset.n;quizAns[n]=+b.dataset.c;b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('sel',x===b));
+    const c=Object.keys(quizAns).length;$('#ansCount').textContent=c;$('#qProg').style.width=(c/quizOrder.length*100)+'%'});
+  $('#ansCount').textContent=0;$('#qProg').style.width='0';
+  $('#quizStart').style.display='none';$('#quizResult').style.display='none';$('#quizBody').style.display='block';$('#submitQuiz').disabled=false;window.scrollTo(0,0);
+};
+$('#submitQuiz').onclick=async()=>{
+  const left=quizOrder.length-Object.keys(quizAns).length;
+  if(left>0&&!(await ask(`ยังไม่ได้ตอบ ${left} ข้อ ต้องการส่งคำตอบเลยหรือไม่?`)))return;
+  let score=0;quizOrder.forEach((qi,n)=>{const q=QUIZ[qi],a=quizAns[n],ok=a===q[2];if(ok)score++;
+    const box=$('#qz'+n);box.querySelectorAll('.choices button').forEach((b,ci)=>{b.disabled=true;b.classList.remove('sel');if(ci===q[2]&&(ok||ROLE==='teacher'))b.classList.add('right');else if(ci===a)b.classList.add('wrong')});
+    const fb=box.querySelector('.fb');fb.className='fb '+(ok?'ok':'no');fb.textContent=ok?'✔ ถูกต้อง':(ROLE==='teacher'?'✘ คำตอบที่ถูก: '+q[1][q[2]]+(q[3]?' — '+q[3]:''):'✘ ยังไม่ถูก')});
+  $('#submitQuiz').disabled=true;
+  const pct=Math.round(score/quizOrder.length*100);const lvl=pct>=80?'ดีมาก 🌟':pct>=70?'ดี 👍':pct>=50?'พอใช้ 🙂':'ควรปรับปรุง 💪';
+  $('#quizResult').innerHTML=`<div class="result th"><div>${$('#quizWho').textContent}</div><div class="big">${score}/${quizOrder.length}</div><div style="font-size:22px;font-weight:800">${pct}% · ${lvl} · ${pct>=70?'ผ่านเกณฑ์':'ยังไม่ผ่านเกณฑ์ (70%)'}</div>
+    <div class="actions" style="justify-content:center"><button class="btn go" onclick="newStudent()">คนถัดไป ▶</button><button class="btn" onclick="document.getElementById('qList').scrollIntoView({behavior:'smooth'})">ดูผลรายข้อ ↓</button></div></div>`;
+  $('#quizResult').style.display='block';$('#quizBody').parentNode.insertBefore($('#quizResult'),$('#quizBody'));
+  beep(pct>=70);
+  const rs=store.get('u40results',[]);rs.push({name:$('#stName').value.trim(),no:+$('#stNo').value,room:$('#stRoom').value,score,total:quizOrder.length,pct,time:new Date().toLocaleString('th-TH')});store.set('u40results',rs);renderSum();window.scrollTo(0,0);
+};
+function newStudent(){$('#stName').value='';$('#stNo').value='';$('#quizBody').style.display='none';$('#quizResult').style.display='none';$('#quizStart').style.display='block';window.scrollTo(0,0)}
+function renderSum(){
+  const rs=store.get('u40results',[]).sort((a,b)=>a.room.localeCompare(b.room)||a.no-b.no);
+  if(!rs.length){$('#sumTable').innerHTML='<p class="th" style="color:var(--muted)">ยังไม่มีผลการทดสอบ</p>';return}
+  const avg=(rs.reduce((s,r)=>s+r.score,0)/rs.length).toFixed(2),pass=rs.filter(r=>r.pct>=70).length;
+  $('#sumTable').innerHTML=`<p class="th"><b>จำนวน</b> ${rs.length} คน · <b>เฉลี่ย</b> ${avg}/10 · <b>ผ่านเกณฑ์</b> ${pass} คน (${Math.round(pass/rs.length*100)}%)</p>
+   <div style="overflow:auto"><table class="sum th"><tr><th>ห้อง</th><th>เลขที่</th><th>ชื่อ</th><th>คะแนน</th><th>%</th><th>ผล</th><th>เวลา</th></tr>${rs.map(r=>`<tr><td>${r.room}</td><td>${r.no}</td><td style="text-align:left">${r.name.replace(/</g,'&lt;')}</td><td>${r.score}</td><td>${r.pct}</td><td style="color:${r.pct>=70?'var(--ok)':'var(--bad)'}">${r.pct>=70?'ผ่าน':'ไม่ผ่าน'}</td><td>${r.time}</td></tr>`).join('')}</table></div>`;
+}
+$('#copyRes').onclick=async()=>{const rs=store.get('u40results',[]);if(!rs.length){toast('ยังไม่มีข้อมูล');return}
+  const txt=['ห้อง\tเลขที่\tชื่อ\tคะแนน(10)\t%'].concat(rs.map(r=>`${r.room}\t${r.no}\t${r.name}\t${r.score}\t${r.pct}`)).join('\n');
+  try{await navigator.clipboard.writeText(txt);toast('คัดลอกแล้ว ✔ วางใน Excel ได้เลย')}catch(e){toast('คัดลอกไม่สำเร็จ')}};
+$('#clearRes').onclick=async()=>{if(await ask('ล้างผลการทดสอบทั้งหมดในเครื่องนี้?')){store.set('u40results',[]);renderSum();toast('ล้างแล้ว')}};
+renderSum();
+
+/* ============ ANSWER KEY ============ */
+$('#answerKey').innerHTML=EX.map(e=>`<p><b>${e.id}. ${e.title}</b><br>${KEY[e.id].map((k,i)=>`${i+1}) ${k==='ok'?'✔':k}`).join(' &nbsp; ')}</p>`).join('')+
+ `<p><b>Mini Quiz</b><br>${QUIZ.map((q,i)=>`${i+1}) ${q[1][q[2]]}`).join(' &nbsp; ')}<br><span style="color:var(--muted);font-size:14px">(ลำดับข้อในหน้าทดสอบจะถูกสุ่ม)</span></p>`;
+
+/* ============ TEAMS ============ */
+const TCOL=['#ef4444','#3b82f6','#22c55e','#eab308'];
+let teams=store.get('u40teams',[{n:'Team AND',p:0},{n:'Team BUT',p:0},{n:'Team SO',p:0},{n:'Team OR',p:0}]);
+function renderTeams(){$('#teams').innerHTML=`<div style="font-weight:900;margin-bottom:6px">🏆 Team Scores</div>`+teams.map((t,i)=>`<div class="team"><span class="sw" style="background:${TCOL[i]}"></span><span class="nm">${t.n}</span><button data-i="${i}" data-d="-1">−</button><span class="pt">${t.p}</span><button data-i="${i}" data-d="1" style="background:#fbbf24">+</button></div>`).join('')+`<button class="btn" id="tReset" style="width:100%;margin-top:6px">รีเซ็ตคะแนน</button>`;
+  $$('#teams .team button').forEach(b=>b.onclick=()=>{const t=teams[+b.dataset.i];t.p=Math.max(0,t.p+ +b.dataset.d);if(+b.dataset.d>0)beep(true);store.set('u40teams',teams);renderTeams()});
+  $('#tReset').onclick=async()=>{if(await ask('รีเซ็ตคะแนนทุกทีม?')){teams.forEach(t=>t.p=0);store.set('u40teams',teams);renderTeams()}}}
+$('#teamBtn').onclick=()=>$('#teams').classList.toggle('show');renderTeams();
+/* ============ READING TOOLS: hover · drag-highlight · speak · translate ============ */
+const GL={
+'as soon as':'ทันทีที่','even though':'แม้ว่า','in spite of':'แม้จะมี (+นาม/V-ing)','because of':'เพราะ (+นาม)','due to':'เนื่องจาก (+นาม)','as a result':'ผลที่ตามมาคือ',
+'on the other hand':'ในทางกลับกัน','in addition':'นอกจากนี้','in addition to':'นอกจาก...แล้ว','for example':'ตัวอย่างเช่น','such as':'เช่น (+นาม)','in order to':'เพื่อที่จะ (+V1)',
+'so that':'เพื่อที่ (+ประโยค)','not only':'ไม่เพียงแต่','but also':'แต่ยัง...ด้วย','as long as':'ตราบใดที่','in contrast':'ในทางตรงกันข้าม','in conclusion':'โดยสรุป',
+'neither … nor':'ไม่...และไม่...','either … or':'...หรือ...','both … and':'ทั้ง...และ...','so … that':'มากจน...','such … that':'มากเสียจน...',
+'part-time job':'งานพาร์ทไทม์','traffic jam':'รถติด','save money':'เก็บเงิน','saved enough money':'เก็บเงินได้พอ','woke up':'ตื่นนอน','wake up':'ตื่นนอน','heavy rain':'ฝนตกหนัก',
+'went to bed':'เข้านอน','missed the bus':'ตกรถเมล์','pick me up':'มารับฉัน','vitamin c':'วิตามินซี','city life':'ชีวิตในเมือง','studying abroad':'การไปเรียนต่างประเทศ',
+'got lost':'หลงทาง','get lost':'หลงทาง','get hurt':'ได้รับบาดเจ็บ','went swimming':'ไปว่ายน้ำ','turn off':'ปิด (ไฟ/เครื่อง)','text you':'ส่งข้อความหาคุณ','any news':'ข่าวใด ๆ',
+'go home':'กลับบ้าน','stay at home':'อยู่บ้าน','stayed in bed':'นอนพักอยู่บนเตียง','played football':'เล่นฟุตบอล','eiffel tower':'หอไอเฟล','bad weather':'อากาศไม่ดี',
+'the cold water':'น้ำที่เย็น','rich in':'อุดมไปด้วย','proud of':'ภูมิใจใน','talk to':'พูดคุยกับ','taught me':'สอนฉัน','made a sandwich':'ทำแซนด์วิช','be late':'มาสาย',
+'hurry up':'รีบหน่อย','traffic':'การจราจร','sentence builder':'ตัวสร้างประโยค','common mistakes':'ข้อผิดพลาดที่พบบ่อย','exit ticket':'บัตรออก (สรุปท้ายคาบ)',
+'must-know':'ต้องรู้','join them':'เชื่อมพวกมัน','time words':'คำบอกเวลา','verb agreement':'การผันกริยาให้สอดคล้องกับประธาน','nearer subject':'ประธานตัวที่อยู่ใกล้กว่า',
+'although':'แม้ว่า (+ประโยค)','though':'แม้ว่า','despite':'แม้จะมี (+นาม/V-ing)','because':'เพราะ (+ประโยค)','since':'ตั้งแต่ / เพราะ','unless':'ถ้า...ไม่ / เว้นแต่',
+'whereas':'ในขณะที่ (เปรียบเทียบ)','while':'ขณะที่ / ในขณะที่','however':'อย่างไรก็ตาม','therefore':'ดังนั้น','moreover':'ยิ่งไปกว่านั้น','furthermore':'นอกจากนี้',
+'besides':'นอกจากนี้','nevertheless':'อย่างไรก็ตาม','consequently':'ผลที่ตามมาคือ','thus':'ดังนั้น','otherwise':'มิฉะนั้น','finally':'ในที่สุด / สุดท้าย','then':'จากนั้น',
+'first':'อย่างแรก','yet':'แต่ทว่า','nor':'และไม่','both':'ทั้งสอง','either':'อย่างใดอย่างหนึ่ง','neither':'ไม่ทั้งสอง','whether':'ไม่ว่า / หรือไม่','until':'จนกระทั่ง','till':'จนกระทั่ง',
+'during':'ระหว่าง (+นาม)','conjunctions':'คำสันธาน (คำเชื่อม)','conjunction':'คำสันธาน','connectives':'คำเชื่อม','connective':'คำเชื่อม','coordinating':'แบบเชื่อมสิ่งที่เท่ากัน',
+'correlative':'แบบเป็นคู่','subordinating':'แบบนำอนุประโยค','pairs':'คู่','clause':'อนุประโยค','noun':'คำนาม','sentence':'ประโยค','sentences':'ประโยค','addition':'การเพิ่มเติม',
+'contrast':'ความขัดแย้ง','result':'ผลลัพธ์','reason':'เหตุผล','condition':'เงื่อนไข','purpose':'จุดประสงค์','example':'ตัวอย่าง','order':'ลำดับ','punctuation':'เครื่องหมายวรรคตอน',
+'trap':'กับดัก','rained':'ฝนตก','rain':'ฝน','raining':'ฝนกำลังตก','rains':'ฝนตก','football':'ฟุตบอล','match':'การแข่งขัน','tired':'เหนื่อย','hungry':'หิว','tea':'ชา','coffee':'กาแฟ',
+'sick':'ป่วย','flight':'เที่ยวบิน','delayed':'ล่าช้า','storm':'พายุ','exam':'การสอบ','talked':'พูดคุย','rich':'รวย','happy':'มีความสุข','unhappy':'ไม่มีความสุข','smart':'ฉลาด','kind':'ใจดี',
+'ready':'พร้อม','crowded':'แออัด','hotel':'โรงแรม','cheap':'ราคาถูก','dirty':'สกปรก','cancelled':'ถูกยกเลิก','helmet':'หมวกกันน็อก','fruits':'ผลไม้','oranges':'ส้ม','kiwis':'กีวี',
+'exciting':'น่าตื่นเต้น','stressful':'เครียด','failed':'สอบตก','ticket':'ตั๋ว','manager':'ผู้จัดการ','strict':'เข้มงวด','fair':'ยุติธรรม','customers':'ลูกค้า','politely':'อย่างสุภาพ',
+'responsible':'มีความรับผิดชอบ','proud':'ภูมิใจ','laptop':'แล็ปท็อป','café':'ร้านกาแฟ','drinks':'เครื่องดื่ม','served':'เสิร์ฟ','tables':'โต๊ะ','clean':'สะอาด','enjoyed':'สนุกกับ',
+'competition':'การแข่งขัน','practised':'ฝึกซ้อม','won':'ชนะ','interested':'สนใจ','trip':'การเดินทาง','prefer':'ชอบมากกว่า','reading':'การอ่าน','film':'ภาพยนตร์','twice':'สองครั้ง',
+'bike':'จักรยาน','map':'แผนที่','battery':'แบตเตอรี่','lasts':'ใช้งานได้นาน','clever':'ฉลาด','friendly':'เป็นมิตร','expensive':'แพง','continued':'ดำเนินต่อไป','arrived':'มาถึง',
+'arrive':'มาถึง','arrives':'มาถึง','meeting':'การประชุม','finishes':'เสร็จสิ้น','finish':'ทำเสร็จ','leave':'ออกไป','lights':'ไฟ','news':'ข่าว','wait':'รอ','sweets':'ขนมหวาน',
+'chocolate':'ช็อกโกแลต','swimming':'ว่ายน้ำ','water':'น้ำ','cold':'เย็น / หนาว','weather':'อากาศ','beach':'ชายหาด','sunny':'แดดออก','pizza':'พิซซ่า','burger':'เบอร์เกอร์',
+'house':'บ้าน','small':'เล็ก','bus':'รถเมล์','train':'รถไฟ','parents':'พ่อแม่','sister':'พี่/น้องสาว','father':'พ่อ','mother':'แม่','students':'นักเรียน','teacher':'ครู','class':'ชั้นเรียน',
+'stay':'อยู่','come':'มา','hurry':'รีบ','late':'สาย / ดึก','phone':'โทรศัพท์','fast':'เร็ว','camera':'กล้อง','summer':'ฤดูร้อน','job':'งาน','work':'งาน','hard':'ยาก / หนัก',
+'early':'แต่เช้า','making':'กำลังทำ','friend':'เพื่อน','often':'บ่อย ๆ','learned':'ได้เรียนรู้','months':'เดือน','ended':'สิ้นสุด','really':'จริง ๆ','myself':'ตัวฉันเอง','bridge':'สะพาน',
+'goals':'เป้าหมาย','types':'ประเภท','tell':'บอก','name':'บอกชื่อ','right':'ถูกต้อง','word':'คำ','words':'คำ','revising':'ทบทวนบทเรียน','hours':'ชั่วโมง','smaller':'เล็กกว่า',
+'question':'คำถาม','mistakes':'ข้อผิดพลาด','pictures':'ภาพ','correct':'ถูกต้อง','choose':'เลือก','text':'ข้อความ','group':'กลุ่ม','sort':'จัดหมวดหมู่','press':'กด','model':'ตัวอย่างคำตอบ',
+'dogs':'สุนัข','cats':'แมว','sports':'กีฬา','brother':'พี่/น้องชาย','heavy':'หนัก','enter':'เข้าไป','meat':'เนื้อสัตว์','eats':'กิน','bed':'เตียง','swam':'ว่ายน้ำ (อดีต)','hot':'ร้อน'
+};
+const GL2={'airport':'สนามบิน','assessment':'การประเมิน','bus':'รถประจำทาง','choral':'(พูด) พร้อมกันทั้งห้อง','competition':'การแข่งขัน','discovery':'การค้นพบ','drill':'การฝึกซ้ำ','exchange':'แลกเปลี่ยน','feedback':'ข้อเสนอแนะ','gap':'ช่องว่าง','having':'มี / กำลัง','quiz':'แบบทดสอบย่อย','sleep':'นอน','surfaces':'พื้นผิว','train':'รถไฟ','vs':'เทียบกับ','pp':'หน้า (หลายหน้า)','guided':'มีผู้นำทาง','the':'(คำนำหน้านามเฉพาะเจาะจง)','a':'หนึ่ง (คำนำหน้านาม)','an':'หนึ่ง (คำนำหน้านาม)','is':'เป็น / อยู่ / คือ','are':'เป็น / อยู่ / คือ','am':'เป็น / อยู่','was':'เป็น / อยู่ (อดีต)','were':'เป็น / อยู่ (อดีต)','be':'เป็น / อยู่',
+'i':'ฉัน','you':'คุณ','we':'พวกเรา','they':'พวกเขา','he':'เขา (ผู้ชาย)','she':'เธอ','it':'มัน','me':'ฉัน','us':'พวกเรา','them':'พวกเขา','him':'เขา','my':'ของฉัน','your':'ของคุณ','our':'ของพวกเรา','their':'ของพวกเขา','his':'ของเขา','her':'ของเธอ / เธอ','its':'ของมัน',
+'in':'ใน','on':'บน','at':'ที่','to':'ไปยัง / ถึง','of':'ของ','and':'และ','but':'แต่','or':'หรือ','for':'สำหรับ / เป็นเวลา','with':'กับ','from':'จาก','by':'โดย','about':'เกี่ยวกับ','into':'เข้าไปใน','before':'ก่อน','after':'หลังจาก','near':'ใกล้',
+'there':'ที่นั่น / มี','here':'ที่นี่','do':'ทำ','does':'ทำ','did':'ทำ (อดีต)','have':'มี','has':'มี','had':'มี (อดีต)','can':'สามารถ','will':'จะ','would':'จะ','should':'ควร','must':'ต้อง','may':'อาจจะ',
+"i'll":'ฉันจะ',"i'm":'ฉันเป็น / ฉันอยู่',"let's":'มา...กันเถอะ',"don't":'ไม่',"doesn't":'ไม่',"isn't":'ไม่ใช่ / ไม่อยู่',"can't":'ไม่สามารถ',"there's":'มี',"it's":'มันคือ / มันเป็น',"what's":'อะไรคือ',"we're":'พวกเราเป็น / พวกเรากำลัง',"she's":'เธอเป็น / เธอกำลัง',"he's":'เขาเป็น / เขากำลัง',"they're":'พวกเขาเป็น / กำลัง',"you're":'คุณเป็น / คุณกำลัง',"i've":'ฉันได้...แล้ว',
+'what':'อะไร','who':'ใคร','how':'อย่างไร','which':'ไหน / อันไหน','why':'ทำไม','this':'นี้','that':'นั้น / ที่','these':'เหล่านี้','those':'เหล่านั้น','not':'ไม่','no':'ไม่ / ไม่มี','yes':'ใช่',
+'very':'มาก','many':'หลาย','much':'มาก','some':'บาง','any':'ใด ๆ','all':'ทั้งหมด','every':'ทุก','next':'ถัดไป','last':'ล่าสุด / ที่แล้ว','first':'แรก','second':'ที่สอง','new':'ใหม่','old':'เก่า','big':'ใหญ่','small':'เล็ก','good':'ดี','best':'ดีที่สุด','great':'ยอดเยี่ยม',
+'large':'ใหญ่','larger':'ใหญ่กว่า','smaller':'เล็กกว่า','long':'ยาว / นาน','short':'สั้น','also':'ด้วย / ยัง','again':'อีกครั้ง','still':'ยังคง','only':'เท่านั้น','never':'ไม่เคย','often':'บ่อย','sometimes':'บางครั้ง','together':'ด้วยกัน','early':'เร็ว / แต่เช้า','late':'สาย / ดึก','tonight':'คืนนี้','today':'วันนี้',
+'use':'ใช้','used':'ใช้','say':'พูด','said':'พูด (อดีต)','talk':'พูดคุย','tell':'บอก','ask':'ถาม','know':'รู้','think':'คิด','see':'เห็น / พบ','look':'ดู','watch':'ดู','listen':'ฟัง','write':'เขียน','draw':'วาด','find':'หา','finish':'ทำเสร็จ','make':'ทำ','take':'ใช้เวลา / หยิบ','get':'ได้รับ','give':'ให้',
+'call':'โทร / เรียก','play':'เล่น','learn':'เรียนรู้','teach':'สอน','study':'เรียน','like':'ชอบ / เหมือน','love':'รัก','need':'ต้องการ','feel':'รู้สึก','spend':'ใช้ (เวลา/เงิน)','leave':'ออกจาก / ทิ้งไว้','stop':'หยุด','stopped':'หยุด (อดีต)','sit':'นั่ง','stand':'ยืน','walk':'เดิน','run':'วิ่ง','drive':'ขับรถ',
+'went':'ไป (อดีต)','came':'มา (อดีต)','got':'ได้ / กลายเป็น','took':'ใช้ / หยิบ (อดีต)','made':'ทำ (อดีต)','met':'พบ (อดีต)','left':'ซ้าย / ออกไป (อดีต)','right':'ขวา / ถูกต้อง','top':'ด้านบน','bottom':'ด้านล่าง','middle':'ตรงกลาง','front':'ด้านหน้า','end':'ตอนท้าย','side':'ด้าน',
+'moment':'ขณะ / ช่วงเวลา','minute':'นาที','hour':'ชั่วโมง','night':'กลางคืน','day':'วัน','week':'สัปดาห์','month':'เดือน','year':'ปี','noon':'เที่ยงวัน','midnight':'เที่ยงคืน','o\'clock':'นาฬิกา (บอกเวลา)','p.m':'หลังเที่ยง','half':'ครึ่ง','past':'ผ่าน / เลย',
+'beach':'ชายหาด','sea':'ทะเล','mountain':'ภูเขา','city':'เมืองใหญ่','country':'ประเทศ','road':'ถนน','street':'ถนน','home':'บ้าน','bedroom':'ห้องนอน','desk':'โต๊ะทำงาน','table':'โต๊ะ','chair':'เก้าอี้','box':'กล่อง','pen':'ปากกา','book':'หนังสือ','card':'การ์ด','cards':'การ์ด','board':'กระดาน',
+'friend':'เพื่อน','friends':'เพื่อน ๆ','teacher':'ครู','students':'นักเรียน','dad':'พ่อ','mum':'แม่','mother':'แม่','father':'พ่อ','brother':'พี่/น้องชาย','baby':'ทารก','team':'ทีม','group':'กลุ่ม','partner':'คู่','pair':'คู่',
+'explain':'อธิบาย','when':'เมื่อไร','where':'ที่ไหน','things':'สิ่งต่าง ๆ','thing':'สิ่ง','verbs':'คำกริยา','verb':'คำกริยา','word':'คำ','words':'คำ','phrase':'วลี','phrases':'วลี','sentences':'ประโยค','questions':'คำถาม','examples':'ตัวอย่าง','rule':'กฎ','point':'จุด','exact':'แน่นอน / ชัดเจน','surface':'พื้นผิว','medium':'ขนาดกลาง',
+'idea':'ความคิด','chart':'แผนภูมิ','today\'s':'ของวันนี้','learners':'ผู้เรียน','thai':'ไทย','english':'ภาษาอังกฤษ','period':'ช่วงเวลา','periods':'ช่วงเวลา','fair':'งานแสดง','p.e':'วิชาพลศึกษา','exam':'การสอบ','picture':'ภาพ','sleeping':'กำลังนอนหลับ','grandmother':'ยาย / ย่า','visit':'เยี่ยม','class':'ชั้นเรียน',
+'cafe':'ร้านกาแฟ','zoo':'สวนสัตว์','temple':'วัด','around':'รอบ ๆ','spending':'กำลังใช้ (เวลา)','meeting':'การประชุม / กำลังพบ','different':'แตกต่าง','arrive':'มาถึง','motion':'การเคลื่อนที่','journey':'การเดินทาง','instead':'แทน','usually':'มักจะ','finally':'ในที่สุด','marry':'แต่งงาน','married':'แต่งงาน',
+'phones':'โทรศัพท์','phone':'โทรศัพท์','knocking':'เคาะ','hidden':'ซ่อน','hide':'ซ่อน','compare':'เปรียบเทียบ','check':'ตรวจ','still':'ยังคง','have':'มี','question':'คำถาม','weekend':'สุดสัปดาห์','places':'สถานที่','want':'ต้องการ','go':'ไป','future':'อนาคต','sentences':'ประโยค'};
+const MAXN=Math.max(...Object.keys(GL).map(k=>k.split(' ').length));
+const SKIP='svg,script,style,select,option,textarea,input,.gap,.w,.trb,.n,.ex-letter,.num,.alb,.score,.fb,.nohz,#cornerWord,#cornerAns,#tps,.bigcard';
+const THSEG=(()=>{try{return new Intl.Segmenter('th',{granularity:'word'})}catch(e){return null}})();
+function addThai(frag,txt){
+  if(!THSEG||!/[\u0E00-\u0E7F]/.test(txt)){frag.appendChild(document.createTextNode(txt));return}
+  for(const s of THSEG.segment(txt)){
+    if(s.isWordLike&&/[\u0E00-\u0E7F]/.test(s.segment)){const sp=document.createElement('span');sp.className='w thw';sp.lang='th';sp.textContent=s.segment;frag.appendChild(sp)}
+    else frag.appendChild(document.createTextNode(s.segment))}
+}
+function hz(root){
+  if(!root)return;root.classList.add('hz');
+  const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{
+    if(!n.nodeValue.trim())return NodeFilter.FILTER_REJECT;
+    const p=n.parentElement;if(!p||p.closest(SKIP))return NodeFilter.FILTER_REJECT;
+    return /[A-Za-z0-9\u0E00-\u0E7F]/.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  nodes.forEach(node=>{
+    const noGloss=!!node.parentElement.closest('.opts,.choices,.nogloss');
+    const parts=node.nodeValue.split(/([A-Za-z\u00C0-\u024F][A-Za-z\u00C0-\u024F'’\-]*|[0-9]+(?:[:.][0-9]+)?(?:st|nd|rd|th)?)/);
+    // parts: sep, word, sep, word, ... sep
+    const frag=document.createDocumentFragment();let i=0;
+    while(i<parts.length){
+      if(i%2===0){if(parts[i])addThai(frag,parts[i]);i++;continue}
+      let used=1,tr=null;
+      if(!noGloss){
+        for(let n=MAXN;n>=1;n--){
+          if(i+2*(n-1)>=parts.length)continue;
+          let ok=true,ph=parts[i];
+          for(let k=1;k<n;k++){const sep=parts[i+2*k-1];if(sep!==' '){ok=false;break}ph+=' '+parts[i+2*k]}
+          if(!ok)continue;const key=ph.toLowerCase().replace(/’/g,"'");
+          if(GL[key]&&!(n===1&&key==='may')){used=n;tr=GL[key];break}
+        }
+      }
+      let text=parts[i];for(let k=1;k<used;k++)text+=' '+parts[i+2*k];
+      const s=document.createElement('span');s.className='w';s.textContent=text;if(tr)s.dataset.tr=tr;frag.appendChild(s);
+      i+=2*(used-1)+1;
+    }
+    node.parentNode.replaceChild(frag,node);
+  });
+}
+/* speech */
+let voice=null;
+function pickVoice(){try{const vs=speechSynthesis.getVoices();voice=vs.find(v=>/en-US/i.test(v.lang)&&/female|samantha|google us/i.test(v.name))||vs.find(v=>/^en(-|_)US/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang))||null}catch(e){}}
+try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
+function speak(t,el,lang){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=lang||'en-US';u.rate=.85;if(lang==='th-TH'){const tv=speechSynthesis.getVoices().find(v=>/^th/i.test(v.lang));if(tv)u.voice=tv}else if(voice)u.voice=voice;speechSynthesis.speak(u);
+  if(el){el.classList.remove('speaking');void el.offsetWidth;el.classList.add('speaking')}}catch(e){toast('เบราว์เซอร์นี้อ่านออกเสียงไม่ได้')}}
+/* click 1 = speak · click 2 = speak + Thai above · click 3 = speak + hide */
+function clickWord(el){
+  const th=el.classList.contains('thw');
+  speak(el.textContent,el,th?'th-TH':'en-US');
+  if(el.classList.contains('pop')){el.classList.remove('pop');el.dataset.c='1';return}
+  const c=(+el.dataset.c||0)+1;el.dataset.c=c;
+  if(c>=2&&!th){el.dataset.tip=el.dataset.tr||lookupTip(el.textContent);el.classList.add('pop')}
+}
+function lookupTip(t){const k=t.toLowerCase().replace(/’/g,"'");if(GL[k])return GL[k];if(GL2[k])return GL2[k];
+  const b=k.replace(/(s|es|ed|ing)$/,'');if(GL[b]||GL2[b])return GL[b]||GL2[b];if(/^[0-9]/.test(k))return 'ตัวเลข '+t;if(k.length===1)return 'ตัวอักษร '+t.toUpperCase();return /^[A-Z]/.test(t)?'(ชื่อเฉพาะ)':'—'}
+document.addEventListener('pointerdown',e=>{if(!(e.target.closest&&e.target.closest('.w.pop')))return},true);
+const FW={'the':'(คำนำหน้านามเจาะจง)','a':'หนึ่ง (คำนำหน้านาม)','an':'หนึ่ง (คำนำหน้านาม)','is':'เป็น / อยู่ / คือ','are':'เป็น / อยู่ / คือ','was':'เป็น / อยู่ (อดีต)','were':'เป็น / อยู่ (อดีต)',
+'i':'ฉัน','you':'คุณ','we':'พวกเรา','they':'พวกเขา','he':'เขา (ผู้ชาย)','she':'เธอ (ผู้หญิง)','it':'มัน','my':'ของฉัน','your':'ของคุณ','our':'ของพวกเรา','their':'ของพวกเขา',
+'his':'ของเขา','her':'ของเธอ','me':'ฉัน','us':'พวกเรา','them':'พวกเขา','in':'ใน (ช่วงยาว / พื้นที่ใหญ่ / ข้างใน)','on':'บน (วัน / วันที่ / พื้นผิว)','at':'ที่ (จุดเวลา / จุดสถานที่)',
+'to':'ไปยัง (ทิศทาง)','and':'และ','or':'หรือ','but':'แต่','of':'ของ','for':'สำหรับ','with':'กับ','there':'ที่นั่น','there\'s':'มี...','this':'นี้ / นี่','that':'นั้น / นั่น',
+'what':'อะไร','do':'ทำ','does':'ทำ','did':'ทำ (อดีต)','have':'มี','has':'มี','had':'มี (อดีต)','can':'สามารถ','will':'จะ','not':'ไม่','very':'มาก','many':'หลาย','some':'บาง',
+'every':'ทุก','from':'จาก','by':'โดย','before':'ก่อน','after':'หลัง','so':'ดังนั้น','if':'ถ้า','also':'นอกจากนี้ยัง','which':'อันไหน','who':'ใคร','how':'อย่างไร','why':'ทำไม',
+'about':'เกี่ยวกับ','things':'สิ่งต่าง ๆ','say':'พูด','use':'ใช้','can\'t':'ไม่สามารถ','don\'t':'ไม่','isn\'t':'ไม่ได้เป็น/อยู่','i\'m':'ฉันเป็น/อยู่','i\'ll':'ฉันจะ','it\'s':'มันเป็น/อยู่',
+'let\'s':'มา...กันเถอะ','we\'re':'พวกเราเป็น/อยู่','they\'re':'พวกเขาเป็น/อยู่','she\'s':'เธอเป็น/อยู่','he\'s':'เขาเป็น/อยู่','big':'ใหญ่','small':'เล็ก','long':'ยาว','longer':'ยาวกว่า',
+'no':'ไม่','yes':'ใช่','still':'ยังคง','go':'ไป','went':'ไป (อดีต)','walk':'เดิน','hunt':'ล่า','owls':'นกฮูก','fair':'งานแสดงสินค้า / งานออกร้าน','camels':'อูฐ','pen':'ปากกา',
+'dad':'พ่อ','grandma':'ย่า / ยาย','cake':'เค้ก','exam':'การสอบ','look':'ดู','stopped':'หยุด (อดีต)','train':'รถไฟ','airport':'สนามบิน','call':'โทรหา','finish':'ทำเสร็จ',
+'right':'ขวา / ถูก','left':'ซ้าย','top':'ด้านบนสุด','bottom':'ด้านล่างสุด','noon':'เที่ยงวัน','night':'กลางคืน','wait':'รอ','sentences':'ประโยค','places':'สถานที่',
+'question':'คำถาม','things':'สิ่งต่าง ๆ','movement':'การเคลื่อนที่','point':'จุด','area':'พื้นที่','journey':'การเดินทาง','press':'กด','next':'ถัดไป','answer':'คำตอบ',
+'think':'คิด','pair':'จับคู่','know':'รู้','again':'อีกครั้ง','hoo':'(เสียงนกฮูก)','learn':'เรียน','today\'s':'ของวันนี้','special':'พิเศษ','thing':'สิ่งของ','kyoto':'เกียวโต',
+'chiang':'เชียง','mai':'ใหม่','nonthaburi':'นนทบุรี','bangkok':'กรุงเทพฯ','ayutthaya':'อยุธยา','phuket':'ภูเก็ต','samui':'สมุย','koh':'เกาะ','rama':'พระราม','road':'ถนน',
+'ploy':'พลอย (ชื่อคน)','ton':'ต้น (ชื่อคน)','nok':'นก (ชื่อคน)','pim':'พิม (ชื่อคน)','ann':'แอน (ชื่อคน)','p.e':'วิชาพลศึกษา','o\'clock':'นาฬิกา (บอกเวลาเต็มชั่วโมง)'};
+const popEl=document.createElement('div');popEl.id='popTr';let popWord=null,popTimer=null,lastW=null,lastN=0;
+function hidePop(){popEl.classList.remove('show');popWord=null;lastW=null;lastN=0;clearTimeout(popTimer)}
+function showPop(w){const key=w.textContent.toLowerCase().replace(/’/g,"'").replace(/[.,!?]+$/,'');
+  let tr=w.classList.contains('thw')?null:(w.dataset.tr||GL[key]||(typeof GL2!=='undefined'&&GL2[key])||FW[key]);if(!tr&&!w.classList.contains('thw')){const t2=lookupTip(w.textContent);tr=t2!=='—'?t2:null}
+  popEl.innerHTML=w.classList.contains('thw')?`<span class="pe">${w.textContent}</span>`:`<span class="pe">${w.textContent}</span><span class="pt">${tr||'— ยังไม่มีในคลังคำแปล —'}</span>`;
+  (document.fullscreenElement||document.body).appendChild(popEl);
+  const r=w.getBoundingClientRect();popEl.style.left=(r.left+r.width/2)+'px';popEl.style.top=(r.top-10)+'px';
+  popEl.classList.remove('show');void popEl.offsetWidth;popEl.classList.add('show');popWord=w;
+  clearTimeout(popTimer);popTimer=setTimeout(hidePop,5000)}
+function wordClick(w){
+  if(popWord===w&&popEl.classList.contains('show')){hidePop();return}      // click 3 = close
+  if(lastW===w&&lastN===1){speak(w.textContent,w,w.classList.contains('thw')?'th-TH':'en-US');showPop(w);lastN=2;return} // click 2 = speak + translation
+  hidePop();speak(w.textContent,w,w.classList.contains('thw')?'th-TH':'en-US');lastW=w;lastN=1}                          // click 1 = speak
+window.addEventListener('scroll',()=>{if(popEl.classList.contains('show'))hidePop()},{passive:true});
+
+clickWord=function(el){wordClick(el)};
+
+/* drag-highlight + click-to-speak / click-to-erase */
+let drag=null,gid=0;
+const zoneWords=z=>[...z.querySelectorAll('.w')];
+function paint(cls){if(!drag)return;$$('.w.tmp').forEach(x=>x.classList.remove('tmp'));if(!drag.end)return;
+  const all=zoneWords(drag.zone);let a=all.indexOf(drag.start),b=all.indexOf(drag.end);if(a<0||b<0)return;if(a>b)[a,b]=[b,a];
+  const g=++gid;all.slice(a,b+1).forEach(x=>{if(cls==='mk'){x.classList.add('mk');x.dataset.g=g}else x.classList.add('tmp')})}
+document.addEventListener('pointerdown',e=>{const w=e.target.closest&&e.target.closest('.w');if(!w)return;const zone=w.closest('.hz');if(!zone)return;
+  drag={start:w,end:null,zone,x:e.clientX,y:e.clientY,touch:e.pointerType==='touch',active:e.pointerType!=='touch',cancel:false};
+  if(drag.touch)drag.timer=setTimeout(()=>{if(drag&&!drag.cancel){drag.active=true;drag.start.classList.add('tmp')}},380);});
+document.addEventListener('pointermove',e=>{if(!drag)return;
+  if(!drag.active){if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)>10){drag.cancel=true;clearTimeout(drag.timer)}return}
+  const el=document.elementFromPoint(e.clientX,e.clientY);const w=el&&el.closest('.w');
+  if(w&&w.closest('.hz')===drag.zone&&(w!==drag.start||drag.end)){drag.end=w;paint('tmp')}});
+document.addEventListener('touchmove',e=>{if(drag&&drag.active)e.preventDefault()},{passive:false});
+document.addEventListener('pointercancel',()=>{if(drag){clearTimeout(drag.timer);$$('.w.tmp').forEach(x=>x.classList.remove('tmp'))}drag=null});
+document.addEventListener('pointerup',e=>{if(!drag)return;const d=drag;clearTimeout(d.timer);
+  if(d.end&&d.active){paint('mk');$$('.w.tmp').forEach(x=>x.classList.remove('tmp'));beep&&0}
+  else if(!d.cancel){$$('.w.tmp').forEach(x=>x.classList.remove('tmp'));
+    if(d.start.classList.contains('mk')){const g=d.start.dataset.g;$$(`.w.mk[data-g="${g}"]`).forEach(x=>{x.classList.remove('mk');delete x.dataset.g})}
+    else clickWord(d.start)}
+  drag=null});
+document.addEventListener('contextmenu',e=>{if(e.target.closest&&e.target.closest('.hz'))e.preventDefault()});
+/* translations */
+const TR={
+ A:['ฉันจะส่งข้อความหาคุณตอนที่ฉันถึงบ้าน','พวกเราจะไม่เริ่มจนกว่าครูจะมาถึง','เธอจะโทรหาคุณทันทีที่การประชุมเสร็จ','หลังจากคุณทำแบบทดสอบนี้เสร็จ คุณกลับบ้านได้','ปิดไฟก่อนที่คุณจะออกไปนะ','คุณจะไปชมหอไอเฟลระหว่างที่คุณอยู่ปารีสไหม','ฉันจะบอกคุณทันทีที่ฉันได้ยินข่าวอะไร','รอตรงนี้จนกว่าฉันจะกลับมา'],
+ B:['แม้ว่าน้ำจะเย็น พวกเราก็ไปว่ายน้ำ','ทั้ง ๆ ที่น้ำเย็น พวกเราก็ไปว่ายน้ำ','ทั้ง ๆ ที่พกแผนที่ไปด้วย พวกเราก็ยังหลงทาง','โทรศัพท์ราคาถูก อย่างไรก็ตาม มันใช้งานได้ดี','พวกเราสนุกกับการเดินทางทั้ง ๆ ที่อากาศไม่ดี','ฉันไม่ชอบขนมหวาน ถึงแม้ว่าฉันจะชอบช็อกโกแลตมาก','เที่ยวบินล่าช้าเพราะพายุ','ไม่มีใครพูดคุยระหว่างการสอบ'],
+ C:['ฝนกำลังตก แต่พวกเราก็ยังเล่นฟุตบอล','เธอนอนพักอยู่บนเตียงเพราะเธอป่วย','เขาเหนื่อย ดังนั้นเขาจึงเข้านอนเร็ว','ถ้าพรุ่งนี้แดดออก พวกเราจะไปชายหาด','ขอพิซซ่าและเบอร์เกอร์ครับ','เขารวย แต่เขาอาศัยอยู่ในบ้านหลังเล็ก','ถ้าฝนตก พวกเราจะอยู่บ้าน','ฉันตื่นสาย ดังนั้นฉันจึงตกรถเมล์'],
+ D:['ทั้งทอมและแอนอยู่ห้องเดียวกับฉัน','คุณจะอยู่ที่นี่หรือไปกับพวกเราก็ได้','ทั้งพ่อและแม่ของฉันไม่ดื่มกาแฟ','เธอไม่เพียงแต่ฉลาด แต่ยังใจดีด้วย','ทั้งนักเรียนและครูยังไม่พร้อม','พี่สาวหรือไม่ก็พ่อแม่ของฉันจะมารับฉัน','วันนี้ทั้งรถเมล์และรถไฟแออัด','ฉันไม่รู้ว่าเขาจะมาหรือไม่'],
+ E:['โรงแรมราคาถูก อย่างไรก็ตาม ห้องสกปรก','ฝนตกทั้งวัน ดังนั้นการแข่งขันจึงถูกยกเลิก','โทรศัพท์เครื่องนี้เร็ว ยิ่งไปกว่านั้น กล้องยังดีมาก','สวมหมวกกันน็อก มิฉะนั้นคุณอาจได้รับบาดเจ็บ','ผลไม้หลายชนิดอุดมไปด้วยวิตามินซี เช่น ส้มและกีวี','ชีวิตในเมืองน่าตื่นเต้น ในทางกลับกัน ก็อาจเครียดได้','เขาไม่ได้อ่านหนังสือ ผลคือ เขาสอบตก','คุณเข้าไปไม่ได้ ถ้าคุณไม่มีตั๋ว'],
+ F:'ฤดูร้อนที่แล้ว ฉันได้งานพาร์ทไทม์ที่ร้านกาแฟ เพราะฉันอยากเก็บเงินซื้อแล็ปท็อปเครื่องใหม่ แม้ว่างานจะหนัก ฉันก็สนุกกับมัน ฉันทำงานตั้งแต่ 8 โมงเช้าถึงบ่าย 2 โมง ดังนั้นฉันจึงต้องตื่นเช้ามาก ขณะที่ฉันชงเครื่องดื่ม เพื่อนของฉันก็เสิร์ฟลูกค้า ผู้จัดการเข้มงวด อย่างไรก็ตาม เธอยุติธรรมเสมอ เธอมักพูดว่า "กลับบ้านไม่ได้ จนกว่าโต๊ะจะสะอาด" งานนี้สอนให้ฉันมีความรับผิดชอบ ยิ่งไปกว่านั้น ฉันได้เรียนรู้วิธีพูดกับลูกค้าอย่างสุภาพ ฉันเก็บเงินได้พอในสองเดือน ดังนั้นฉันจึงซื้อแล็ปท็อปทันทีที่งานจบ ฉันเหนื่อย แต่ฉันภูมิใจในตัวเองมาก'
+};
+const QTR=['แม้ว่าเขาจะเหนื่อยมาก เขาก็ยังทำงานต่อ','ทั้ง ๆ ที่รถติด พวกเราก็มาถึงตรงเวลา','การแข่งขันถูกยกเลิกเพราะฝนตกหนัก','เธอฝึกซ้อมทุกวัน ดังนั้นเธอจึงชนะการแข่งขัน','คุณจะสอบไม่ผ่าน ถ้าคุณไม่ตั้งใจเรียนให้มากขึ้น','ทั้งทอมและเพื่อน ๆ ไม่สนใจการเดินทางครั้งนี้','พี่ชายของฉันรักกีฬา ในขณะที่ฉันชอบอ่านหนังสือมากกว่า','มันเป็นภาพยนตร์ที่ดีมากจนพวกเราดูสองรอบ','เขาเก็บเงินเพื่อที่จะได้ซื้อจักรยานคันใหม่','พกแผนที่ไปด้วย มิฉะนั้นคุณอาจหลงทาง','ประโยคใดถูกต้อง (ความหมาย: แม้ว่าจะดึกแล้ว พวกเราก็ออกไปข้างนอก)','โทรศัพท์ใหม่น้ำหนักเบา ยิ่งไปกว่านั้น แบตเตอรี่ยังอยู่ได้สองวัน','ฉันจะโทรหาคุณทันทีที่ฉันถึงกรุงเทพฯ','เธอไม่เพียงแต่ฉลาด แต่ยังเป็นมิตรมากด้วย','แม้ว่าการไปเรียนต่างประเทศจะแพง นักเรียนหลายคนก็อยากไป'];
+const trBtn='<button class="trb" title="แสดง/ซ่อนคำแปลข้อนี้">🇹🇭 แปล</button>';
+function decorateEx(){
+  const e=EX.find(x=>x.id===exCur);if(!e)return;const tr=TR[e.id];
+  if(e.type==='cloze'){const c=$('#exWrap .cloze');if(c){c.insertAdjacentHTML('beforebegin',`<div style="margin:6px 0">${trBtn}</div>`);c.insertAdjacentHTML('beforeend',`<div class="tr-line th">🇹🇭 ${tr}</div>`);
+     const wrap=document.createElement('div');c.parentNode.insertBefore(wrap,c.previousElementSibling);wrap.appendChild(c.previousElementSibling);wrap.appendChild(c)}}
+  else{const items=$$(e.type==='pic'?'#exWrap .pic':'#exWrap .q');items.forEach((it,i)=>{
+     if(e.type==='pic')it.querySelector('p').insertAdjacentHTML('afterbegin',trBtn+' ');else it.querySelector('.n').insertAdjacentHTML('afterend',trBtn);
+     it.insertAdjacentHTML('beforeend',`<div class="tr-line th">🇹🇭 ${tr[i]}</div>`)})}
+  hz($('#exWrap'));
+}
+const _renderEx=renderEx;renderEx=function(){_renderEx();decorateEx()};
+function decorateQuiz(){$$('#qList .qz').forEach((q,n)=>{const qi=quizOrder[n];q.querySelector('.stem').insertAdjacentHTML('beforeend',' '+trBtn);
+  q.querySelector('.stem').insertAdjacentHTML('afterend',`<div class="tr-line th" style="margin-bottom:8px">🇹🇭 ${QTR[qi]}</div>`)});hz($('#qList'))}
+const _sq=$('#startQuiz').onclick;$('#startQuiz').onclick=()=>{_sq();if($('#quizBody').style.display==='block')decorateQuiz()};
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.trb');if(!b)return;
+  const box=b.closest('.q,.pic,.qz')||b.parentNode.parentNode;box.classList.toggle('tr-on')});
+/* header tools */
+$('header').insertAdjacentHTML('beforeend',`<div id="tools"><button id="switchRole">👤 <span id="roleName"></span></button><button id="trToggle">🇹🇭 คำแปล: ปิด</button><button id="clrMk">🧽 ล้างไฮไลต์</button><span class="tip">🖱️ ชี้ = ไฮไลต์ · คลิก 1 = ฟังเสียง · คลิก 2 = ฟัง + คำแปล · ลากค้าง = ระบายสี</span></div>`);
+$('#trToggle').onclick=()=>{const on=document.body.classList.toggle('show-tr');$('#trToggle').textContent='🇹🇭 คำแปล: '+(on?'เปิด':'ปิด');$('#trToggle').classList.toggle('on',on)};
+$('#clrMk').onclick=()=>{$$('.w.mk').forEach(x=>{x.classList.remove('mk');delete x.dataset.g})};
+renderEx();hz($('#v-guide'));hz($('.intro'));hz($('#quizStart'));
+/* confetti for perfect practice */
+function confetti(){const em=['🎉','⭐','💙','🌈','✨','🦉'];for(let i=0;i<28;i++){const s=document.createElement('span');s.className='confetti';s.textContent=em[i%em.length];
+  s.style.left=Math.random()*100+'vw';s.style.animationDuration=(1.8+Math.random()*1.6)+'s';s.style.animationDelay=Math.random()*.5+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),4200)}}
+const _toast=toast;toast=function(m){_toast(m);if(/Perfect/.test(m))confetti()};
+
+/* ============ ROLE ============ */
+var ROLE=null;
+function applyRole(r){ROLE=r;document.body.classList.toggle('student',r==='student');document.body.classList.toggle('teacher',r==='teacher');
+  slides=r==='teacher'?allSlides:allSlides.filter(s=>!s.teacher);cur=0;notesOn=false;$('#noteBtn').classList.remove('primary');renderSlides();go(0);
+  state&&Object.keys(state).forEach(k=>delete state[k]);renderEx();renderSum();
+  $('#roleName').textContent=r==='teacher'?'โหมดครู':'โหมดนักเรียน';
+  const curView=$$('nav button').find(b=>b.classList.contains('active'));if(r==='student'&&curView&&curView.dataset.view==='guide')$('nav button[data-view="slides"]').click();
+  if(r==='student'){$('#teams').classList.remove('show')}
+  $('#role').classList.remove('show');
+  toast(r==='teacher'?`👩‍🏫 โหมดครู · สไลด์ครบ ${slides.length} หน้า + เฉลย + คู่มือครู`:`🧑‍🎓 โหมดนักเรียน · ${slides.length} หน้า`)}
+$('#asStudent').onclick=()=>applyRole('student');
+$('#asTeacher').onclick=()=>{$('#pinBox').style.display='flex';$('#pin').value='';$('#pinErr').textContent='';$('#pin').focus()};
+function tryPin(){if($('#pin').value.trim()==='2536'){applyRole('teacher')}else{$('#pinErr').textContent='รหัสไม่ถูกต้อง ลองใหม่อีกครั้ง';beep(false);const b=$('#pinBox');b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake')}}
+$('#pinGo').onclick=tryPin;$('#pin').addEventListener('keydown',e=>{if(e.key==='Enter')tryPin()});
+$('#switchRole').onclick=()=>{$('#pinBox').style.display='none';$('#role').classList.add('show')};
+
+routeHash();
+</script>
+<script>
+/* add an illustration sticker to every slide heading */
+(function(){
+ const M=[[/Lesson Flow/i,'🧑‍🏫🗺️','y'],[/Goals/i,'🎯🏁','y'],[/Warm-up/i,'🏝️🌉🏝️',''],[/4 Types/i,'🔗👯🧩',''],[/FANBOYS in/i,'✍️📗','g'],[/FANBOYS/i,'🧢🔗',''],[/Pairs/i,'👯‍♀️🧦','p'],
+  [/Time words/i,'⏰📅',''],[/Reason/i,'🤔💡','y'],[/Contrast: although/i,'☔⚽','p'],[/Condition/i,'🚦☂️','g'],[/Exam Trap/i,'🪤📝','p'],[/Connectives 1/i,'➕↔️',''],
+  [/Connectives 2/i,'🔢➡️','g'],[/Punctuation/i,'✏️❗','y'],[/Sentence Builder/i,'🧱🏗️','p'],[/Connector Sort/i,'🗂️🃏',''],[/Must-know/i,'🏆⭐','y'],
+  [/O-NET Style/i,'📝🎯',''],[/Common Mistakes/i,'🚫✅','p'],[/Exit Ticket/i,'🎟️👋','y'],[/Answer Key/i,'🔑📋','g'],[/Summary/i,'🧩📚','']];
+ function deco(){
+  document.querySelectorAll('#slideStage .slide').forEach(function(s){
+   if(s.dataset.ill)return;var h=s.querySelector('h2');if(!h)return;var t=h.textContent;
+   var m=null;for(var i=0;i<M.length;i++){if(M[i][0].test(t)){m=M[i];break}}if(!m)return;
+   s.dataset.ill='1';h.classList.add('h-ill');var sp=document.createElement('span');sp.className='sticker nohz '+m[2];sp.setAttribute('aria-hidden','true');sp.textContent=m[1];h.appendChild(sp);
+  });
+  try{if(typeof fitSlide==='function')fitSlide()}catch(e){}
+ }
+ var st=document.getElementById('slideStage');if(st){new MutationObserver(deco).observe(st,{childList:true});deco();}
+})();
+</script>
+<script>
+/* ===== Single sign-on: role from Contents link (#tch-… / #stu) or remembered on this device ===== */
+(function(){
+ var TK='tch-wr8k3m',KEY='wnm-role';
+ function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+ function set(v){try{v?localStorage.setItem(KEY,v):localStorage.removeItem(KEY)}catch(e){}}
+ if(typeof applyRole!=='function')return;
+ var _ap=applyRole;
+ applyRole=function(r){_ap(r);set(r)};
+ var h=(location.hash||'').slice(1),r=null;
+ if(h===TK)r='teacher';else if(h==='stu')r='student';else{var s=get();if(s==='teacher'||s==='student')r=s;}
+ if(r){applyRole(r);if(h===TK||h==='stu'){try{history.replaceState(null,'',location.pathname+location.search+'#slides')}catch(e){}}}
+ var sw=document.getElementById('switchRole');
+ if(sw)sw.addEventListener('click',function(){set(null)});
+})();
+</script>
+<script>
+/* ===== 🏠 back to Contents (all units), keeps the current role ===== */
+(function(){
+ var HOME='index.html',TK='tch-wr8k3m';
+ var st=document.createElement('style');
+ st.textContent='#homeBtn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-family:Mitr,sans-serif;font-size:15px;font-weight:500;color:#14234a;background:linear-gradient(180deg,#ffe066,#ffc21a);border:2px solid #f2b300;border-radius:999px;padding:6px 14px;box-shadow:0 4px 0 #d99a00;white-space:nowrap;transition:transform .15s}#homeBtn:hover{transform:translateY(-2px)}#homeBtn:active{transform:translateY(1px)}';
+ document.head.appendChild(st);
+ var a=document.createElement('a');a.id='homeBtn';a.target='_blank';a.rel='noopener';a.title='กลับไปหน้าหลัก Contents (ทุกหน่วย)';
+ a.innerHTML='🏠 All Units';
+ function upd(){a.href=HOME+'#'+((typeof ROLE!=='undefined'&&ROLE==='teacher')?TK:'stu')}
+ upd();a.addEventListener('mousedown',upd);a.addEventListener('touchstart',upd,{passive:true});a.addEventListener('focus',upd);
+ var logo=document.querySelector('header .logo');
+ if(logo&&logo.parentNode){logo.parentNode.insertBefore(a,logo)}else{document.body.appendChild(a)}
+})();
+</script>
+<script>
+/* ===== replace owl mascot with books ===== */
+(function(){
+ function fx(n){if(n.nodeValue&&(n.nodeValue.indexOf('🦉')>-1||n.nodeValue.indexOf('Hoo!')>-1))n.nodeValue=n.nodeValue.split('🦉').join('📚').replace('Hoo! ','')}
+ function fix(root){if(root.nodeType===3){fx(root);return}var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),n;while((n=w.nextNode()))fx(n)}
+ fix(document.body);
+ new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='characterData'){fx(m.target);return}m.addedNodes.forEach(function(x){if(x.nodeType===1||x.nodeType===3)fix(x)})})}).observe(document.body,{childList:true,subtree:true,characterData:true});
+})();
+</script>
+<script>
+window.UPG={unit:function(){return {u:40,t:'Connectives'}},map:[
+ [/Join them|Warm-up/i,'Join the two sentences in different ways. Work with a partner.','เชื่อมสองประโยคด้วยวิธีต่าง ๆ ทำงานกับคู่ของคุณ'],
+ [/4 Types/i,'Conjunctions join words, phrases or sentences. There are four main types.','คำเชื่อมใช้เชื่อมคำ วลี หรือประโยค มี 4 ประเภทหลัก'],
+ [/FANBOYS in/i,'Use a comma before FANBOYS when you join two full sentences.','ใส่ comma หน้า FANBOYS เมื่อเชื่อมสองประโยคสมบูรณ์'],
+ [/FANBOYS/i,'FANBOYS (for, and, nor, but, or, yet, so) join two equal ideas.','FANBOYS (for, and, nor, but, or, yet, so) เชื่อมสองความคิดที่สำคัญเท่ากัน'],
+ [/Pairs/i,'Some conjunctions come in pairs: both … and, either … or, neither … nor.','คำเชื่อมบางคำมาเป็นคู่: both … and, either … or, neither … nor'],
+ [/Time words/i,'After time words (when, after, as soon as …) use the present simple for the future.','หลังคำบอกเวลา (when, after, as soon as …) ใช้ present simple พูดถึงอนาคต'],
+ [/Reason/i,'Because / since / as give a reason. So / therefore give a result.','because / since / as บอกเหตุผล ส่วน so / therefore บอกผลลัพธ์'],
+ [/Contrast: although/i,'Although + subject + verb shows contrast.','although + ประธาน + กริยา ใช้แสดงความขัดแย้ง'],
+ [/Condition/i,'Use if / unless for conditions and so that / to for purpose.','ใช้ if / unless บอกเงื่อนไข และ so that / to บอกจุดประสงค์'],
+ [/Exam Trap/i,'Clause (subject + verb) → although / because. Noun → despite / because of.','ตามด้วยประโยค → although / because ตามด้วยคำนาม → despite / because of'],
+ [/Connectives 1/i,'Sentence linkers (However, In addition) start a new sentence and take a comma.','คำเชื่อมประโยค (However, In addition) ขึ้นประโยคใหม่และตามด้วย comma'],
+ [/Connectives 2/i,'Use Therefore / As a result for results, For example for examples, First / Finally for order.','ใช้ Therefore / As a result บอกผล For example ยกตัวอย่าง First / Finally บอกลำดับ'],
+ [/Punctuation/i,'Check where to put commas and full stops with each type of connector.','ตรวจตำแหน่ง comma และจุดของคำเชื่อมแต่ละประเภท'],
+ [/Sentence Builder/i,'Join the two ideas with the connector given. Write the sentence on your board.','เชื่อมสองความคิดด้วยคำเชื่อมที่กำหนด แล้วเขียนประโยคบนกระดาน'],
+ [/Connector Sort/i,'Work in groups. Sort the connectors into the correct groups.','ทำงานเป็นกลุ่ม จัดคำเชื่อมลงกลุ่มให้ถูกต้อง'],
+ [/Must-know/i,'These connectors often appear in O-NET. Learn their meaning and grammar.','คำเชื่อมเหล่านี้พบบ่อยในข้อสอบ O-NET จำความหมายและวิธีใช้']]};
+/* ===== UPGRADE: topic bar · English instructions + Thai button · slide labels ===== */
+(function(){
+ var CFG=window.UPG||{};
+ var GI=[
+  [/Lesson Flow|Answer Key/i,null],
+  [/Goals/i,'By the end of this lesson, you will be able to:','เมื่อจบบทเรียนนี้ นักเรียนจะสามารถทำสิ่งต่อไปนี้ได้'],
+  [/Warm-up/i,'Think for 30 seconds. Then talk with a partner and answer the questions.','คิดคนเดียว 30 วินาที แล้วคุยกับคู่และตอบคำถาม'],
+  [/Common Mistakes/i,'Each sentence has a mistake. Find it and correct it with your partner.','แต่ละประโยคมีที่ผิด หาและแก้ไขร่วมกับคู่ของคุณ'],
+  [/Exam Style|O-NET Style|Try O-NET/i,'Read each question. Choose the best answer (a, b, c or d) and show it with your fingers.','อ่านโจทย์แต่ละข้อ เลือกคำตอบที่ดีที่สุด (a, b, c หรือ d) แล้วชูนิ้วบอกคำตอบ'],
+  [/Quiz Show/i,'Work in teams. Read the question and write your answer on your board in 20 seconds.','ทำงานเป็นทีม อ่านคำถามแล้วเขียนคำตอบบนกระดานภายใน 20 วินาที'],
+  [/Exit Ticket/i,'Write your answers on a small piece of paper and give it to your teacher.','เขียนคำตอบลงกระดาษแผ่นเล็ก แล้วส่งครู']];
+ var MAP=(CFG.map||[]).concat(GI);
+ function unit(){try{return CFG.unit()}catch(e){return {u:'',t:''}}}
+ function mk(en,th,cls){var d=document.createElement('div');d.className='ins nohz-wrap '+(cls||'');
+  d.innerHTML='<span class="ins-en">📌 '+en+'</span><button class="trb2 nohz" type="button">🇹🇭 แปล</button><span class="ins-th th">'+th+'</span>';return d}
+ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.trb2');if(!b)return;var s=b.closest('.slide');
+  if(s){s.classList.toggle('tr-open');try{fitSlide()}catch(x){}}else{b.parentNode.classList.toggle('open')}});
+ function decoSlides(){
+  var u=unit(),ss=document.querySelectorAll('#slideStage .slide'),n=ss.length;
+  ss.forEach(function(s,i){
+   var num=s.querySelector('.num');if(num)num.textContent='📖 Unit '+u.u+' · '+u.t+' · '+(i+1)+'/'+n;
+   if(s.dataset.ins)return;s.dataset.ins='1';if(s.querySelector('.ins'))return;
+   var h=s.querySelector('h2,.hdr');if(!h)return;var t=h.textContent;
+   for(var k=0;k<MAP.length;k++){if(MAP[k][0].test(t)){if(MAP[k][1]){var d=mk(MAP[k][1],MAP[k][2]);h.parentNode.insertBefore(d,h.nextSibling);if(typeof hz==='function')hz(d)}break}}
+  });
+  try{fitSlide()}catch(e){}
+ }
+ var EXI={tick:['Is the word in bold right or wrong? Tap ✔ correct, or tap the right word. Then press Check.','คำตัวหนาถูกหรือผิด ถ้าถูกกด ✔ correct ถ้าผิดกดคำที่ถูก แล้วกดตรวจคำตอบ'],
+  pick:['Complete each sentence. Tap the best word for each gap. Then press Check.','เติมประโยคให้สมบูรณ์ แตะคำที่เหมาะสมที่สุดในแต่ละช่อง แล้วกดตรวจคำตอบ'],
+  choose:['Read each sentence. Choose the correct answer. Then press Check.','อ่านแต่ละประโยค เลือกคำตอบที่ถูกต้อง แล้วกดตรวจคำตอบ'],
+  pic:['Look at each picture. Choose the word that completes the sentence. Then press Check.','ดูภาพแต่ละภาพ เลือกคำที่เติมประโยคให้สมบูรณ์ แล้วกดตรวจคำตอบ'],
+  cloze:['Read the text. Choose one word for each gap. Then press Check.','อ่านข้อความ เลือกคำ 1 คำในแต่ละช่อง แล้วกดตรวจคำตอบ']};
+ function decoEx(){
+  var head=document.querySelector('#exWrap .ex-head');if(!head||head.dataset.ins)return;head.dataset.ins='1';
+  var e=null;try{e=EX.find(function(x){return x.id===exCur})}catch(x){}
+  var m=EXI[(e&&e.type)||'choose']||EXI.choose,th=head.querySelector('.th');
+  var d=mk(m[0],m[1]);if(th){th.replaceWith(d)}else head.appendChild(d);
+ }
+ if(typeof renderEx==='function'){var _re=renderEx;renderEx=function(){_re.apply(this,arguments);decoEx()}}
+ function decoQuiz(){
+  var qs=document.getElementById('quizStart');if(qs&&!qs.dataset.ins){qs.dataset.ins='1';var h=qs.querySelector('h2');
+   var d=mk('Write your name, number and class. Press Start. Choose the best answer for each question, then press Submit.','กรอกชื่อ เลขที่ และห้อง แล้วกดเริ่ม เลือกคำตอบที่ดีที่สุดในแต่ละข้อ จากนั้นกดส่งคำตอบ');
+   if(h)h.parentNode.insertBefore(d,h.nextSibling)}
+  var ql=document.getElementById('qList');if(ql&&!ql.dataset.ins){ql.dataset.ins='1';ql.parentNode.insertBefore(mk('Choose the best answer (a, b, c or d) for each question. Then press Submit.','เลือกคำตอบที่ดีที่สุด (a, b, c หรือ d) ในแต่ละข้อ แล้วกดส่งคำตอบ'),ql)}
+ }
+ function topic(){var u=unit(),tb=document.getElementById('topicBar');
+  if(!tb){tb=document.createElement('div');tb.className='topicbar';tb.id='topicBar';var hd=document.querySelector('header');hd.parentNode.insertBefore(tb,hd.nextSibling)}
+  tb.innerHTML='<div><span class="tb-u">📖 Unit '+u.u+'</span><span class="tb-t">'+u.t+'</span></div>'}
+ window.upgRefresh=function(){topic();decoSlides()};
+ var st=document.getElementById('slideStage');if(st)new MutationObserver(function(){decoSlides()}).observe(st,{childList:true});
+ topic();decoSlides();decoEx();decoQuiz();
+ window.addEventListener('resize',function(){try{fitSlide()}catch(e){}});
+})();
+</script>
+<script src="gloss-u40.js"></script>
+</body>
+</html>
