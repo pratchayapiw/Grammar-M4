@@ -674,7 +674,7 @@ function buildSlides(u){
   notes:'คิดคนเดียว 30 วินาที → คุยกับคู่ 1 นาที → สุ่ม 3–4 คู่ตอบ แล้วกด ▶ เปิดตัวอย่างคำตอบทีละข้อ ยังไม่บอกกฎ ให้นักเรียนสังเกตเอง'});
  u.rules.forEach((r,k)=>S.push({stage:'⏱️ 6–24′ Teach',html:`<div class="hdr"><span class="ticon emo">${r.i}</span><span class="hdr-t">${r.h}</span>${r.sub?`<span class="hsub th">${r.sub}</span>`:''}${stk(r.a,SCOL[(k+1)%4])}</div>
   ${(RX[u.u]&&RX[u.u][k])?`<div class="ins"><span class="ins-en">📌 ${RX[u.u][k][0]}</span><button class="trb2 nohz" type="button">🇹🇭 แปล</button><span class="ins-th th">${RX[u.u][k][1]}</span></div>`:''}
-  ${CCL(r)}${r.pv?PV(r.pv):r.rows.map(x=>row(x[0],x[1])).join('')}${r.x?`<div class="hint">${md(r.x)}</div>`:''}`,notes:r.n||'ให้นักเรียนแต่งประโยคของตนเองตามแบบ 1–2 ประโยค แล้วสุ่มอ่าน'}));
+  ${k===u.rules.findIndex(q=>CCL(q))?CCL(r):''}${r.pv?PV(r.pv):r.rows.map(x=>row(x[0],x[1])).join('')}${r.x?`<div class="hint">${md(r.x)}</div>`:''}`,notes:r.n||'ให้นักเรียนแต่งประโยคของตนเองตามแบบ 1–2 ประโยค แล้วสุ่มอ่าน'}));
  S.push({stage:'⏱️ 24–29′ Analyse',html:`<h2>🇹🇭 Common Mistakes ${stk('🚫✅','p')}</h2>
   <div class="mist">${u.mis.map(m=>`<p>❌ ${md(m[0])}</p><p class="reveal ans">✔ ${md(m[1])}</p>`).join('')}</div>`,
   notes:'ให้คู่แก้ประโยคก่อน 2 นาที แล้วกด ▶ เปิดเฉลยทีละข้อ ถามเหตุผลทุกข้อ'});
