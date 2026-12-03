@@ -66,3 +66,30 @@ var GFILL={'small island':'เกาะเล็ก ๆ','a small island':'เ�
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(add,50)});else setTimeout(add,50);
 }catch(e){}})();
 
+
+/* 🗂️ slide strip: number + title, click to jump to any slide */
+(function(){try{
+ var st=document.createElement('style');
+ st.textContent='#slideBar{display:flex;gap:6px;overflow-x:auto;padding:6px 4px 9px;margin:8px 0 0;scrollbar-width:thin;scroll-behavior:smooth}#slideBar button{flex:none;display:inline-flex;align-items:center;gap:7px;border:2px solid #cfe3ff;background:#fff;color:#14234a;border-radius:999px;padding:4px 12px 4px 5px;font:500 14px Mitr,sans-serif;cursor:pointer;max-width:240px;white-space:nowrap;box-shadow:0 2px 0 #dbe9ff;transition:transform .12s}#slideBar button:hover{transform:translateY(-1px);border-color:#2f80ed}#slideBar button b{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 4px;box-sizing:border-box;border-radius:999px;background:#e3f0ff;color:#1a56c4;font:700 13px "Baloo 2",sans-serif}#slideBar button span{overflow:hidden;text-overflow:ellipsis}#slideBar button.on{background:linear-gradient(180deg,#ffe066,#ffc21a);border-color:#e0a800;box-shadow:0 3px 0 #d99a00}#slideBar button.on b{background:#14234a;color:#fff}#slideBar button.tch{border-style:dashed}#slideBar .lab{flex:none;align-self:center;font:600 13px Mitr,sans-serif;color:#5b6b8c;padding:0 4px}@media (max-width:760px){#slideBar{display:none}}';
+ document.head.appendChild(st);
+ function stu(){return document.documentElement.classList.contains('student')||document.body.classList.contains('student')}
+ function title(s){var h=s.querySelector('.hdr-t')||s.querySelector('h1,h2,h3');var t=h?(h.innerText||h.textContent):(s.textContent||'');t=t.replace(/\n+/g,' · ');return t.replace(/\s+/g,' ').trim().slice(0,42)}
+ function esc(t){return t.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+ function cur0(){try{return typeof cur!=='undefined'?cur:0}catch(e){return 0}}
+ function mark(){var bar=document.getElementById('slideBar');if(!bar)return;var k=cur0();
+  [].forEach.call(bar.querySelectorAll('button'),function(b){var on=+b.dataset.k===k;b.classList.toggle('on',on);if(on){var l=b.offsetLeft-bar.clientWidth/2+b.offsetWidth/2;bar.scrollLeft=Math.max(0,l)}})}
+ var busy=false;
+ function build(){var ctrl=document.getElementById('slideCtrl');if(!ctrl)return;var bar=document.getElementById('slideBar');
+  if(!bar){bar=document.createElement('div');bar.id='slideBar';bar.className='nohz';ctrl.parentNode.insertBefore(bar,ctrl);
+   bar.addEventListener('click',function(e){var b=e.target.closest('button[data-k]');if(b&&typeof go==='function')go(+b.dataset.k)})}
+  var ss=[].slice.call(document.querySelectorAll('#slideStage .slide')),S=stu(),h='<span class="lab">🗂️ เลือกสไลด์</span>';
+  ss.forEach(function(s,k){var t=s.classList.contains('t-only');if(S&&t)return;var tt=title(s);
+   h+='<button type="button" data-k="'+k+'" class="'+(t?'tch':'')+'" title="'+esc((k+1)+'. '+tt)+'"><b>'+(k+1)+'</b><span>'+esc(tt)+'</span></button>'});
+  busy=true;bar.innerHTML=h;busy=false;mark()}
+ var tm=null;function later(){clearTimeout(tm);tm=setTimeout(build,60)}
+ function init(){var stg=document.getElementById('slideStage');if(!stg)return;build();
+  new MutationObserver(function(){if(!busy)later()}).observe(stg,{childList:true});
+  var mo=new MutationObserver(later);mo.observe(document.documentElement,{attributes:true,attributeFilter:['class']});mo.observe(document.body,{attributes:true,attributeFilter:['class']});
+  var base=window.go;if(typeof base==='function')window.go=function(){var r=base.apply(this,arguments);mark();return r}}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,80)});else setTimeout(init,80);
+}catch(e){}})();
