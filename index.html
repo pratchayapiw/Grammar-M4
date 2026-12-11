@@ -192,6 +192,28 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opa
 #role #stuGo{width:100%;margin-top:14px}
 #role #stuErr,#role #pinErr,#role .err{color:#e5484d}
 #role .tone-dots{margin-top:14px}
+#role .role-side{display:none}
+#role .cl-login{display:none;font-family:'Mitr',sans-serif;font-weight:600;font-size:30px;color:var(--cl-navy);margin:0 0 2px}
+#role .role-side{position:relative;z-index:1;flex-direction:column;align-items:flex-start;text-align:left;width:min(560px,46vw);color:var(--cl-navy)}
+#role .rs-title{font-family:'Mitr',sans-serif;font-weight:600;font-size:clamp(40px,3.8vw,60px);line-height:1.15;margin-top:4px;white-space:nowrap}
+#role .rs-title em{font-style:normal;color:var(--acc)}
+#role .role-side .swoosh{width:230px;height:16px;margin:8px 0 12px}
+#role .rs-sub{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:20px;color:#4a5578}
+#role .role-side .cl-unit{margin-top:10px;font-size:17px}
+#role .rs-tag{margin-top:6px;font-family:'Mitr',sans-serif;font-weight:300;font-size:18px;color:#6b7499}
+#role .rs-art{position:relative;width:100%;height:250px;margin-top:18px}
+#role .rs-art .bulb{position:absolute;right:4%;top:-6px;width:72px;height:80px;margin:0}
+#role .rs-art .ci{position:absolute;width:132px;height:88px;border-radius:20px;border:3px solid #fff;box-shadow:0 12px 24px rgba(29,43,100,.18);animation:float 6s ease-in-out infinite}
+#role .rs-art .a1{left:0;top:8px}#role .rs-art .a2{left:27%;top:40px;animation-delay:1s}#role .rs-art .a3{left:54%;top:70px;animation-delay:2s}
+#role .rs-art .a4{left:4%;top:140px;animation-delay:1.5s}#role .rs-art .a5{left:32%;top:160px;animation-delay:.5s}#role .rs-art .a6{right:0;top:150px;animation-delay:2.5s}
+@media (min-width:980px){
+ #role{gap:clamp(40px,5vw,90px);justify-content:center;padding:30px 40px}
+ #role .role-side{display:flex}
+ #role .cl-head{display:none}
+ #role .cl-login{display:block}
+ #role .role-card{max-width:470px;width:470px;flex:none;padding:30px 32px 24px}
+ #role::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Cpath d='M0 0H210C250 40 240 120 180 160C120 200 60 230 0 210Z' fill='%23ff5fa2'/%3E%3Cpath d='M230 60l22 38h-44z' fill='%232ec4b6'/%3E%3C/svg%3E") left -60px top -60px/clamp(330px,27vw,470px) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Cpath d='M300 0V220C230 230 150 190 120 120C100 70 110 30 130 0Z' fill='%23ffc93c'/%3E%3Ccircle cx='70' cy='200' r='26' fill='%234cc9f0'/%3E%3C/svg%3E") right -50px top -50px/clamp(300px,24vw,420px) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Cpath d='M0 300V90C70 70 160 110 180 190C195 250 170 280 150 300Z' fill='%234cc9f0'/%3E%3Ccircle cx='240' cy='110' r='14' fill='%23ff5fa2'/%3E%3Cpath d='M60 40l5 12 12 5-12 5-5 12-5-12-12-5 12-5z' fill='%23ffc93c'/%3E%3C/svg%3E") left -60px bottom -60px/clamp(340px,28vw,480px) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Cpath d='M300 300H80C80 220 150 150 230 140C260 136 285 140 300 150Z' fill='%23ff8a3d'/%3E%3Cpath d='M40 120q15-20 30 0t30 0t30 0' stroke='%231d2b64' stroke-width='7' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") right -50px bottom -50px/clamp(320px,26vw,450px) no-repeat}
+}
 @media (max-width:520px){#role .role-card{padding:20px 16px 18px}#role .role-card h2{font-size:27px}#role .role-btns button .ci{width:88px;height:59px}}
 
 /* ===== Creative Learning · Contents ===== */
@@ -296,10 +318,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   <div class="scene" aria-hidden="true"><svg class="bulb" viewBox="0 0 64 70" aria-hidden="true"><circle cx="32" cy="30" r="20" fill="#ffc93c"/><rect x="23" y="49" width="18" height="12" rx="3" fill="#1d2b64"/><path d="M26 32l6-7 6 7" stroke="#1d2b64" stroke-width="3" fill="none" stroke-linecap="round"/><g stroke="#ff8a3d" stroke-width="3.5" stroke-linecap="round"><path d="M32 1v5M6 30H1M63 30h-5M11 9l4 4M53 9l-4 4"/></g></svg><i class="ci ci-units f1"></i><i class="ci ci-grammar f2"></i><i class="ci ci-vocabulary f3"></i><i class="ci ci-test f4"></i><i class="ci ci-games f5"></i><i class="ci ci-practice f6"></i></div>
  </section>
  <div class="qtiles" id="qtiles"></div>
- <div class="tonerow"><span class="tone-dots" data-tone-inline></span></div>
 
  <div class="tools">
-  <label class="search"><span class="emo">🔎</span><input id="q" placeholder="ค้นหา เช่น passive, modals, Unit 8 ..." autocomplete="off"></label>
+  <label class="search"><span class="emo">🔎</span><input id="q" type="search" name="unit-search" data-lpignore="true" placeholder="ค้นหา เช่น passive, modals, Unit 8 ..." autocomplete="off"></label>
   <button class="toggle" id="viewBtn"><span class="emo">🧩</span> มุมมองการ์ด</button>
  </div>
  <div class="chips" id="chips"></div>
@@ -313,14 +334,14 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <li>ค้นหาหน่วยด้วยชื่อเรื่อง หรือเลือกหมวดจากปุ่มด้านบนรายการ</li>
 <li>เข้าระบบครั้งเดียวใช้ได้ทุกหน้า จนกว่าจะกดออกจากระบบหรือปิดแท็บ</li>
 <li>เปลี่ยนสีธีมได้ที่ปุ่ม <b>โทนสี</b></li></ol><button type="button" id="helpX">เข้าใจแล้ว</button></div></div>
-<div id="role"><div class="role-card">
-  <svg class="bulb" viewBox="0 0 64 70" aria-hidden="true"><circle cx="32" cy="30" r="20" fill="#ffc93c"/><rect x="23" y="49" width="18" height="12" rx="3" fill="#1d2b64"/><path d="M26 32l6-7 6 7" stroke="#1d2b64" stroke-width="3" fill="none" stroke-linecap="round"/><g stroke="#ff8a3d" stroke-width="3.5" stroke-linecap="round"><path d="M32 1v5M6 30H1M63 30h-5M11 9l4 4M53 9l-4 4"/></g></svg><div class="cl-eyebrow">โรงเรียนวรราชาทินัดดามาตุวิทยา</div><h2>ไวยากรณ์น่ารู้ 2 <em>ม.4</em></h2><svg class="swoosh" style="margin:6px auto" viewBox="0 0 160 12" aria-hidden="true"><path d="M4 8Q80-2 156 8"/></svg><div class="cl-sub">อ31208 · Grammar M.4 · Destination B1</div>
+<div id="role"><div class="role-side" aria-hidden="true"><div class="cl-eyebrow">โรงเรียนวรราชาทินัดดามาตุวิทยา</div><div class="rs-title">ไวยากรณ์น่ารู้ 2 <em>ม.4</em></div><svg class="swoosh" viewBox="0 0 160 12" aria-hidden="true"><path d="M4 8Q80-2 156 8"/></svg><div class="rs-sub">อ31208 · Grammar M.4 · Destination B1</div><div class="rs-tag">คิด • สร้าง • เรียนรู้</div><div class="rs-art"><svg class="bulb" viewBox="0 0 64 70" aria-hidden="true"><circle cx="32" cy="30" r="20" fill="#ffc93c"/><rect x="23" y="49" width="18" height="12" rx="3" fill="#1d2b64"/><path d="M26 32l6-7 6 7" stroke="#1d2b64" stroke-width="3" fill="none" stroke-linecap="round"/><g stroke="#ff8a3d" stroke-width="3.5" stroke-linecap="round"><path d="M32 1v5M6 30H1M63 30h-5M11 9l4 4M53 9l-4 4"/></g></svg><i class="ci ci-units a1"></i><i class="ci ci-grammar a2"></i><i class="ci ci-vocabulary a3"></i><i class="ci ci-test a4"></i><i class="ci ci-games a5"></i><i class="ci ci-practice a6"></i></div></div><div class="role-card">
+  <div class="cl-head"><svg class="bulb" viewBox="0 0 64 70" aria-hidden="true"><circle cx="32" cy="30" r="20" fill="#ffc93c"/><rect x="23" y="49" width="18" height="12" rx="3" fill="#1d2b64"/><path d="M26 32l6-7 6 7" stroke="#1d2b64" stroke-width="3" fill="none" stroke-linecap="round"/><g stroke="#ff8a3d" stroke-width="3.5" stroke-linecap="round"><path d="M32 1v5M6 30H1M63 30h-5M11 9l4 4M53 9l-4 4"/></g></svg><div class="cl-eyebrow">โรงเรียนวรราชาทินัดดามาตุวิทยา</div><h2>ไวยากรณ์น่ารู้ 2 <em>ม.4</em></h2><svg class="swoosh" style="margin:6px auto" viewBox="0 0 160 12" aria-hidden="true"><path d="M4 8Q80-2 156 8"/></svg><div class="cl-sub">อ31208 · Grammar M.4 · Destination B1</div></div><h3 class="cl-login">เข้าสู่ระบบ</h3>
   <p class="th lead">เข้าครั้งเดียว ใช้ได้ทุกบทเรียน จนกว่าจะกดออกจากระบบหรือปิดหน้า</p>
   <p class="pick">เลือกสถานะผู้ใช้งาน</p>
   <div class="role-btns"><button id="asStudent" type="button"><i class="ci ci-portfolio"></i>นักเรียน<small>Student</small></button><button id="asTeacher" type="button"><i class="ci ci-teacher"></i>ครู<small>Teacher</small></button></div>
   <div id="stuBox"><div class="sf"><label>ชื่อ<input id="sFirst" type="text" maxlength="30" autocomplete="given-name" placeholder="เช่น มินตรา"></label><label>นามสกุล<input id="sLast" type="text" maxlength="30" autocomplete="family-name" placeholder="เช่น ใจดี"></label><label>ห้อง ม.<input id="sRoom" type="text" maxlength="5" inputmode="decimal" placeholder="เช่น 4/3"></label><label>เลขที่<input id="sNo" type="number" min="1" max="60" inputmode="numeric" placeholder="เช่น 1"></label></div><button id="stuGo">เข้าสู่ระบบ →</button><p id="stuErr"></p></div>
   <div id="pinBox"><input id="pin" type="password" inputmode="numeric" maxlength="8" placeholder="รหัสครู"><button id="pinGo">เข้าสู่ระบบ</button><p id="pinErr"></p></div>
-  <span class="tone-dots"></span>
+  <span class="tone-dots" data-tone-inline></span>
 </div></div>
 <script>document.querySelectorAll('#role .role-btns button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#role .role-btns button').forEach(function(x){x.classList.toggle('on',x===b)})})})</script>
 <script>
