@@ -510,10 +510,9 @@ $('#akey').innerHTML='<h3>🅰️ Part A</h3>'+TA.map((q,i)=>`<p>${i+1}. ${esc(q
  '<h3>©️ Part C</h3>'+TC.map((q,i)=>`<p>${i+1}. <b>${esc(q[1])}</b> <span class="th">(${esc(q[3])})</span></p>`).join('');
 applyRole();
 </script>
-<script>/* lesson links open in the same tab; if an embedding viewer blocks that, fall back to a new tab */
-document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[target="_top"]');
- if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;if(window.top===window.self)return;
- e.preventDefault();var u=a.href,w=null;try{w=window.open(u,'_top')}catch(x){}if(!w){window.open(u,'_blank','noopener')}},false);
+<script>/* lesson links: same tab on a normal page; inside a viewer frame (claude.ai) let the viewer open them as plain links */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[target="_top"],a[data-tab="same"]');if(!a)return;
+ a.setAttribute('data-tab','same');if(window.top!==window.self){a.setAttribute('target','_blank');a.setAttribute('rel','noopener')}else{a.setAttribute('target','_top')}},true);
 </script>
 </body>
 </html>
