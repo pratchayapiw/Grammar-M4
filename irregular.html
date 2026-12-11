@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irregular Verbs Test · Grammar ม.4 (Destination B1)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Mitr:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#56b4ff;--blue:#2f80ed;--navy:#14234a;--navy2:#1e3a8a;--yel:#ffc21a;--yel2:#ffe066;--line:#e2ecf8;--muted:#6b7a99;--ok:#1f9a63;--no:#e5484d}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:'Baloo 2','Mitr',sans-serif;color:var(--navy);min-height:100vh;font-size:18px;
+ background:radial-gradient(circle at 5% 8%,#d8ecff 0 160px,transparent 161px),radial-gradient(circle at 96% 20%,#fff1b8 0 170px,transparent 171px),
+ radial-gradient(circle at 8% 92%,#e1efff 0 170px,transparent 171px),radial-gradient(#cfe0f5 1.3px,transparent 1.4px) 0 0/22px 22px,#f2f8ff;background-attachment:fixed}
+.emo{font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;font-weight:400}
+.th{font-family:'Mitr',sans-serif;font-weight:300}
+.wrap{max-width:1120px;margin:0 auto;padding:18px 16px 70px}
+button{font-family:inherit}
+/* top bar */
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.home{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-family:'Mitr',sans-serif;font-size:15px;color:var(--navy);background:linear-gradient(180deg,var(--yel2),var(--yel));border-radius:999px;padding:7px 16px;box-shadow:0 4px 0 #d99a00}
+.who{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.who span{background:#fff;border:2px solid #b9dcff;border-radius:999px;padding:5px 14px;font-family:'Mitr',sans-serif;font-size:15px;color:var(--navy2)}
+.who button{border:none;border-radius:999px;padding:7px 14px;font-family:'Mitr',sans-serif;font-size:14px;background:#fff;color:var(--navy);box-shadow:0 3px 0 #cfe0f5;cursor:pointer;border:2px solid var(--line)}
+/* hero */
+.hero{background:linear-gradient(135deg,#1e3a8a,#2f80ed 60%,#56b4ff);color:#fff;border-radius:28px;padding:22px 26px;position:relative;overflow:hidden;box-shadow:0 8px 0 #14408a}
+.hero:after{content:'';position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,224,102,.35)}
+.pill{display:inline-flex;gap:6px;align-items:center;background:var(--yel);color:var(--navy);border-radius:999px;padding:4px 14px;font-family:'Mitr',sans-serif;font-size:14px;font-weight:500}
+.hero h1{font-size:clamp(30px,5vw,50px);margin:8px 0 2px;line-height:1.05}
+.hero p{margin:4px 0 0;padding-right:110px;font-family:'Mitr',sans-serif;font-weight:300;font-size:16px;opacity:.95;position:relative;z-index:1}
+.hero .big{position:absolute;right:26px;bottom:8px;font-size:70px;z-index:1}
+/* tabs */
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 14px}
+nav button{border:2px solid var(--line);background:#fff;border-radius:999px;padding:9px 18px;font-family:'Mitr',sans-serif;font-size:16px;color:var(--navy2);cursor:pointer;box-shadow:0 4px 0 #dbe9f8}
+nav button.on{background:linear-gradient(180deg,var(--yel2),var(--yel));border-color:var(--yel);color:var(--navy);box-shadow:0 4px 0 #d99a00}
+.view{display:none}.view.on{display:block}
+.card{background:#fff;border:2px solid var(--line);border-radius:24px;padding:18px 20px;box-shadow:0 6px 0 #dbe9f8;margin-bottom:16px}
+.card h2{margin:0 0 6px;font-size:26px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.card h2 small{font-family:'Mitr',sans-serif;font-weight:300;font-size:15px;color:var(--muted)}
+.ins{background:#eef6ff;border-left:6px solid var(--blue);border-radius:14px;padding:8px 14px;margin:8px 0 12px;font-weight:600}
+.ins .th{display:block;font-size:15px;color:var(--muted);font-weight:300}
+/* tricks */
+.tricks{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.trk{border-radius:20px;padding:12px 14px;border:3px solid;background:#fff;cursor:pointer;transition:transform .15s}
+.trk:hover{transform:translateY(-2px)}
+.trk.on{box-shadow:0 0 0 4px #fff,0 0 0 7px var(--navy)}
+.trk b{font-size:22px;display:block}.trk .ex{font-size:17px;font-weight:700}.trk .th{font-size:14px;display:block;color:#475569}
+.g-AAA{border-color:#22a06b;background:#effbf4}.g-ABB{border-color:#2f80ed;background:#eef6ff}.g-ABA{border-color:#ff6b9a;background:#fff0f5}.g-ABC{border-color:#ffc21a;background:#fffbea}
+.sound{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.sound span{background:#fff;border:2px dashed #b9dcff;border-radius:14px;padding:6px 12px;font-size:16px}
+.sound span b{color:var(--blue)}
+/* table */
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.tools input{flex:1;min-width:200px;border:3px solid #b9dcff;border-radius:999px;padding:9px 18px;font-size:17px;font-family:'Baloo 2','Mitr',sans-serif;outline:none}
+.tools input:focus{border-color:var(--blue)}
+.tools .cnt{font-family:'Mitr',sans-serif;font-size:14px;color:var(--muted)}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.vt{width:100%;border-collapse:separate;border-spacing:0 6px}
+.vt th{text-align:left;font-size:14px;font-family:'Mitr',sans-serif;font-weight:400;color:var(--muted);padding:0 12px}
+.vt td{background:#f7fbff;padding:8px 12px;font-size:20px;font-weight:700;border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
+.vt td:first-child{border-left:2px solid var(--line);border-radius:14px 0 0 14px}
+.vt td:last-child{border-right:2px solid var(--line);border-radius:0 14px 14px 0}
+.vt td.mean{font-family:'Mitr',sans-serif;font-weight:300;font-size:16px;color:#334155}
+.vt td.pt{width:70px}
+.vt .w{cursor:pointer;border-radius:8px;padding:0 3px}.vt .w:hover{background:#fff59d}
+.vt td.v2{color:#1e5fc4}.vt td.v3{color:#b4235a}
+.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 8px;border:2px solid;font-family:'Baloo 2'}
+.tag.AAA{color:#167a52;border-color:#22a06b}.tag.ABB{color:#1e5fc4;border-color:#2f80ed}.tag.ABA{color:#b4235a;border-color:#ff6b9a}.tag.ABC{color:#8a5a00;border-color:#ffc21a}
+.spk{border:none;background:#e3f0ff;border-radius:10px;padding:2px 8px;cursor:pointer;font-size:16px}
+/* practice */
+.drill{text-align:center;padding:10px 0}
+.drill .v1{font-size:clamp(44px,8vw,72px);font-weight:800;line-height:1}
+.drill .mean{font-family:'Mitr',sans-serif;font-weight:300;font-size:18px;color:var(--muted);margin:4px 0 14px}
+.drill .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.fld{display:flex;flex-direction:column;gap:4px;font-family:'Mitr',sans-serif;font-size:14px;color:var(--muted);text-align:left}
+.inp{border:3px solid #b9dcff;border-radius:16px;padding:10px 14px;font-size:22px;font-family:'Baloo 2','Mitr',sans-serif;font-weight:700;color:var(--navy);outline:none;width:210px;background:#fff}
+.inp:focus{border-color:var(--blue);box-shadow:0 0 0 4px #d6ebff}
+.inp.right{border-color:var(--ok);background:#effbf4}.inp.wrong{border-color:var(--no);background:#fff5f5}
+.inp:disabled{opacity:1;color:var(--navy)}
+.btn{border:none;border-radius:999px;padding:11px 24px;font-family:'Mitr',sans-serif;font-size:17px;cursor:pointer;color:#fff;background:linear-gradient(180deg,#3b8ff0,#1f63c9);box-shadow:0 4px 0 #164a99}
+.btn.y{color:var(--navy);background:linear-gradient(180deg,var(--yel2),var(--yel));box-shadow:0 4px 0 #d99a00}
+.btn.w{color:var(--navy2);background:#fff;border:2px solid var(--line);box-shadow:0 4px 0 #dbe9f8}
+.btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.fb{min-height:1.6em;margin-top:10px;font-family:'Mitr',sans-serif;font-size:17px}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+.stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.stats span{background:#f2f8ff;border:2px solid var(--line);border-radius:999px;padding:4px 14px;font-family:'Mitr',sans-serif;font-size:15px}
+select.sel{border:2px solid var(--line);border-radius:999px;padding:7px 14px;font-family:'Mitr',sans-serif;font-size:15px;background:#fff;color:var(--navy2)}
+/* test */
+.part{margin-top:8px}
+.q{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border-radius:16px;border:2px solid var(--line);background:#fbfdff;margin:8px 0}
+.q .n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:#fff;font-weight:800}
+.q .body{flex:1;min-width:0}
+.q .stem{font-size:21px;font-weight:700}
+.q .stem .gap{display:inline-block;min-width:80px;border-bottom:3px solid var(--blue);text-align:center;color:var(--blue)}
+.q .tr{display:none;font-family:'Mitr',sans-serif;font-weight:300;font-size:15px;color:var(--muted)}
+.q .tr.on{display:block}
+.trb{border:2px solid #b9dcff;background:#fff;border-radius:999px;padding:1px 9px;font-size:13px;font-family:'Mitr',sans-serif;cursor:pointer;margin-left:6px;vertical-align:middle}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.opt{border:2px solid var(--line);background:#fff;border-radius:14px;padding:6px 16px;font-size:19px;font-weight:700;cursor:pointer;color:var(--navy);box-shadow:0 3px 0 #dbe9f8}
+.opt.sel{background:var(--navy2);border-color:var(--navy2);color:#fff;box-shadow:0 3px 0 #0e2560}
+.opt.right{background:#effbf4;border-color:var(--ok);color:var(--ok)}.opt.sel.wrong{background:#fff5f5;border-color:var(--no);color:var(--no)}
+.mark{flex:none;font-size:22px;min-width:28px}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:8px}
+.brow{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center;padding:8px 12px;border:2px solid var(--line);border-radius:16px;background:#fbfdff}
+.brow .vv{font-size:21px;font-weight:800}.brow .vv small{font-family:'Mitr',sans-serif;font-weight:300;font-size:14px;color:var(--muted);margin-left:6px}
+.brow .ins2{display:flex;gap:8px;grid-column:2;flex-wrap:wrap}
+.brow .inp{width:150px;font-size:19px;padding:7px 12px}
+.q .inp{width:180px;font-size:19px;padding:6px 12px;margin-top:6px}
+.key{display:none;font-family:'Mitr',sans-serif;font-size:15px;color:var(--ok);margin-top:4px}
+body.showkey .key{display:block}
+.result{display:none;text-align:center;background:linear-gradient(135deg,#fffbea,#eef6ff);border:3px solid var(--yel);border-radius:24px;padding:18px;margin-bottom:16px}
+.result.on{display:block}
+.result .sc{font-size:clamp(48px,9vw,80px);font-weight:800;line-height:1;color:var(--navy2)}
+.result .who2{font-family:'Mitr',sans-serif;font-size:17px}
+.result .parts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.result .parts span{background:#fff;border:2px solid var(--line);border-radius:999px;padding:4px 14px;font-family:'Mitr',sans-serif}
+.t-only{display:none}body.teacher .t-only{display:revert}
+.akey{columns:3 260px;column-gap:20px;font-size:17px}
+.akey p{margin:3px 0;break-inside:avoid}
+.akey h3{column-span:all;margin:14px 0 4px}
+/* login */
+#role{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:16px;background:radial-gradient(circle at 20% 20%,#cfe8ff,transparent 40%),radial-gradient(circle at 80% 70%,#fff1b8,transparent 45%),#f2f8ff;overflow:auto}
+#role.show{display:flex}
+.role-card{background:#fff;border-radius:28px;padding:26px 28px;max-width:520px;width:100%;text-align:center;box-shadow:0 10px 0 #cfe0f5,0 24px 50px rgba(30,58,138,.15);border:3px solid #dbeafe}
+.role-card h2{margin:6px 0 4px;font-size:28px}
+.role-btns{display:flex;gap:12px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.role-btns button{flex:1;min-width:160px;border:3px solid var(--line);background:#f7fbff;border-radius:22px;padding:14px;font-family:'Mitr',sans-serif;font-size:19px;cursor:pointer;color:var(--navy)}
+.role-btns button .emo{display:block;font-size:40px}
+.role-btns button.on{border-color:var(--blue);background:#eaf4ff}
+#stuBox,#pinBox{display:none;margin-top:14px}
+#stuBox .sf{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;text-align:left}
+#stuBox label{display:flex;flex-direction:column;gap:4px;font-family:'Mitr',sans-serif;font-size:15px}
+#stuBox input,#pin{border:3px solid #b9dcff;border-radius:16px;padding:10px 14px;font-size:19px;font-family:'Mitr',sans-serif;outline:none;width:100%}
+#stuBox input.bad{border-color:var(--no);background:#fff5f5}
+.err{color:var(--no);min-height:1.2em;margin:6px 0 0;font-family:'Mitr',sans-serif;font-size:15px}
+.shake{animation:shake .35s}@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+footer{text-align:center;color:var(--muted);font-family:'Mitr',sans-serif;font-weight:300;font-size:14px;margin-top:26px}
+@media (max-width:600px){body{font-size:16px}.hero p{padding-right:0}.vt td.pt,.vt th:last-child{display:none}.vt .tag{display:none}.brow{grid-template-columns:30px 1fr}.brow .inp{width:120px}.q .stem{font-size:18px}.opt{font-size:17px;padding:5px 12px}.hero .big{display:none}.vt td{font-size:17px;padding:6px 8px}.vt td.mean{font-size:14px}.inp{width:150px;font-size:19px}#stuBox .sf{grid-template-columns:1fr}}
+@media print{nav,.top,.btns,.trb,#role,.hero .big{display:none!important}body{background:#fff}.card{box-shadow:none}.view{display:none!important}#vTest{display:block!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="top">
+  <a class="home" id="homeBtn" href="index.html" target="_blank" rel="noopener"><span class="emo">🏠</span> Contents</a>
+  <div class="who"><span id="whoName">—</span><button id="logout" type="button">🚪 ออกจากระบบ</button></div>
+ </div>
+ <section class="hero">
+  <span class="pill"><span class="emo">⭐</span> ก่อนเริ่มบทเรียน · Pre-unit (ไม่นับเป็นหน่วย)</span>
+  <h1>Irregular Verbs Test</h1>
+  <p>ทบทวนกริยา 3 ช่อง (V1 · V2 · V3) 95 คำ จากตาราง Irregular verbs ในหนังสือ Destination B1 หน้า 182–183 · ใช้ในทุก tense และ passive</p>
+  <span class="big emo">🔤</span>
+ </section>
+
+ <nav>
+  <button data-v="vList" class="on"><span class="emo">📋</span> ตารางกริยา + ทริคจำ</button>
+  <button data-v="vPrac"><span class="emo">🎯</span> ฝึกท่อง</button>
+  <button data-v="vTest"><span class="emo">📝</span> แบบทดสอบ (40 คะแนน)</button>
+  <button data-v="vKey" class="t-only"><span class="emo">🔑</span> เฉลย (ครู)</button>
+ </nav>
+
+ <!-- LIST -->
+ <section class="view on" id="vList">
+  <div class="card">
+   <h2><span class="emo">🧠</span> Memory tricks <small>จำเป็นกลุ่ม จำง่ายกว่าจำทีละคำ · แตะกลุ่มเพื่อกรองตาราง</small></h2>
+   <div class="tricks" id="tricks"></div>
+   <div class="sound">
+    <span>🎵 <b>-ought / -aught</b>: buy → bought · bring → brought · think → thought · fight → fought · catch → caught · teach → taught</span>
+    <span>🎵 <b>i → a → u</b>: begin · began · begun · drink · drank · drunk · sing · sang · sung · swim · swam · swum · ring · rang · rung</span>
+    <span>🎵 <b>-ew → -own</b>: blow · blew · blown · fly · flew · flown · grow · grew · grown · know · knew · known · throw · threw · thrown</span>
+    <span>🎵 <b>-o- + -en</b>: break · broke · broken · speak · spoke · spoken · steal · stole · stolen · choose · chose · chosen · wake · woke · woken</span>
+   </div>
+  </div>
+  <div class="card">
+   <h2><span class="emo">📋</span> Irregular verbs <small>แตะคำเพื่อฟังเสียง · 🔊 ฟัง 3 ช่อง</small></h2>
+   <div class="tools"><input id="search" type="search" placeholder="🔎 ค้นหา เช่น buy, ซื้อ" autocomplete="off"><span class="cnt" id="cnt"></span></div>
+   <div class="tw"><table class="vt"><thead><tr><th>V1 (bare infinitive)</th><th>V2 (past simple)</th><th>V3 (past participle)</th><th>ความหมาย</th><th></th></tr></thead><tbody id="tbody"></tbody></table></div>
+  </div>
+ </section>
+
+ <!-- PRACTICE -->
+ <section class="view" id="vPrac">
+  <div class="card">
+   <h2><span class="emo">🎯</span> Practice <small>ฝึกได้ไม่จำกัด ไม่นับคะแนน</small></h2>
+   <div class="ins">Look at V1. Type V2 and V3, then press Check.<span class="th">ดู V1 แล้วพิมพ์ V2 และ V3 จากนั้นกด ตรวจคำตอบ</span></div>
+   <div class="tools" style="justify-content:center"><span class="cnt">กลุ่มที่ฝึก:</span><select class="sel" id="pGroup"><option value="all">ทั้งหมด 95 คำ</option><option value="AAA">AAA · 3 ช่องเหมือนกัน</option><option value="ABB">ABB · ช่อง 2 = ช่อง 3</option><option value="ABA">ABA · ช่อง 1 = ช่อง 3</option><option value="ABC">ABC · 3 ช่องต่างกัน</option></select></div>
+   <div class="drill">
+    <div class="v1" id="pV1">—</div>
+    <div class="mean" id="pMean"></div>
+    <div class="row">
+     <label class="fld">V2 · past simple<input class="inp" id="p2" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+     <label class="fld">V3 · past participle<input class="inp" id="p3" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+    </div>
+    <div class="fb" id="pFb"></div>
+    <div class="btns"><button class="btn" id="pCheck">✔ ตรวจคำตอบ</button><button class="btn w" id="pHint">💡 ใบ้กลุ่ม</button><button class="btn y" id="pNext">คำถัดไป ▶</button></div>
+    <div class="stats"><span>✅ ถูก <b id="pOk">0</b></span><span>🔥 ถูกติดกัน <b id="pStreak">0</b></span><span>📊 ทำไปแล้ว <b id="pDone">0</b></span></div>
+   </div>
+  </div>
+ </section>
+
+ <!-- TEST -->
+ <section class="view" id="vTest">
+  <div class="result" id="result"></div>
+  <div class="card">
+   <h2><span class="emo">📝</span> Irregular Verbs Test <small>3 parts · 40 คะแนน</small></h2>
+   <div class="tools t-only"><label class="cnt"><input type="checkbox" id="keyToggle"> 🔑 แสดงเฉลยใต้ทุกข้อ (ครู)</label></div>
+
+   <div class="part">
+    <h2 style="font-size:22px"><span class="emo">🅰️</span> Part A · Choose the missing form <small>10 ข้อ · ข้อละ 1 คะแนน</small></h2>
+    <div class="ins">Choose the correct verb form to complete each set.<span class="th">เลือกรูปกริยาที่ถูกต้องเติมให้ครบ 3 ช่อง</span></div>
+    <div id="partA"></div>
+   </div>
+   <div class="part">
+    <h2 style="font-size:22px"><span class="emo">🅱️</span> Part B · Complete the table <small>10 คำ × 2 ช่อง = 20 คะแนน</small></h2>
+    <div class="ins">Write the past simple (V2) and past participle (V3).<span class="th">เขียนกริยาช่อง 2 และช่อง 3</span></div>
+    <div class="bgrid" id="partB"></div>
+   </div>
+   <div class="part">
+    <h2 style="font-size:22px"><span class="emo">©️</span> Part C · Use the correct form <small>10 ข้อ · ข้อละ 1 คะแนน</small></h2>
+    <div class="ins">Write the correct form of the verb in brackets (V2 or V3).<span class="th">เขียนรูปกริยาในวงเล็บให้ถูกต้อง (ช่อง 2 หรือ ช่อง 3) · ดูคำบอกเวลาและ have / be</span></div>
+    <div id="partC"></div>
+   </div>
+   <div class="btns"><button class="btn y" id="submit">📤 ส่งคำตอบ</button><button class="btn w" id="retry" style="display:none">🔄 ทำใหม่</button><button class="btn w" id="print" style="display:none">🖨️ พิมพ์ / บันทึกผล</button></div>
+  </div>
+ </section>
+
+ <!-- KEY (teacher) -->
+ <section class="view" id="vKey">
+  <div class="card">
+   <h2><span class="emo">🔑</span> Answer key <small>เฉพาะครู · นักเรียนไม่เห็นหน้านี้</small></h2>
+   <div class="ins">เกณฑ์ตรวจ: ระบบไม่สนตัวพิมพ์ใหญ่-เล็กและเว้นวรรคหัวท้าย · คำที่มี 2 แบบ (เช่น learnt / learned) ยอมรับทั้งสองแบบ</div>
+   <div class="akey" id="akey"></div>
+  </div>
+ </section>
+
+ <footer>โรงเรียนวรราชาทินัดดามาตุวิทยา · อ31208 ไวยากรณ์น่ารู้ 2 · เนื้อหาอ้างอิง Destination B1 Grammar &amp; Vocabulary (Macmillan) หน้า 182–183</footer>
+</div>
+
+<div id="role"><div class="role-card">
+ <div class="emo" style="font-size:46px">🎓</div>
+ <h2>เข้าสู่ระบบ · Irregular Verbs Test</h2>
+ <p class="th" style="color:var(--muted);margin:0">เข้าครั้งเดียว ใช้ได้ทุกบทเรียน จนกว่าจะกดออกจากระบบหรือปิดหน้า</p>
+ <p class="th" style="margin:.6em 0 0;font-weight:500">👤 เลือกสถานะผู้ใช้งาน</p>
+ <div class="role-btns"><button id="asStudent" type="button"><span class="emo">🧑‍🎓</span>นักเรียน</button><button id="asTeacher" type="button"><span class="emo">👩‍🏫</span>ครู</button></div>
+ <div id="stuBox"><div class="sf"><label>ชื่อ<input id="sFirst" maxlength="30" autocomplete="given-name" placeholder="เช่น มินตรา"></label><label>นามสกุล<input id="sLast" maxlength="30" autocomplete="family-name" placeholder="เช่น ใจดี"></label><label>ห้อง ม.<input id="sRoom" maxlength="5" inputmode="decimal" placeholder="เช่น 4/3"></label><label>เลขที่<input id="sNo" type="number" min="1" max="60" inputmode="numeric" placeholder="เช่น 1"></label></div><button class="btn y" id="stuGo" style="margin-top:14px">เข้าสู่ระบบ ▶</button><p class="err" id="stuErr"></p></div>
+ <div id="pinBox"><input id="pin" type="password" inputmode="numeric" placeholder="รหัสครู"><button class="btn" id="pinGo" style="margin-top:12px">เข้าสู่ระบบ ▶</button><p class="err" id="pinErr"></p></div>
+</div></div>
+
+<script>
+/* ===== verbs (Destination B1 p.182–183) ===== */
+const V=[
+['be','was / were','been','เป็น, อยู่, คือ'],['beat','beat','beaten','ตี, เอาชนะ'],['become','became','become','กลายเป็น'],['begin','began','begun','เริ่มต้น'],
+['bite','bit','bitten','กัด'],['blow','blew','blown','พัด, เป่า'],['break','broke','broken','ทำแตก, ทำหัก'],['bring','brought','brought','นำมา'],
+['build','built','built','สร้าง'],['burn','burnt / burned','burnt / burned','เผา, ไหม้'],['buy','bought','bought','ซื้อ'],['catch','caught','caught','จับ'],
+['choose','chose','chosen','เลือก'],['come','came','come','มา'],['cost','cost','cost','มีราคา'],['cut','cut','cut','ตัด'],
+['deal','dealt','dealt','จัดการ'],['dig','dug','dug','ขุด'],['do','did','done','ทำ'],['draw','drew','drawn','วาด'],
+['dream','dreamt / dreamed','dreamt / dreamed','ฝัน'],['drink','drank','drunk','ดื่ม'],['drive','drove','driven','ขับ (รถ)'],['eat','ate','eaten','กิน'],
+['fall','fell','fallen','ตก, ล้ม'],['feed','fed','fed','ให้อาหาร'],['feel','felt','felt','รู้สึก'],['fight','fought','fought','ต่อสู้'],
+['find','found','found','พบ, หาเจอ'],['fly','flew','flown','บิน'],['forget','forgot','forgotten','ลืม'],['forgive','forgave','forgiven','ให้อภัย'],
+['freeze','froze','frozen','แข็งตัว, แช่แข็ง'],['get','got','got / gotten','ได้รับ'],['give','gave','given','ให้'],['go','went','gone / been','ไป'],
+['grow','grew','grown','เติบโต, ปลูก'],['have','had','had','มี'],['hear','heard','heard','ได้ยิน'],['hide','hid','hidden','ซ่อน'],
+['hit','hit','hit','ตี, ชน'],['hold','held','held','ถือ, จัด (งาน)'],['hurt','hurt','hurt','ทำให้เจ็บ'],['keep','kept','kept','เก็บ, รักษา'],
+['know','knew','known','รู้'],['lead','led','led','นำ'],['learn','learnt / learned','learnt / learned','เรียนรู้'],['leave','left','left','ออกจาก, ทิ้งไว้'],
+['lend','lent','lent','ให้ยืม'],['let','let','let','ปล่อยให้, อนุญาต'],['lie','lay','lain','นอน (ราบ)'],['light','lit','lit','จุด (ไฟ)'],
+['lose','lost','lost','ทำหาย, แพ้'],['make','made','made','ทำ, สร้าง'],['mean','meant','meant','หมายถึง'],['meet','met','met','พบ'],
+['pay','paid','paid','จ่าย'],['put','put','put','วาง'],['read','read','read','อ่าน'],['ride','rode','ridden','ขี่'],
+['ring','rang','rung','(กริ่ง/โทรศัพท์) ดัง'],['rise','rose','risen','ขึ้น, สูงขึ้น'],['run','ran','run','วิ่ง'],['say','said','said','พูด'],
+['see','saw','seen','เห็น'],['sell','sold','sold','ขาย'],['send','sent','sent','ส่ง'],['set','set','set','ตั้ง, วาง'],
+['shake','shook','shaken','เขย่า, สั่น'],['shine','shone','shone','ส่องแสง'],['shoot','shot','shot','ยิง'],['show','showed','shown','แสดง, ให้ดู'],
+['shut','shut','shut','ปิด'],['sing','sang','sung','ร้องเพลง'],['sit','sat','sat','นั่ง'],['sleep','slept','slept','นอนหลับ'],
+['smell','smelt / smelled','smelt / smelled','ได้กลิ่น'],['speak','spoke','spoken','พูด'],['spend','spent','spent','ใช้ (เงิน/เวลา)'],['spill','spilt / spilled','spilt / spilled','ทำหก'],
+['stand','stood','stood','ยืน'],['steal','stole','stolen','ขโมย'],['sting','stung','stung','ต่อย (แมลง)'],['swim','swam','swum','ว่ายน้ำ'],
+['take','took','taken','เอาไป, ใช้เวลา'],['teach','taught','taught','สอน'],['tear','tore','torn','ฉีก'],['tell','told','told','บอก, เล่า'],
+['think','thought','thought','คิด'],['throw','threw','thrown','ขว้าง, โยน'],['understand','understood','understood','เข้าใจ'],['wake','woke','woken','ตื่น, ปลุก'],
+['wear','wore','worn','สวมใส่'],['win','won','won','ชนะ'],['write','wrote','written','เขียน']];
+const first=x=>x.split('/')[0].trim();
+const pat=v=>{const a=v[0],b=first(v[1]),c=first(v[2]);return a===b&&b===c?'AAA':(b===c?'ABB':(a===c?'ABA':'ABC'))};
+V.forEach(v=>v.push(pat(v)));
+const GR={AAA:['AAA','3 ช่องเหมือนกัน','cut · cut · cut'],ABB:['ABB','ช่อง 2 = ช่อง 3','buy · bought · bought'],ABA:['ABA','ช่อง 1 = ช่อง 3','come · came · come'],ABC:['ABC','3 ช่องต่างกัน','write · wrote · written']};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm=s=>String(s||'').toLowerCase().replace(/[’‘`]/g,"'").replace(/\s+/g,' ').trim();
+const ok=(ans,key)=>{const a=norm(ans);return !!a&&key.split('/').map(norm).includes(a)};
+function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
+
+/* ===== session (same login as the lesson pages) ===== */
+const K='wnm-role',N='wnm-name',TK='tch-wr8k3m';let ss=null;try{ss=sessionStorage}catch(e){}
+const sget=k=>{try{return ss&&ss.getItem(k)}catch(e){return null}},sset=(k,v)=>{try{v?ss.setItem(k,v):ss.removeItem(k)}catch(e){}};
+(function(){let h=location.hash||'';const m=h.match(/~n=([^~#]*)/);if(m)sset(N,decodeURIComponent(m[1]));h=h.replace(/~n=[^~#]*/,'');
+ if(h==='#'+TK)sset(K,'teacher');else if(h==='#stu')sset(K,'student');else if(h==='#out'){sset(K,null);sset(N,null)}
+ if(location.hash)try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}})();
+let ROLE=sget(K);
+function applyRole(){document.body.classList.toggle('teacher',ROLE==='teacher');document.body.classList.toggle('student',ROLE!=='teacher');
+ $('#whoName').textContent=ROLE==='teacher'?'👩‍🏫 โหมดครู':(ROLE?'🧑‍🎓 '+(sget(N)||'นักเรียน'):'—');
+ $('#role').classList.toggle('show',!ROLE);if(ROLE!=='teacher'&&$('#vKey').classList.contains('on'))tab('vList');renderResultHead()}
+function setRole(r){ROLE=r;sset(K,r);applyRole()}
+$('#asStudent').onclick=()=>{$('#pinBox').style.display='none';$('#stuBox').style.display='block';$('#sFirst').focus()};
+$('#asTeacher').onclick=()=>{$('#stuBox').style.display='none';$('#pinBox').style.display='block';$('#pin').focus()};
+function tryStu(){const cl=v=>(v||'').trim().replace(/\s+/g,' '),f=cl($('#sFirst').value),l=cl($('#sLast').value),rm=cl($('#sRoom').value).replace(/^ม\.?\s*/,''),no=cl($('#sNo').value);
+ ['#sFirst','#sLast','#sRoom','#sNo'].forEach(k=>$(k).classList.remove('bad'));let bad=null,msg='';
+ if(!f){bad='#sFirst';msg='กรุณาพิมพ์ชื่อ'}else if(!l){bad='#sLast';msg='กรุณาพิมพ์นามสกุล'}else if(!/^\d{1,2}\/\d{1,2}$/.test(rm)){bad='#sRoom';msg='พิมพ์ห้องเป็นตัวเลข เช่น 4/3'}else if(!/^\d{1,2}$/.test(no)||+no<1){bad='#sNo';msg='พิมพ์เลขที่เป็นตัวเลข เช่น 1'}
+ if(bad){$('#stuErr').textContent=msg;const e=$(bad);e.classList.add('bad');e.classList.remove('shake');void e.offsetWidth;e.classList.add('shake');e.focus();return}
+ $('#stuErr').textContent='';sset(N,f+' '+l+' ม.'+rm+' เลขที่ '+(+no));setRole('student')}
+$('#stuGo').onclick=tryStu;['#sFirst','#sLast','#sRoom','#sNo'].forEach((k,i,a)=>$(k).addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();i<3?$(a[i+1]).focus():tryStu()}}));
+function tryPin(){if($('#pin').value.trim()==='2536'){sset(N,null);setRole('teacher')}else{$('#pinErr').textContent='รหัสไม่ถูกต้อง';const p=$('#pin');p.classList.remove('shake');void p.offsetWidth;p.classList.add('shake')}}
+$('#pinGo').onclick=tryPin;$('#pin').addEventListener('keydown',e=>{if(e.key==='Enter')tryPin()});
+$('#logout').onclick=()=>{sset(K,null);sset(N,null);ROLE=null;['#sFirst','#sLast','#sRoom','#sNo','#pin'].forEach(k=>$(k).value='');$('#stuBox').style.display='none';$('#pinBox').style.display='none';applyRole()};
+/* links back to the lesson pages carry the login */
+function fix(a){const u=a.getAttribute('href')||'';if(!/^(https:\/\/claude\.ai\/artifact\/|(\.\/)?(index|allunits|unit8|unit40|irregular)\.html)/.test(u))return;
+ const i=u.indexOf('#'),base=i<0?u:u.slice(0,i),r=sget(K);let h=r==='teacher'?TK:(r==='student'?'stu':'out');if(r&&sget(N))h+='~n='+encodeURIComponent(sget(N));a.setAttribute('href',base+'#'+h)}
+['click','mousedown','touchstart','auxclick'].forEach(ev=>document.addEventListener(ev,e=>{const a=e.target.closest&&e.target.closest('a[href]');if(a)fix(a)},{capture:true,passive:true}));
+
+/* ===== tabs ===== */
+function tab(id){$$('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===id));$$('.view').forEach(v=>v.classList.toggle('on',v.id===id));if(id==='vPrac'&&!cur)nextQ();window.scrollTo({top:0,behavior:'smooth'})}
+$$('nav button').forEach(b=>b.onclick=()=>tab(b.dataset.v));
+
+/* ===== list ===== */
+let filt=null;
+$('#tricks').innerHTML=Object.entries(GR).map(([k,g])=>`<div class="trk g-${k}" data-g="${k}"><b>${g[0]} <span class="tag ${k}">${V.filter(v=>v[4]===k).length} คำ</span></b><span class="ex">${g[2]}</span><span class="th">${g[1]}</span></div>`).join('');
+$$('.trk').forEach(t=>t.onclick=()=>{filt=filt===t.dataset.g?null:t.dataset.g;$$('.trk').forEach(x=>x.classList.toggle('on',x.dataset.g===filt));renderList()});
+function renderList(){const q=norm($('#search').value);const L=V.filter(v=>(!filt||v[4]===filt)&&(!q||(v[0]+' '+v[1]+' '+v[2]+' '+v[3]).toLowerCase().includes(q)));
+ $('#cnt').textContent=L.length+' / '+V.length+' คำ'+(filt?' · กลุ่ม '+filt:'');
+ const w=t=>t.split(' / ').map(x=>`<span class="w" data-s="${esc(x)}">${esc(x)}</span>`).join(' / ');
+ $('#tbody').innerHTML=L.map(v=>`<tr><td>${w(v[0])}</td><td class="v2">${w(v[1])}</td><td class="v3">${w(v[2])}</td><td class="mean">${esc(v[3])} <span class="tag ${v[4]}">${v[4]}</span></td><td class="pt"><button class="spk" data-all="${esc(v[0]+', '+first(v[1])+', '+first(v[2]))}" title="ฟัง 3 ช่อง">🔊</button></td></tr>`).join('')||'<tr><td colspan="5" class="mean">ไม่พบคำที่ค้นหา</td></tr>'}
+$('#search').addEventListener('input',renderList);
+$('#tbody').addEventListener('click',e=>{const w=e.target.closest('.w');if(w)speak(w.dataset.s);const b=e.target.closest('.spk');if(b)speak(b.dataset.all)});
+renderList();
+
+/* ===== practice ===== */
+let cur=null,pOk=0,pStreak=0,pDone=0,checked=false;
+function nextQ(){const g=$('#pGroup').value,pool=V.filter(v=>g==='all'||v[4]===g);let n;do{n=pool[Math.floor(Math.random()*pool.length)]}while(pool.length>1&&n===cur);cur=n;checked=false;
+ $('#pV1').textContent=cur[0];$('#pMean').textContent=cur[3];['#p2','#p3'].forEach(k=>{$(k).value='';$(k).className='inp';$(k).disabled=false});$('#pFb').textContent='';$('#pFb').className='fb';$('#p2').focus()}
+function pCheck(){if(!cur)return;if(checked){nextQ();return}const a=ok($('#p2').value,cur[1]),b=ok($('#p3').value,cur[2]);
+ $('#p2').className='inp '+(a?'right':'wrong');$('#p3').className='inp '+(b?'right':'wrong');checked=true;pDone++;
+ if(a&&b){pOk++;pStreak++;$('#pFb').className='fb ok';$('#pFb').textContent='✔ Correct! '+cur[0]+' · '+cur[1]+' · '+cur[2]+'  (กด Enter เพื่อไปคำถัดไป)';speak(cur[0]+', '+first(cur[1])+', '+first(cur[2]))}
+ else{pStreak=0;$('#pFb').className='fb no';$('#pFb').textContent='✘ คำตอบที่ถูก: '+cur[0]+' · '+cur[1]+' · '+cur[2]}
+ $('#pOk').textContent=pOk;$('#pStreak').textContent=pStreak;$('#pDone').textContent=pDone}
+$('#pCheck').onclick=pCheck;$('#pNext').onclick=nextQ;$('#pGroup').onchange=nextQ;
+$('#pHint').onclick=()=>{if(cur){$('#pFb').className='fb';$('#pFb').textContent='💡 กลุ่ม '+cur[4]+' · '+GR[cur[4]][1]+' (เช่น '+GR[cur[4]][2]+')'}};
+['#p2','#p3'].forEach((k,i)=>$(k).addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();if(i===0&&!checked)$('#p3').focus();else pCheck()}}));
+
+/* ===== test ===== */
+const TA=[['go','went','___',['gone','goed','went','going'],'gone'],['buy','___','bought',['buyed','bought','brought','buy'],'bought'],['write','wrote','___',['wrote','writed','written','writen'],'written'],['take','___','taken',['taked','took','take','tooken'],'took'],['cut','cut','___',['cutted','cutten','cut','cuts'],'cut'],
+ ['come','came','___',['came','come','comed','comen'],'come'],['teach','___','taught',['teached','thought','taught','tought'],'taught'],['swim','swam','___',['swimmed','swam','swum','swimmen'],'swum'],['break','___','broken',['breaked','broke','broken','brake'],'broke'],['think','thought','___',['thinked','taught','thought','thinken'],'thought']];
+const TB=[['eat','กิน','ate','eaten'],['see','เห็น','saw','seen'],['begin','เริ่มต้น','began','begun'],['catch','จับ','caught','caught'],['drive','ขับ (รถ)','drove','driven'],['sell','ขาย','sold','sold'],['forget','ลืม','forgot','forgotten'],['put','วาง','put','put'],['fly','บิน','flew','flown'],['wear','สวมใส่','wore','worn']];
+const TC=[['I ___ (meet) my best friend at the park yesterday.','met','ฉันพบเพื่อนสนิทที่สวนสาธารณะเมื่อวานนี้','yesterday → past simple = V2'],
+ ['Have you ever ___ (ride) a horse?','ridden','คุณเคยขี่ม้าไหม','have + V3'],
+ ['She ___ (lose) her keys last week.','lost','เธอทำกุญแจหายเมื่อสัปดาห์ที่แล้ว','last week → V2'],
+ ['The bridge was ___ (build) in 1932.','built','สะพานนี้ถูกสร้างในปี 1932','was + V3 (passive)'],
+ ['We have already ___ (do) our homework.','done','พวกเราทำการบ้านเสร็จแล้ว','have + V3'],
+ ['Tom ___ (fall) off his bike this morning.','fell','ทอมตกจักรยานเมื่อเช้านี้','this morning (จบแล้ว) → V2'],
+ ['This book was ___ (write) by a Thai author.','written','หนังสือเล่มนี้เขียนโดยนักเขียนชาวไทย','was + V3 (passive)'],
+ ['I have ___ (know) her since we were children.','known','ฉันรู้จักเธอตั้งแต่เรายังเป็นเด็ก','have + V3'],
+ ['They ___ (sing) a song for their teacher on Teachers\' Day.','sang','พวกเขาร้องเพลงให้ครูในวันครู','past event → V2'],
+ ['My phone was ___ (steal) on the bus.','stolen','โทรศัพท์ของฉันถูกขโมยบนรถเมล์','was + V3 (passive)']];
+const ansA={};let submitted=false;
+function buildTest(){
+ $('#partA').innerHTML=TA.map((q,i)=>{const set=[q[0],q[1],q[2]].map(x=>x==='___'?'<span class="gap">?</span>':esc(x)).join(' – ');
+  return `<div class="q" data-a="${i}"><span class="n">${i+1}</span><div class="body"><div class="stem">${set}</div><div class="opts">${q[3].map(o=>`<button class="opt" type="button" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div><div class="key">✔ ${esc(q[4])}</div></div><span class="mark"></span></div>`}).join('');
+ $('#partB').innerHTML=TB.map((q,i)=>`<div class="brow" data-b="${i}"><span class="n" style="width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:#fff;font-weight:800">${i+1}</span><div class="vv">${esc(q[0])}<small>${esc(q[1])}</small> <span class="mark"></span></div><div class="ins2"><input class="inp b2" placeholder="V2" autocomplete="off" autocapitalize="off" spellcheck="false"><input class="inp b3" placeholder="V3" autocomplete="off" autocapitalize="off" spellcheck="false"></div><div class="key" style="grid-column:2">✔ ${esc(q[2])} · ${esc(q[3])}</div></div>`).join('');
+ $('#partC').innerHTML=TC.map((q,i)=>`<div class="q" data-c="${i}"><span class="n">${i+1}</span><div class="body"><div class="stem">${esc(q[0]).replace('___','<span class="gap">______</span>')}<button class="trb" type="button">🇹🇭 แปล</button></div><div class="tr">${esc(q[2])}</div><input class="inp cc" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type the verb"><div class="key">✔ ${esc(q[1])} · ${esc(q[3])}</div></div><span class="mark"></span></div>`).join('');
+ $$('#partA .q').forEach(d=>d.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(submitted)return;d.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');ansA[d.dataset.a]=b.dataset.o}));
+ $$('#partC .trb').forEach(b=>b.onclick=()=>b.closest('.body').querySelector('.tr').classList.toggle('on'));
+ const ins=$$('#partB .inp, #partC .inp');ins.forEach((x,i)=>x.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();ins[i+1]?ins[i+1].focus():$('#submit').focus()}}));
+}
+function renderResultHead(){const r=$('#result');if(!r.classList.contains('on'))return;r.querySelector('.who2').textContent=ROLE==='teacher'?'👩‍🏫 โหมดครู':'🧑‍🎓 '+(sget(N)||'นักเรียน')}
+function grade(){let a=0,b=0,c=0,blank=0;
+ TA.forEach((q,i)=>{const d=$(`#partA .q[data-a="${i}"]`),v=ansA[i],r=v===q[4];if(!v)blank++;if(r)a++;d.querySelector('.mark').textContent=r?'✅':'❌';
+  d.querySelectorAll('.opt').forEach(o=>{o.classList.toggle('wrong',o.classList.contains('sel')&&!r);if(ROLE==='teacher'&&o.dataset.o===q[4])o.classList.add('right')})});
+ TB.forEach((q,i)=>{const d=$(`#partB .brow[data-b="${i}"]`),x=d.querySelector('.b2'),y=d.querySelector('.b3'),r2=ok(x.value,q[2]),r3=ok(y.value,q[3]);if(!x.value.trim())blank++;if(!y.value.trim())blank++;b+=r2+r3;
+  x.className='inp b2 '+(r2?'right':'wrong');y.className='inp b3 '+(r3?'right':'wrong');d.querySelector('.mark').textContent=(r2&&r3)?'✅':(r2||r3?'🟡':'❌')});
+ TC.forEach((q,i)=>{const d=$(`#partC .q[data-c="${i}"]`),x=d.querySelector('.cc'),r=ok(x.value,q[1]);if(!x.value.trim())blank++;if(r)c++;x.className='inp cc '+(r?'right':'wrong');d.querySelector('.mark').textContent=r?'✅':'❌'});
+ return {a,b,c,blank}}
+$('#submit').onclick=()=>{if(submitted)return;const pre=countBlank();if(pre&&!confirm('ยังไม่ได้ตอบ '+pre+' ช่อง ต้องการส่งคำตอบเลยไหม?'))return;
+ submitted=true;const g=grade(),tot=g.a+g.b+g.c,pc=Math.round(tot/40*100);
+ $$('#vTest .inp').forEach(x=>x.disabled=true);
+ const msg=pc>=80?'🏆 ยอดเยี่ยม! จำกริยา 3 ช่องได้แม่นมาก':pc>=60?'👍 ดีมาก ทบทวนข้อที่ผิดอีกนิด':pc>=50?'💪 ผ่าน! ฝึกท่องในแท็บ ฝึกท่อง เพิ่ม':'📚 ลองฝึกท่องเป็นกลุ่ม AAA / ABB / ABA / ABC แล้วทำใหม่';
+ const now=new Date();
+ $('#result').innerHTML=`<div class="who2"></div><div class="sc">${tot} <span style="font-size:.45em;color:var(--muted)">/ 40</span></div><div style="font-family:Mitr,sans-serif;font-size:18px">${pc}% · ${msg}</div>
+  <div class="parts"><span>🅰️ Part A ${g.a}/10</span><span>🅱️ Part B ${g.b}/20</span><span>©️ Part C ${g.c}/10</span></div>
+  <div class="th" style="font-size:14px;color:var(--muted)">ส่งเมื่อ ${now.toLocaleString('th-TH')} · ✅ ถูก ❌ ผิด 🟡 ถูก 1 ช่อง${ROLE==='teacher'?' · เฉลยแสดงเป็นสีเขียว':' · ดูเฉลยได้จากครู'}</div>`;
+ $('#result').classList.add('on');renderResultHead();if(ROLE==='teacher')document.body.classList.add('showkey');
+ $('#submit').style.display='none';$('#retry').style.display='';$('#print').style.display='';window.scrollTo({top:$('#vTest').offsetTop-10,behavior:'smooth'})};
+function countBlank(){let n=0;TA.forEach((q,i)=>{if(!ansA[i])n++});$$('#vTest .inp').forEach(x=>{if(!x.value.trim())n++});return n}
+$('#retry').onclick=()=>{submitted=false;Object.keys(ansA).forEach(k=>delete ansA[k]);$('#result').classList.remove('on');document.body.classList.toggle('showkey',$('#keyToggle').checked);buildTest();$('#submit').style.display='';$('#retry').style.display='none';$('#print').style.display='none';window.scrollTo({top:$('#vTest').offsetTop-10,behavior:'smooth'})};
+$('#print').onclick=()=>window.print();
+$('#keyToggle').onchange=e=>document.body.classList.toggle('showkey',e.target.checked);
+buildTest();
+/* teacher key */
+$('#akey').innerHTML='<h3>🅰️ Part A</h3>'+TA.map((q,i)=>`<p>${i+1}. ${esc(q[0])} – ${esc(q[1])} – ${esc(q[2])} → <b>${esc(q[4])}</b></p>`).join('')+
+ '<h3>🅱️ Part B (ช่องละ 1 คะแนน)</h3>'+TB.map((q,i)=>`<p>${i+1}. ${esc(q[0])} → <b>${esc(q[2])}</b> · <b>${esc(q[3])}</b></p>`).join('')+
+ '<h3>©️ Part C</h3>'+TC.map((q,i)=>`<p>${i+1}. <b>${esc(q[1])}</b> <span class="th">(${esc(q[3])})</span></p>`).join('');
+applyRole();
+</script>
+</body>
+</html>
