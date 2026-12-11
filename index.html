@@ -223,7 +223,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opa
 .tnav{display:flex;gap:4px;margin-left:auto}
 .tnav a{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:16px;color:var(--cl-navy);text-decoration:none;padding:5px 14px;border-radius:999px;cursor:pointer}
 .tnav a:hover{background:#f4eef6}.tnav a.on{background:var(--cl-navy);color:#fff}
-.topbar .who{position:static;display:flex;gap:8px;align-items:center}
+.topbar .who{position:static;display:flex;gap:8px;align-items:center;margin-left:auto}
 .topbar .who span{background:#fffaf3;border:2px solid #f0e6ee;color:var(--cl-navy);font-size:14px}
 .topbar .who button{background:#fff;color:var(--cl-navy);border:2px solid #f0e6ee;box-shadow:none;font-size:13px}
 .topbar .who button:hover{border-color:var(--acc);color:var(--acc-d)}
@@ -320,6 +320,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opa
 .ug-report{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M13 13h38a6 6 0 0 1 6 6v19a6 6 0 0 1-6 6H29l-11 9v-9h-5a6 6 0 0 1-6-6V19a6 6 0 0 1 6-6z' fill='%23ff7a9a' stroke='%233d2440' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M17 24h28M17 32h18' stroke='%23fff' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E")}
 .ug-star{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M8 54l19-19' stroke='%23ff7a9a' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M15 58l13-13M5 46l13-13' stroke='%238fd3f4' stroke-width='3.2' stroke-linecap='round'/%3E%3Cpath d='M40 8l4.6 9.6 10.4 1.5-7.5 7.4 1.8 10.4L40 32l-9.3 4.9 1.8-10.4L25 19.1l10.4-1.5z' fill='%23ffc93c' stroke='%233d2440' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E")}
 .ug-book{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='14' y='16' width='36' height='32' fill='%23fff1d6' stroke='%233d2440' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M20 25h24M20 31h24M20 37h15' stroke='%23f0475f' stroke-width='2.8' stroke-linecap='round'/%3E%3Crect x='9' y='10' width='46' height='9' rx='4.5' fill='%23f5b85a' stroke='%233d2440' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3Crect x='9' y='45' width='46' height='9' rx='4.5' fill='%23f5b85a' stroke='%233d2440' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M14 13h14' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' opacity='.85'/%3E%3C/svg%3E")}
+.ug-warn{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 9L57 53H7z' fill='%23ffc93c' stroke='%233d2440' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M32 24v14' stroke='%233d2440' stroke-width='5.5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='46' r='3.3' fill='%233d2440'/%3E%3Cpath d='M24 30l5-9' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' opacity='.85'/%3E%3C/svg%3E")}
 .icon:has(>.ui){background:none!important;border:none!important;box-shadow:none!important}
 .icon .ui{width:58px;height:58px;border-radius:17px;box-shadow:0 5px 12px rgba(29,43,100,.14)}
 .grid .icon .ui{width:96px;height:96px;border-radius:28px}
@@ -349,17 +350,16 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 <div class="wrap">
  <div class="topbar"><a class="brand" href="#" id="brandBtn"><i class="wstar"><svg viewBox="0 0 20 20"><path d="M10 1l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L1.4 7.3l6-.7z" fill="#ffc93c"/></svg></i>WNM</a>
-  <nav class="tnav"><a class="on" href="#" id="tHome">Home</a><a id="tLearn" target="_top">Learn</a><a id="tTest" target="_top">Starter</a></nav>
   <div class="who"><span id="whoName">—</span><button id="switchRole">🚪 ออกจากระบบ</button></div></div>
  <section class="hero"><svg class="hblob" viewBox="0 0 600 340" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><path d="M610 -10V120C540 130 490 90 480 30C476 10 480 0 485 -10Z" fill="#ffc93c" opacity=".55"/><path d="M610 360H420C420 300 470 250 540 248C575 247 600 255 610 262Z" fill="#4cc9f0"/><circle cx="380" cy="320" r="13" fill="#ff8a3d"/><path d="M300 330l13-22 13 22z" fill="#2ec4b6"/></svg>
   <div>
    <span class="pill">อ31208 · ภาคเรียน 2/2569 · Contents สารบัญ</span>
    <h1>ไวยากรณ์น่ารู้ 2 <em>ม.4</em></h1>
    <svg class="swoosh" viewBox="0 0 160 12" aria-hidden="true"><path d="M4 8Q80-2 156 8"/></svg>
-   <p>คิด • สร้าง • เรียนรู้ · Destination B1 — แตะหน่วยที่ <b style="font-weight:500;color:#1f9a63">พร้อมสอน</b> เพื่อเปิดเว็บบทเรียน (สไลด์ · แบบฝึก · แบบทดสอบ)</p>
+   <p>คิด • สร้าง • เรียนรู้ · Destination B1 — แตะหน่วยเพื่อเปิดบทเรียน (สไลด์ · แบบฝึก · แบบทดสอบ) ทุกหน่วยมีสรุป ทริคจำ และจุดที่มักสับสน</p>
    <div class="stats">
     <div class="stat"><b id="sTotal">28</b><span>หน่วยทั้งหมด</span></div>
-    <div class="stat y"><b id="sReady">1</b><span>พร้อมสอนแล้ว</span></div>
+    <div class="stat y"><b>1</b><span>Starter</span></div>
     <div class="stat"><b>B1</b><span>ระดับ CEFR</span></div>
    </div>
   </div>
@@ -467,7 +467,7 @@ const UNITS=[
  {u:40,t:'Connectives',                                       th:'คำเชื่อม (Conjunctions & Connectives) + คำที่ออก O-NET', p:166,i:'🧩', g:'clause', link:'unit40.html'},
  {u:41,t:'The causative',                                     th:'have / get something done', p:169,i:'✂️', g:'passive'}
 ];
-const GROUPS={all:'🌈 ทั้งหมด',ready:'✅ พร้อมสอน',tense:'⏳ Tenses',words:'📍 Words & nouns',passive:'🏗️ Passive & causative',clause:'🔗 Clauses & questions',modal:'🎓 Modals',compare:'🏆 Comparing',cond:'🌦️ If & wish',report:'💬 Reported speech'};
+const GROUPS={all:'🌈 ทั้งหมด',tense:'⏳ Tenses',words:'📍 Words & nouns',passive:'🏗️ Passive & causative',clause:'🔗 Clauses & questions',modal:'🎓 Modals',compare:'🏆 Comparing',cond:'🌦️ If & wish',report:'💬 Reported speech'};
 let grp='all',view='list',q='';
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function chips(){document.getElementById('chips').innerHTML=Object.entries(GROUPS).map(([k,v])=>`<button class="chip${k===grp?' on':''}" data-g="${k}"><i class="ui ug-${k}"></i> ${v.split(' ').slice(1).join(' ')}</button>`).join('');
@@ -477,8 +477,7 @@ function qtiles(){const tok=(ROLE==='teacher'?TK:'stu'),L='allunits.html'+'#u1-'
  document.getElementById('qtiles').innerHTML=`<a class="qt" data-act="units" href="#chips"><i class="ci ci-units"></i><b>Units</b><small>บทเรียน ${UNITS.length} หน่วย</small></a>
  <a class="qt" href="${esc(T)}" target="_top"><i class="ci ci-vocabulary"></i><b>Starter</b><small>Irregular Verbs</small></a>
  <a class="qt" href="${esc(L)}" target="_top"><i class="ci ci-grammar"></i><b>Learn</b><small>แอปบทเรียนทุกหน่วย</small></a>
- <a class="qt" data-act="help" href="#"><i class="ci ci-help"></i><b>Help</b><small>วิธีใช้งาน</small></a>`;
- document.getElementById('tLearn').href=L;document.getElementById('tTest').href=T}
+ <a class="qt" data-act="help" href="#"><i class="ci ci-help"></i><b>Help</b><small>วิธีใช้งาน</small></a>` }
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('[data-act],#tHome,#brandBtn,#helpX');if(!a)return;
  const act=a.dataset.act||a.id;if(act==='units'){e.preventDefault();document.getElementById('chips').scrollIntoView({behavior:'smooth',block:'start'})}
  else if(act==='help'){e.preventDefault();document.getElementById('helpBox').classList.add('show')}
@@ -492,14 +491,14 @@ function card(x,k){
   <span class="badge"><i class="ci ci-units bdi"></i>Unit ${x.u}</span>
   <span class="icon"><i class="ui ui-${x.u}"></i></span>
   <span class="topic">${esc(x.t)}<small>${esc(x.th)}</small></span>
-  <span class="act"><span class="state ${ready?'ready':'soon'}">${ready?'<i class="ui ug-ready"></i> พร้อมสอน':'<i class="ui ug-tense"></i> เร็ว ๆ นี้'}</span>${ready?'<span class="go">เปิดบทเรียน ▶</span>':''}</span>
+  <span class="act">${ready?'<span class="go">เปิดบทเรียน ▶</span>':''}</span>
   <span class="page">${x.p}</span></${tag}>`}
 const PRE={t:'Irregular Verbs Test',th:'ทบทวนกริยา 3 ช่อง (V1 · V2 · V3) · ปูพื้นฐานก่อนเริ่มบทเรียน ไม่นับเป็นหน่วย',p:182,i:'🔤',link:'irregular.html'};
 function preCard(){const tok=(ROLE==='teacher'?TK:'stu');return `<a class="unit ready pre" style="--c:#f2b200" href="${esc(PRE.link+'#'+tok)}" target="_top" title="เปิด Starter">
   <span class="badge pre"><i class="ui ug-star bdi2"></i>Starter</span>
   <span class="icon"><i class="ci ci-vocabulary"></i></span>
   <span class="topic">${esc(PRE.t)}<small>${esc(PRE.th)}</small></span>
-  <span class="act"><span class="state ready"><i class="ui ug-ready"></i> ปูพื้นฐาน</span><span class="go">เริ่มเลย ▶</span></span>
+  <span class="act"><span class="go">เริ่มเลย ▶</span></span>
   <span class="page">${PRE.p}</span></a>`}
 function render(){qtiles();
  const qq=q.trim().toLowerCase();
@@ -514,7 +513,7 @@ document.getElementById('q').addEventListener('input',e=>{q=e.target.value;rende
 document.getElementById('viewBtn').onclick=()=>{view=view==='list'?'grid':'list';
  document.getElementById('viewBtn').innerHTML=view==='list'?'<span class="emo">🧩</span> มุมมองการ์ด':'<span class="emo">📋</span> มุมมองรายการ';render()};
 document.getElementById('sTotal').textContent=UNITS.length;
-document.getElementById('sReady').textContent=UNITS.length;
+
 const TK='tch-wr8k3m',RKEY='wnm-role';let ROLE=null;
 function saveRole(v){try{v?localStorage.setItem(RKEY,v):localStorage.removeItem(RKEY)}catch(e){}}
 const $i=id=>document.getElementById(id);

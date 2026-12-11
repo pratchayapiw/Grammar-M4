@@ -558,8 +558,23 @@ nav button.active{background:var(--acc)!important;border-color:var(--acc)!import
 .subnav button.on,.subnav button.active{background:var(--acc)!important;border-color:var(--acc)!important;color:#fff!important}
 .intro .m .ci{width:72px;height:48px;border-radius:12px}
 .progress i{background:var(--acc)!important}
-.topicbar{background:linear-gradient(90deg,var(--cl-navy),#34489c)!important;box-shadow:0 8px 20px rgba(29,43,100,.15)!important}
+.topicbar{display:none!important}
+#tools .tip{display:none!important}
 
+.recap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2%;margin-top:.25em;align-items:start}
+.recap .rc{border-radius:22px;padding:.5em .7em .55em;font-size:.58em;line-height:1.42;border:3px solid #fff;box-shadow:0 6px 16px rgba(29,43,100,.08);align-self:stretch}
+.recap .rc h4{margin:0 0 .3em;font-size:1.3em;white-space:nowrap;display:flex;align-items:center;gap:.35em;color:#1d2b64;font-family:'Mitr',sans-serif;font-weight:600}
+.recap .rc h4 .ui{width:1.5em;height:1.5em}
+.recap .rc p{margin:.3em 0;padding-left:1em;position:relative}
+.recap .rc p::before{content:"";position:absolute;left:.15em;top:.6em;width:.45em;height:.45em;border-radius:50%;background:currentColor;opacity:.45}
+.recap .rc b{color:#1d2b64;font-weight:600}
+.recap .rk{background:#eaf5ff}.recap .rt{background:#fff6d9}.recap .rw{background:#ffecef}
+.recap .rk p::before{color:#2f80ed}.recap .rt p::before{color:#e0a100}.recap .rw p::before{color:#f0475f}
+.recap s{color:#d33a4f}
+.ui{display:inline-block;width:1.25em;height:1.25em;vertical-align:-.25em;background:center/contain no-repeat;flex:none}
+.ug-book{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='14' y='16' width='36' height='32' fill='%23fff1d6' stroke='%233d2440' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M20 25h24M20 31h24M20 37h15' stroke='%23f0475f' stroke-width='2.8' stroke-linecap='round'/%3E%3Crect x='9' y='10' width='46' height='9' rx='4.5' fill='%23f5b85a' stroke='%233d2440' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3Crect x='9' y='45' width='46' height='9' rx='4.5' fill='%23f5b85a' stroke='%233d2440' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M14 13h14' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' opacity='.85'/%3E%3C/svg%3E")}
+.ug-star{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M8 54l19-19' stroke='%23ff7a9a' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M15 58l13-13M5 46l13-13' stroke='%238fd3f4' stroke-width='3.2' stroke-linecap='round'/%3E%3Cpath d='M40 8l4.6 9.6 10.4 1.5-7.5 7.4 1.8 10.4L40 32l-9.3 4.9 1.8-10.4L25 19.1l10.4-1.5z' fill='%23ffc93c' stroke='%233d2440' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E")}
+.ug-warn{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 9L57 53H7z' fill='%23ffc93c' stroke='%233d2440' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M32 24v14' stroke='%233d2440' stroke-width='5.5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='46' r='3.3' fill='%233d2440'/%3E%3Cpath d='M24 30l5-9' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' opacity='.85'/%3E%3C/svg%3E")}
 </style>
 <script>
 (function(){var T=['pink','yel','org','sky'],C={pink:'#ff5fa2',yel:'#ffc93c',org:'#ff8a3d',sky:'#4cc9f0'},N={pink:'ชมพู',yel:'เหลือง',org:'ส้ม',sky:'ฟ้า'},R=document.documentElement;
@@ -966,6 +981,8 @@ const allSlides=[
   <p>❌ <s>Even</s> I was tired, …</p><p class="reveal ans">✔ Even though I was</p>
   <p>❌ When I <s>will</s> arrive, …</p><p class="reveal ans">✔ When I arrive</p></div>`,
  notes:'ให้คู่แก้ประโยคก่อน แล้วกด ▶ เฉลยทีละข้อ ข้อผิดพลาดเหล่านี้คือตัวลวงที่พบบ่อยในข้อสอบ Error recognition'},
+
+{stage:'คาบ 2 · 46–48′ Recap',alb:'RECAP · TRICKS · WATCH OUT',html:`<h2>🧠 Recap · ทริคจำ · ระวังสับสน</h2><div class="recap th"><div class="rc rk"><h4 class="nohz"><i class="ui ug-book"></i>สรุปสั้น</h4><p><b>FANBOYS</b> (for, and, nor, but, or, yet, so) เชื่อม 2 ประโยคที่เท่ากัน</p><p><b>although / because / unless / when</b> + ประโยค · <b>despite / because of</b> + นาม / V-ing</p></div><div class="rc rt"><h4 class="nohz"><i class="ui ug-star"></i>ทริคจำ</h4><p>ดูสิ่งที่ตามหลัง: ประโยค (S + V) → although / because · นาม → despite / because of</p><p><b>however / therefore</b> ขึ้นประโยคใหม่ แล้วตามด้วย comma</p></div><div class="rc rw"><h4 class="nohz"><i class="ui ug-warn"></i>ระวังสับสน</h4><p>although … <s>but</s> — เลือกใช้คำเดียว</p><p><b>unless</b> = if … not → ไม่ใส่ not ซ้ำ</p><p><b>in spite of</b> = despite — ไม่มี despite of</p></div></div>`,notes:'ทบทวนก่อนจบคาบ: อ่านทีละคอลัมน์ (สรุปสั้น → ทริคจำ → ระวังสับสน) ถามว่าข้อไหนเคยสับสน แล้วให้นักเรียนแต่งประโยคของตัวเอง 1 ข้อจากคอลัมน์ระวังสับสน'},
 
 {stage:'คาบ 2 · 48–50′ Exit',alb:'EXIT TICKET',html:`<h2>🎟️ Exit Ticket 3-2-1</h2>
  <div class="goals">
@@ -1561,6 +1578,11 @@ document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&
  q.addEventListener('animationstart',function(e){if(e.animationName==='wnmAuto')setTimeout(chk,0)});
  q.addEventListener('input',function(e){if(!typed&&e.isTrusted&&(!e.inputType||e.inputType==='insertReplacementText'))setTimeout(chk,0)});
  q.addEventListener('focus',function(){setTimeout(chk,0)});})})();
+</script><script>/* re-fit the current slide after web fonts finish loading, after slide changes and after revealing answers */
+(function(){if(typeof fitSlide!=='function')return;var t=function(){try{fitSlide()}catch(e){}};
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){t();setTimeout(t,300)});
+ if(typeof go==='function'){var og=go;window.go=function(i){og(i);setTimeout(t,350);setTimeout(t,1000)}}
+ document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#slideStage,#slideCtrl'))setTimeout(t,80)});})();
 </script>
 </body>
 </html>
