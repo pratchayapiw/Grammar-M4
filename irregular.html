@@ -244,6 +244,9 @@ nav button.on{background:var(--acc)!important;border-color:var(--acc)!important;
 .tools input{border-color:#ece4f0!important}.tools input:focus{border-color:var(--acc)!important}
 @media (max-width:620px){.hero .big{width:88px;height:59px;bottom:10px!important;right:12px!important}.hero p{padding-right:0}.brand{display:none}}
 
+.conf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:10px}
+.conf .trap{background:#fff6f8;border-left:5px solid var(--acc);border-radius:14px;padding:8px 12px}
+.conf .tq{margin:0;font-size:15px;color:#5b2240;font-weight:500}.conf .tex{margin:3px 0 0;font-size:16px;color:var(--cl-navy)}.conf b{color:var(--acc-d)}.conf .tt-x{color:#e5484d}
 </style>
 <script>
 (function(){var T=['pink','yel','org','sky'],C={pink:'#ff5fa2',yel:'#ffc93c',org:'#ff8a3d',sky:'#4cc9f0'},N={pink:'ชมพู',yel:'เหลือง',org:'ส้ม',sky:'ฟ้า'},R=document.documentElement;
@@ -289,6 +292,10 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <span>🎵 <b>-ew → -own</b>: blow · blew · blown · fly · flew · flown · grow · grew · grown · know · knew · known · throw · threw · thrown</span>
     <span>🎵 <b>-o- + -en</b>: break · broke · broken · speak · spoke · spoken · steal · stole · stolen · choose · chose · chosen · wake · woke · woken</span>
    </div>
+  </div>
+  <div class="card">
+   <h2><span class="emo">⚠️</span> จุดที่มักสับสน <small>คู่คำที่หน้าตาหรือเสียงคล้ายกัน</small></h2>
+   <div class="conf"><div class="trap"><p class="tq th">lie – lay – lain (นอน) · lie – lied – lied (โกหก) · lay – laid – laid (วาง)</p><p class="tex">He <b>lay</b> on the bed. · He <b>lied</b> to me. · She <b>laid</b> the book on the desk.</p></div><div class="trap"><p class="tq th">fall – fell – fallen (ตก) ≠ feel – felt – felt (รู้สึก)</p><p class="tex">The cup <b>fell</b> off the table. · I <b>felt</b> tired.</p></div><div class="trap"><p class="tq th">leave – left – left (ออกไป) ≠ live – lived – lived (อาศัย, regular)</p><p class="tex">She <b>left</b> at 7. · She <b>lived</b> in Phuket.</p></div><div class="trap"><p class="tq th">find – found – found (หาเจอ) ≠ found – founded – founded (ก่อตั้ง)</p><p class="tex">I <b>found</b> my key. · The school was <b>founded</b> in 1990.</p></div><div class="trap"><p class="tq th">rise – rose – risen (ขึ้นเอง ไม่มีกรรม) ≠ raise – raised – raised (ยกบางอย่างขึ้น)</p><p class="tex">The sun <b>rose</b>. · She <b>raised</b> her hand.</p></div><div class="trap"><p class="tq th">bring – brought (นำมา) ≠ buy – bought (ซื้อ) · สะกดต่างกันแค่ r</p><p class="tex">I <b>brought</b> my lunch. · I <b>bought</b> a new bag.</p></div><div class="trap"><p class="tq th">go – went – gone · been = ไปแล้วกลับมาแล้ว</p><p class="tex">He <b>has gone</b> to Japan. (ยังไม่กลับ) · He <b>has been</b> to Japan. (เคยไป)</p></div><div class="trap"><p class="tq th">read – read – read เขียนเหมือนกันแต่ออกเสียงต่าง: /riːd/ – /red/ – /red/</p><p class="tex">I <b>read</b> (เร้ด) that book last year.</p></div></div>
   </div>
   <div class="card">
    <h2><span class="emo">📋</span> Irregular verbs <small>แตะคำเพื่อฟังเสียง · 🔊 ฟัง 3 ช่อง</small></h2>
@@ -361,6 +368,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
  <p class="pick">เลือกสถานะผู้ใช้งาน</p>
  <div class="role-btns"><button id="asStudent" type="button"><i class="ci ci-portfolio"></i>นักเรียน<small>Student</small></button><button id="asTeacher" type="button"><i class="ci ci-teacher"></i>ครู<small>Teacher</small></button></div>
  <div id="stuBox"><div class="sf"><label>ชื่อ<input id="sFirst" maxlength="30" autocomplete="given-name" placeholder="เช่น มินตรา"></label><label>นามสกุล<input id="sLast" maxlength="30" autocomplete="family-name" placeholder="เช่น ใจดี"></label><label>ห้อง ม.<input id="sRoom" maxlength="5" inputmode="decimal" placeholder="เช่น 4/3"></label><label>เลขที่<input id="sNo" type="number" min="1" max="60" inputmode="numeric" placeholder="เช่น 1"></label></div><button class="btn y" id="stuGo">เข้าสู่ระบบ →</button><p class="err" id="stuErr"></p></div>
+ <span class="tone-dots" data-tone-inline style="display:flex;justify-content:center;margin-top:12px"></span>
  <div id="pinBox"><input id="pin" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore inputmode="numeric" placeholder="รหัสครู"><button class="btn" id="pinGo" style="margin-top:12px">เข้าสู่ระบบ ▶</button><p class="err" id="pinErr"></p></div>
 </div></div>
 
