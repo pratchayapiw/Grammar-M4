@@ -219,7 +219,7 @@ footer{text-align:center;font-family:'Mitr',sans-serif;font-weight:300;color:var
  window.WNM={role:role,name:name,setName:function(v){try{v?ss.setItem(N,v):ss.removeItem(N)}catch(e){}},
   logout:function(){try{ss.removeItem(K);ss.removeItem(N)}catch(e){}}};
  /* every link to another lesson page carries the current login */
- function fix(a){var u=a.getAttribute('href')||'';if(!/^(?:https:\/\/claude\.ai\/artifact\/|(?:\.\/)?(?:index|allunits|unit8|unit40)\.html)/.test(u))return;
+ function fix(a){var u=a.getAttribute('href')||'';if(!/^(?:https:\/\/claude\.ai\/artifact\/|(?:\.\/)?(?:index|allunits|unit8|unit40|irregular)\.html)/.test(u))return;
   var i=u.indexOf('#'),base=i<0?u:u.slice(0,i),hs=i<0?'':u.slice(i+1);
   hs=hs.replace(/~n=[^~#]*/,'');var um=hs.match(/^u\d+/),r=role(),
   tok=r==='teacher'?TK:(r==='student'?'stu':'out'),out=(um?um[0]+'-':'')+tok;
