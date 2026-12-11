@@ -1459,7 +1459,7 @@ routeHash();
  var st=document.createElement('style');
  st.textContent='#homeBtn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-family:Mitr,sans-serif;font-size:15px;font-weight:500;color:#14234a;background:linear-gradient(180deg,#ffe066,#ffc21a);border:2px solid #f2b300;border-radius:999px;padding:6px 14px;box-shadow:0 4px 0 #d99a00;white-space:nowrap;transition:transform .15s}#homeBtn:hover{transform:translateY(-2px)}#homeBtn:active{transform:translateY(1px)}';
  document.head.appendChild(st);
- var a=document.createElement('a');a.id='homeBtn';a.target='_blank';a.rel='noopener';a.title='กลับไปหน้าหลัก Contents (ทุกหน่วย)';
+ var a=document.createElement('a');a.id='homeBtn';a.target='_top';a.title='กลับไปหน้าหลัก Contents (ทุกหน่วย)';
  a.innerHTML='🏠 All Units';
  function upd(){a.href=HOME+'#'+((typeof ROLE!=='undefined'&&ROLE==='teacher')?TK:'stu')}
  upd();a.addEventListener('mousedown',upd);a.addEventListener('touchstart',upd,{passive:true});a.addEventListener('focus',upd);
@@ -1549,5 +1549,10 @@ window.UPG={unit:function(){return {u:40,t:'Connectives'}},map:[
 })();
 </script>
 <script src="gloss-u40.js"></script>
+<script>/* lesson links open in the same tab; if an embedding viewer blocks that, fall back to a new tab */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[target="_top"]');
+ if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;if(window.top===window.self)return;
+ e.preventDefault();var u=a.href,w=null;try{w=window.open(u,'_top')}catch(x){}if(!w){window.open(u,'_blank','noopener')}},false);
+</script>
 </body>
 </html>

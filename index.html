@@ -349,7 +349,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 <div class="wrap">
  <div class="topbar"><a class="brand" href="#" id="brandBtn"><i class="wstar"><svg viewBox="0 0 20 20"><path d="M10 1l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L1.4 7.3l6-.7z" fill="#ffc93c"/></svg></i>WNM</a>
-  <nav class="tnav"><a class="on" href="#" id="tHome">Home</a><a id="tLearn" target="_blank" rel="noopener">Learn</a><a id="tTest" target="_blank" rel="noopener">Starter</a></nav>
+  <nav class="tnav"><a class="on" href="#" id="tHome">Home</a><a id="tLearn" target="_top">Learn</a><a id="tTest" target="_top">Starter</a></nav>
   <div class="who"><span id="whoName">—</span><button id="switchRole">🚪 ออกจากระบบ</button></div></div>
  <section class="hero"><svg class="hblob" viewBox="0 0 600 340" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><path d="M610 -10V120C540 130 490 90 480 30C476 10 480 0 485 -10Z" fill="#ffc93c" opacity=".55"/><path d="M610 360H420C420 300 470 250 540 248C575 247 600 255 610 262Z" fill="#4cc9f0"/><circle cx="380" cy="320" r="13" fill="#ff8a3d"/><path d="M300 330l13-22 13 22z" fill="#2ec4b6"/></svg>
   <div>
@@ -475,8 +475,8 @@ function chips(){document.getElementById('chips').innerHTML=Object.entries(GROUP
 const CC=['#ff5fa2','#ff8a3d','#2ec4b6','#4cc9f0','#f2b200'];
 function qtiles(){const tok=(ROLE==='teacher'?TK:'stu'),L='allunits.html'+'#u1-'+tok,T=PRE.link+'#'+tok;
  document.getElementById('qtiles').innerHTML=`<a class="qt" data-act="units" href="#chips"><i class="ci ci-units"></i><b>Units</b><small>บทเรียน ${UNITS.length} หน่วย</small></a>
- <a class="qt" href="${esc(T)}" target="_blank" rel="noopener"><i class="ci ci-vocabulary"></i><b>Starter</b><small>Irregular Verbs</small></a>
- <a class="qt" href="${esc(L)}" target="_blank" rel="noopener"><i class="ci ci-grammar"></i><b>Learn</b><small>แอปบทเรียนทุกหน่วย</small></a>
+ <a class="qt" href="${esc(T)}" target="_top"><i class="ci ci-vocabulary"></i><b>Starter</b><small>Irregular Verbs</small></a>
+ <a class="qt" href="${esc(L)}" target="_top"><i class="ci ci-grammar"></i><b>Learn</b><small>แอปบทเรียนทุกหน่วย</small></a>
  <a class="qt" data-act="help" href="#"><i class="ci ci-help"></i><b>Help</b><small>วิธีใช้งาน</small></a>`;
  document.getElementById('tLearn').href=L;document.getElementById('tTest').href=T}
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('[data-act],#tHome,#brandBtn,#helpX');if(!a)return;
@@ -487,7 +487,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 document.getElementById('helpBox').addEventListener('click',e=>{if(e.target.id==='helpBox')e.currentTarget.classList.remove('show')});
 function card(x,k){
  const APP='allunits.html',tok=(ROLE==='teacher'?TK:'stu'),url=x.link?x.link+'#'+tok:APP+'#u'+x.u+'-'+tok;
- const ready=true,tag='a',href=` href="${esc(url)}" target="_blank" rel="noopener"`;
+ const ready=true,tag='a',href=` href="${esc(url)}" target="_top"`;
  return `<${tag} class="unit ${ready?'ready':'soon'}"${href} style="animation-delay:${k*35}ms;--c:${CC[k%5]}" title="${ready?'เปิดบทเรียน':'กำลังจัดทำ'}">
   <span class="badge"><i class="ci ci-units bdi"></i>Unit ${x.u}</span>
   <span class="icon"><i class="ui ui-${x.u}"></i></span>
@@ -495,7 +495,7 @@ function card(x,k){
   <span class="act"><span class="state ${ready?'ready':'soon'}">${ready?'<i class="ui ug-ready"></i> พร้อมสอน':'<i class="ui ug-tense"></i> เร็ว ๆ นี้'}</span>${ready?'<span class="go">เปิดบทเรียน ▶</span>':''}</span>
   <span class="page">${x.p}</span></${tag}>`}
 const PRE={t:'Irregular Verbs Test',th:'ทบทวนกริยา 3 ช่อง (V1 · V2 · V3) · ปูพื้นฐานก่อนเริ่มบทเรียน ไม่นับเป็นหน่วย',p:182,i:'🔤',link:'irregular.html'};
-function preCard(){const tok=(ROLE==='teacher'?TK:'stu');return `<a class="unit ready pre" style="--c:#f2b200" href="${esc(PRE.link+'#'+tok)}" target="_blank" rel="noopener" title="เปิด Starter">
+function preCard(){const tok=(ROLE==='teacher'?TK:'stu');return `<a class="unit ready pre" style="--c:#f2b200" href="${esc(PRE.link+'#'+tok)}" target="_top" title="เปิด Starter">
   <span class="badge pre"><i class="ui ug-star bdi2"></i>Starter</span>
   <span class="icon"><i class="ci ci-vocabulary"></i></span>
   <span class="topic">${esc(PRE.t)}<small>${esc(PRE.th)}</small></span>
@@ -537,6 +537,11 @@ let saved=null;try{saved=localStorage.getItem(RKEY)}catch(e){}
 const hh=(location.hash||'').slice(1);if(hh===TK)saved='teacher';else if(hh==='stu')saved='student';if(hh===TK||hh==='stu'){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
 chips();
 if(saved==='teacher'||saved==='student')setRole(saved);else{render();document.getElementById('role').classList.add('show')}
+</script>
+<script>/* lesson links open in the same tab; if an embedding viewer blocks that, fall back to a new tab */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[target="_top"]');
+ if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;if(window.top===window.self)return;
+ e.preventDefault();var u=a.href,w=null;try{w=window.open(u,'_top')}catch(x){}if(!w){window.open(u,'_blank','noopener')}},false);
 </script>
 </body>
 </html>

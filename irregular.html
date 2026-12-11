@@ -261,7 +261,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <div class="wrap">
  <div class="top">
   <span class="brand"><i class="wstar"><svg viewBox="0 0 20 20"><path d="M10 1l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L1.4 7.3l6-.7z" fill="#ffc93c"/></svg></i>WNM</span>
-  <a class="home" id="homeBtn" href="index.html" target="_blank" rel="noopener"><i class="ci ci-home"></i> Contents</a>
+  <a class="home" id="homeBtn" href="index.html" target="_top"><i class="ci ci-home"></i> Contents</a>
   <div class="who"><span id="whoName">—</span><button id="logout" type="button">🚪 ออกจากระบบ</button></div>
  </div>
  <section class="hero">
@@ -509,6 +509,11 @@ $('#akey').innerHTML='<h3>🅰️ Part A</h3>'+TA.map((q,i)=>`<p>${i+1}. ${esc(q
  '<h3>🅱️ Part B (ช่องละ 1 คะแนน)</h3>'+TB.map((q,i)=>`<p>${i+1}. ${esc(q[0])} → <b>${esc(q[2])}</b> · <b>${esc(q[3])}</b></p>`).join('')+
  '<h3>©️ Part C</h3>'+TC.map((q,i)=>`<p>${i+1}. <b>${esc(q[1])}</b> <span class="th">(${esc(q[3])})</span></p>`).join('');
 applyRole();
+</script>
+<script>/* lesson links open in the same tab; if an embedding viewer blocks that, fall back to a new tab */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[target="_top"]');
+ if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;if(window.top===window.self)return;
+ e.preventDefault();var u=a.href,w=null;try{w=window.open(u,'_top')}catch(x){}if(!w){window.open(u,'_blank','noopener')}},false);
 </script>
 </body>
 </html>
