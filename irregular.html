@@ -361,7 +361,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
  <p class="pick">เลือกสถานะผู้ใช้งาน</p>
  <div class="role-btns"><button id="asStudent" type="button"><i class="ci ci-portfolio"></i>นักเรียน<small>Student</small></button><button id="asTeacher" type="button"><i class="ci ci-teacher"></i>ครู<small>Teacher</small></button></div>
  <div id="stuBox"><div class="sf"><label>ชื่อ<input id="sFirst" maxlength="30" autocomplete="given-name" placeholder="เช่น มินตรา"></label><label>นามสกุล<input id="sLast" maxlength="30" autocomplete="family-name" placeholder="เช่น ใจดี"></label><label>ห้อง ม.<input id="sRoom" maxlength="5" inputmode="decimal" placeholder="เช่น 4/3"></label><label>เลขที่<input id="sNo" type="number" min="1" max="60" inputmode="numeric" placeholder="เช่น 1"></label></div><button class="btn y" id="stuGo">เข้าสู่ระบบ →</button><p class="err" id="stuErr"></p></div>
- <div id="pinBox"><input id="pin" type="password" inputmode="numeric" placeholder="รหัสครู"><button class="btn" id="pinGo" style="margin-top:12px">เข้าสู่ระบบ ▶</button><p class="err" id="pinErr"></p></div>
+ <div id="pinBox"><input id="pin" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore inputmode="numeric" placeholder="รหัสครู"><button class="btn" id="pinGo" style="margin-top:12px">เข้าสู่ระบบ ▶</button><p class="err" id="pinErr"></p></div>
 </div></div>
 
 <script>
@@ -513,6 +513,15 @@ applyRole();
 <script>/* lesson links: same tab on a normal page; inside a viewer frame (claude.ai) let the viewer open them as plain links */
 document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[target="_top"],a[data-tab="same"]');if(!a)return;
  a.setAttribute('data-tab','same');if(window.top!==window.self){a.setAttribute('target','_blank');a.setAttribute('rel','noopener')}else{a.setAttribute('target','_top')}},true);
+</script><style>#pin{-webkit-text-security:disc;text-security:disc}#q:-webkit-autofill,#search:-webkit-autofill{animation-name:wnmAuto}@keyframes wnmAuto{from{opacity:1}to{opacity:1}}</style>
+<script>/* search boxes start empty: clear anything the browser autofills (e.g. a saved e-mail) that the user did not type */
+(function(){[].forEach.call(document.querySelectorAll('#q,#search'),function(q){var typed=false;
+ q.addEventListener('keydown',function(){typed=true});q.addEventListener('paste',function(){typed=true});
+ function chk(){if(!typed&&q.value){q.value='';q.dispatchEvent(new Event('input',{bubbles:true}))}}
+ [0,250,700,1500,3000,6000].forEach(function(t){setTimeout(chk,t)});
+ q.addEventListener('animationstart',function(e){if(e.animationName==='wnmAuto')setTimeout(chk,0)});
+ q.addEventListener('input',function(e){if(!typed&&e.isTrusted&&(!e.inputType||e.inputType==='insertReplacementText'))setTimeout(chk,0)});
+ q.addEventListener('focus',function(){setTimeout(chk,0)});})})();
 </script>
 </body>
 </html>
